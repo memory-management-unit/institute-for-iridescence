@@ -1,5 +1,4 @@
-www/
-www-portal/
+www*/
 node_modules/
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
@@ -9,3 +8,5 @@ node_modules/
 Thumbs.db
 desktop.ini
 _copilot/
+.copilot/
+.opencode/
