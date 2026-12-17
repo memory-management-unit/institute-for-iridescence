@@ -1,0 +1,22 @@
+{
+  "excludeMenuLayer": "Global",
+  "excludeMode": "Full",
+  "ignorePatterns": "src/css\nsrc/js\nREADME.md",
+  "profiles": [],
+  "propertyRules": "",
+  "shouldHideEmptyFolders": false,
+  "shouldIgnoreExcludedFiles": false,
+  "shouldIncludeGitIgnorePatterns": false,
+  "shouldRemoveFromLinkSuggestions": false,
+  "shouldRemoveFromQuickSwitcher": false,
+  "shouldSoftExcludeFromGraph": true,
+  "shouldSoftExcludeFromOtherFeatures": true,
+  "shouldSoftExcludeFromSearch": true,
+  "shouldSoftExcludeFromUnlinkedMentions": true,
+  "softIgnorePatterns": "",
+  "__obsidianLib": {
+    "changelogNotice": {
+      "lastSeenVersion": "5.4.0"
+    }
+  }
+}

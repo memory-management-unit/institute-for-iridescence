@@ -1,0 +1,7 @@
+{
+  "alwaysUpdateLinks": true,
+  "userIgnoreFilters": [
+    "src/css/",
+    "src/js/"
+  ]
+}

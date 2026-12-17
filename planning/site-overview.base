@@ -1,0 +1,20 @@
+filters:
+  or:
+    - file.folder == "src/content/institute"
+    - file.folder == "src/content/portal"
+views:
+  - type: table
+    name: Needs Tending
+    filters:
+      and:
+        - stage == "seedling"
+    order:
+      - file.name
+      - zone
+      - stage
+      - tended
+    sort:
+      - property: tended
+        direction: ASC
+  - type: table
+    name: Published

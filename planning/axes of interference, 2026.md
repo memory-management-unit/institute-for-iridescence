@@ -1,0 +1,10 @@
+# Concept 
+*axes of interference* is a digital gardening web project from the ongoing body of work, *īrιd · εscΣNc3*. Staged as a defunct research portal hosted by the Institute for Iridescence, the website appropriates institutional language and scientific aesthetics, inviting viewers to trace connections across an accumulating base of research that has been contaminated by fiction. 
+
+At the root of the project is a developing methodology called the ***iridescent operation***. This framework draws from research revealing iridescence as a survival mechanism in plants, enabled by cellular nanoscale geometries that interact with light, called photonic crystals. While scientific studies portray iridescence as a mechanism for photosynthetic efficiency and future biomimetic solar energy technologies, the iridescent operation intervenes otherwise.
+
+Engaging the diffractive logic of iridescence as a structurally occurring material phenomenon, the operation inhabits a propositional intracellular terrain to illuminate the underlying structures of its making. By revealing the interferent energies of light and physical matter, the project operates as poetic method for mapping *axes of interference* across temporalities of being, systems of capital, energy infrastructures, and political solar imaginaries. Emphasizing ongoingness that contests the truthiness of scientific knowledge, this iridescent archive shifts over time, questioning the absolutism that shapes extractive plant-human relations.
+
+# Format
+
+This work is an interactive website for desktop browsers. Drawing from rhizomatic net.art, Web 1.0/2.0 design, fantasy user interfaces, and scientific visualization tools, this work combines lightweight web assets alongside creative coding libraries, such as p5.js, to create a static site in HTML, CSS, and Javascript. Through hover states, clickable assets, and hyperlinks, viewers navigate the site to uncover connections across the portal. It will be hosted on its own domain and can be embedded into the host's platform for presentation.

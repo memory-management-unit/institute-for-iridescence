@@ -1,0 +1,10 @@
+{
+  "showRibbon": true,
+  "cssTheme": "EMRALD",
+  "accentColor": "#57ffb6",
+  "translucency": false,
+  "baseFontSizeAction": true,
+  "interfaceFontFamily": "CMU Sans Serif,CMU Sans Serif Demi Condensed,CMU Bright,CMU Serif,CMU Serif Upright Italic,CMU Serif Extra,CMU Classical Serif,CMU Concrete,CMU Typewriter Text,CMU Typewriter Text Variable Width",
+  "textFontFamily": "CMU Serif,CMU Typewriter Text,CMU Classical Serif,CMU Concrete,CMU Bright,CMU Sans Serif,CMU Sans Serif Demi Condensed,CMU Serif Extra,CMU Serif Upright Italic,CMU Typewriter Text Variable Width",
+  "monospaceFontFamily": "Calling Code"
+}

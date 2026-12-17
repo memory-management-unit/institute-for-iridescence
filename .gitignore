@@ -1,0 +1,11 @@
+www/
+www-portal/
+node_modules/
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+.DS_Store
+Thumbs.db
+desktop.ini
+_copilot/
