@@ -18,6 +18,8 @@ portal_link: ""
 # title
 New Page
 
+~~strikethrough~~
+
 # intro
 Write the page copy here. Markdown, `[[wikilinks]]`, `![[assets/…]]` all work.
 
