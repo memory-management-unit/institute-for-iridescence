@@ -10,5 +10,8 @@
   "obsidian-tasks-plugin",
   "toggle-excluded-folders",
   "advanced-exclude",
-  "terminal"
+  "obsidian-kanban",
+  "metadata-menu",
+  "quickadd",
+  "attachment-management"
 ]
