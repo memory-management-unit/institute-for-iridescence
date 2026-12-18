@@ -32,7 +32,7 @@ database:
   defaultStatusPresetId: ""
   views:
     - id: mxt71xka_oroogix
-      name: Table view
+      name: All
       viewType: gallery
       sourceFolder: ""
       sourceRules: []
@@ -96,6 +96,8 @@ database:
           garden/inspo/cards/7cd81de01b350e4ad89dee0442af23a9.md: wjgAVVVVVVVV
           garden/inspo/cards/IMG-20261218114011969.md: wjgAVVVVVVVVV
           garden/inspo/cards/IMG-20261218121643063.md: wjgAVVVVVVVVVV
+          garden/inspo/cards/ca5b03908fa2f02c2d5cc2ef7c5d1230.md: wjgAVVVVVVVVVVV
+          garden/inspo/cards/Caustics.md: wjgAVVVVVVVVVVVV
       galleryImageField: image
       galleryImageAspectRatio: 0.75
       galleryCardSize: 160
@@ -162,5 +164,651 @@ database:
           hiddenColumns:
             - image
             - file.size
+    - id: mxtahqvb_r1dqs0q
+      name: Begonia
+      viewType: gallery
+      sourceFolder: ""
+      sourceRules: []
+      sourceLogic: and
+      recordIconFieldOverrideEnabled: false
+      recordIconField: ""
+      newRecordFolder: ""
+      displayWidth: wide
+      sortColumn: ""
+      sortDirection: asc
+      sortRules: []
+      columnOrder:
+        - file.name
+        - image
+        - file.tags
+        - file.size
+      columnWidths: {}
+      hiddenColumns: []
+      sortColumnOrder: ""
+      statusFilter: ""
+      groupByField: ""
+      groupOrders: {}
+      showEmptyGroups: {}
+      collapsedGroups: {}
+      boardGroupField: ""
+      boardSubgroupEnabled: false
+      boardSubgroupField: ""
+      titleField: ""
+      boardCardOrders: {}
+      manualOrder:
+        ranks:
+          garden/inspo/cards/Irid_mythic.md: 28YC
+          garden/inspo/cards/HGuzik_axesofinterference_2026.md: 4H6O
+          garden/inspo/cards/UI_Humanoid.md: 6Pea
+          garden/inspo/cards/nter-dimensional-portal-for-the-science-fiction-inspired-disciplines-On-the-left.md: 8YCm
+          garden/inspo/cards/UI_cyber-sight.md: Agky
+          garden/inspo/cards/UI_PlantSpecimen.md: CpJA
+          garden/inspo/cards/UI_PlantMap.md: ExrM
+          garden/inspo/cards/UI_Glowy.md: H6PY
+          garden/inspo/cards/UI_FileNav.md: JExk
+          garden/inspo/cards/UI_ArtistSite.md: LNVw
+          garden/inspo/cards/Quantum_Rhythm.md: NW48
+          garden/inspo/cards/Quantum-Tunneling.md: PecK
+          garden/inspo/cards/Quantum-Ripples.md: RnAW
+          garden/inspo/cards/Quantum-DiffractionGrating.md: Tvii
+          garden/inspo/cards/Physics_LightSim.md: W4Gu
+          garden/inspo/cards/Iridescent_Plant.md: YCp6
+          garden/inspo/cards/Iridescent_Leaf.md: aLNI
+          garden/inspo/cards/Begonia_OilSlick.md: cTvU
+          garden/inspo/cards/Begonia-IridGarden.md: ecTg
+          garden/inspo/cards/Begonia-IridBlue2.md: gl1s
+          garden/inspo/cards/Begonia-IridBlue.md: ita4
+          garden/inspo/cards/634792ac829762e622a72fa576880ddd.md: l28G
+          garden/inspo/cards/7cd81de01b350e4ad89dee0442af23a9.md: nAgS
+          garden/inspo/cards/IMG-20261218121643063.md: pJEe
+          garden/inspo/cards/ca5b03908fa2f02c2d5cc2ef7c5d1230.md: rRmq
+          garden/inspo/cards/Caustics.md: taL2
+          garden/inspo/cards/IMG-20261218114011969.md: vitE
+          garden/inspo/cards/Light_halo.md: xrRQ
+      galleryImageField: image
+      galleryCardSize: 160
+      boardImageField: ""
+      statusPresets: []
+      defaultStatusPresetId: ""
+      filterLogic: and
+      filters:
+        - field: file.tags
+          op: contains
+          value: begonia
+          comparison: typed
+      summaryRules: []
+      conditionalFormats: []
+      chartType: bar
+      chartGroupField: ""
+      chartDateBucket: ""
+      chartNumberBucket: ""
+      chartStackField: ""
+      chartSeriesField: ""
+      chartAggregation: count
+      chartValueField: ""
+      chartSecondaryAggregation: count
+      chartSecondaryValueField: ""
+      chartSortBy: ""
+      chartHiddenGroups: {}
+      chartOmitZeroValues: false
+      chartCumulative: false
+      chartHeight: ""
+      chartGridLines: ""
+      chartAxisNames: ""
+      chartTitle: ""
+      chartDataLabelMode: ""
+      chartDataLabelColor: ""
+      chartSmoothLine: false
+      chartGradientArea: false
+      chartColorPalette: ""
+      chartColorByValue: false
+      chartShowDonutCenter: false
+      chartDonutCenterMode: ""
+      chartValueAxisRange: ""
+      chartReferenceLines: []
+      calendarMonth: ""
+      calendarStartDateField: ""
+      calendarEndDateField: ""
+      calendarTitleField: ""
+      calendarColorField: ""
+      calendarKeepCellAspectRatio: false
+      calendarScale: ""
+      calendarDay: ""
+      calendarWeekStart: ""
+      timelineStartDateField: ""
+      timelineEndDateField: ""
+      timelineGroupField: ""
+      timelineTitleField: ""
+      timelineColorField: ""
+      timelineScale: ""
+      timelineAnchor: ""
+      timelineColumnSizeMode: ""
+      formTitle: ""
+      formCoverImage: ""
+      formCoverMode: banner
+      formRequiredFields: []
+      viewStates:
+        gallery:
+          filters:
+            - field: file.tags
+              op: contains
+              value: begonia
+              comparison: typed
+    - id: mxtaj0nu_iiihq7u
+      name: irid
+      viewType: gallery
+      sourceFolder: ""
+      sourceRules: []
+      sourceLogic: and
+      recordIconFieldOverrideEnabled: false
+      recordIconField: ""
+      newRecordFolder: ""
+      displayWidth: wide
+      sortColumn: ""
+      sortDirection: asc
+      sortRules: []
+      columnOrder:
+        - file.name
+        - image
+        - file.tags
+        - file.size
+      columnWidths: {}
+      hiddenColumns: []
+      sortColumnOrder: ""
+      statusFilter: ""
+      groupByField: ""
+      groupOrders: {}
+      showEmptyGroups: {}
+      collapsedGroups: {}
+      boardGroupField: ""
+      boardSubgroupEnabled: false
+      boardSubgroupField: ""
+      titleField: ""
+      boardCardOrders: {}
+      manualOrder:
+        ranks:
+          garden/inspo/cards/Irid_mythic.md: 28YC
+          garden/inspo/cards/HGuzik_axesofinterference_2026.md: 4H6O
+          garden/inspo/cards/UI_Humanoid.md: 6Pea
+          garden/inspo/cards/nter-dimensional-portal-for-the-science-fiction-inspired-disciplines-On-the-left.md: 8YCm
+          garden/inspo/cards/UI_cyber-sight.md: Agky
+          garden/inspo/cards/UI_PlantSpecimen.md: CpJA
+          garden/inspo/cards/UI_PlantMap.md: ExrM
+          garden/inspo/cards/UI_Glowy.md: H6PY
+          garden/inspo/cards/UI_FileNav.md: JExk
+          garden/inspo/cards/UI_ArtistSite.md: LNVw
+          garden/inspo/cards/Quantum_Rhythm.md: NW48
+          garden/inspo/cards/Quantum-Tunneling.md: PecK
+          garden/inspo/cards/Quantum-Ripples.md: RnAW
+          garden/inspo/cards/Quantum-DiffractionGrating.md: Tvii
+          garden/inspo/cards/Physics_LightSim.md: W4Gu
+          garden/inspo/cards/Iridescent_Plant.md: YCp6
+          garden/inspo/cards/Iridescent_Leaf.md: aLNI
+          garden/inspo/cards/Begonia_OilSlick.md: cTvU
+          garden/inspo/cards/Begonia-IridGarden.md: ecTg
+          garden/inspo/cards/Begonia-IridBlue2.md: gl1s
+          garden/inspo/cards/Begonia-IridBlue.md: ita4
+          garden/inspo/cards/634792ac829762e622a72fa576880ddd.md: l28G
+          garden/inspo/cards/7cd81de01b350e4ad89dee0442af23a9.md: nAgS
+          garden/inspo/cards/IMG-20261218121643063.md: pJEe
+          garden/inspo/cards/ca5b03908fa2f02c2d5cc2ef7c5d1230.md: rRmq
+          garden/inspo/cards/Caustics.md: taL2
+          garden/inspo/cards/IMG-20261218114011969.md: vitE
+          garden/inspo/cards/Light_halo.md: xrRQ
+      galleryImageField: image
+      boardImageField: ""
+      statusPresets: []
+      defaultStatusPresetId: ""
+      filterLogic: and
+      filters:
+        - field: file.tags
+          op: eq
+          value: irid
+          comparison: typed
+      summaryRules: []
+      conditionalFormats: []
+      chartType: bar
+      chartGroupField: ""
+      chartDateBucket: ""
+      chartNumberBucket: ""
+      chartStackField: ""
+      chartSeriesField: ""
+      chartAggregation: count
+      chartValueField: ""
+      chartSecondaryAggregation: count
+      chartSecondaryValueField: ""
+      chartSortBy: ""
+      chartHiddenGroups: {}
+      chartOmitZeroValues: false
+      chartCumulative: false
+      chartHeight: ""
+      chartGridLines: ""
+      chartAxisNames: ""
+      chartTitle: ""
+      chartDataLabelMode: ""
+      chartDataLabelColor: ""
+      chartSmoothLine: false
+      chartGradientArea: false
+      chartColorPalette: ""
+      chartColorByValue: false
+      chartShowDonutCenter: false
+      chartDonutCenterMode: ""
+      chartValueAxisRange: ""
+      chartReferenceLines: []
+      calendarMonth: ""
+      calendarStartDateField: ""
+      calendarEndDateField: ""
+      calendarTitleField: ""
+      calendarColorField: ""
+      calendarKeepCellAspectRatio: false
+      calendarScale: ""
+      calendarDay: ""
+      calendarWeekStart: ""
+      timelineStartDateField: ""
+      timelineEndDateField: ""
+      timelineGroupField: ""
+      timelineTitleField: ""
+      timelineColorField: ""
+      timelineScale: ""
+      timelineAnchor: ""
+      timelineColumnSizeMode: ""
+      formTitle: ""
+      formCoverImage: ""
+      formCoverMode: banner
+      formRequiredFields: []
+      viewStates:
+        gallery:
+          filters:
+            - field: file.tags
+              op: eq
+              value: irid
+              comparison: typed
+    - id: mxtak0cj_3kgrdqo
+      name: UI
+      viewType: gallery
+      sourceFolder: ""
+      sourceRules: []
+      sourceLogic: and
+      recordIconFieldOverrideEnabled: false
+      recordIconField: ""
+      newRecordFolder: ""
+      displayWidth: wide
+      sortColumn: ""
+      sortDirection: asc
+      sortRules: []
+      columnOrder:
+        - file.name
+        - image
+        - file.tags
+        - file.size
+      columnWidths:
+        image: 150
+        file.tags: 150
+        file.size: 150
+      hiddenColumns: []
+      sortColumnOrder: ""
+      statusFilter: ""
+      groupByField: ""
+      groupOrders: {}
+      showEmptyGroups: {}
+      collapsedGroups: {}
+      boardGroupField: ""
+      boardSubgroupEnabled: false
+      boardSubgroupField: ""
+      defaultColumnWidth: 150
+      titleField: ""
+      boardCardOrders: {}
+      manualOrder:
+        ranks:
+          garden/inspo/cards/Light_halo.md: 2DHi
+          garden/inspo/cards/IMG-20261218114011969.md: 4QZQ
+          garden/inspo/cards/Caustics.md: 6dr8
+          garden/inspo/cards/ca5b03908fa2f02c2d5cc2ef7c5d1230.md: 8r8q
+          garden/inspo/cards/IMG-20261218121643063.md: B4QY
+          garden/inspo/cards/7cd81de01b350e4ad89dee0442af23a9.md: DHiG
+          garden/inspo/cards/634792ac829762e622a72fa576880ddd.md: FUzy
+          garden/inspo/cards/HGuzik_axesofinterference_2026.md: HiHg
+          garden/inspo/cards/UI_Humanoid.md: JvZO
+          garden/inspo/cards/nter-dimensional-portal-for-the-science-fiction-inspired-disciplines-On-the-left.md: M8r6
+          garden/inspo/cards/UI_cyber-sight.md: OM8o
+          garden/inspo/cards/UI_PlantSpecimen.md: QZQW
+          garden/inspo/cards/UI_PlantMap.md: SmiE
+          garden/inspo/cards/UI_Glowy.md: Uzzw
+          garden/inspo/cards/UI_FileNav.md: XDHe
+          garden/inspo/cards/UI_ArtistSite.md: ZQZM
+          garden/inspo/cards/Quantum_Rhythm.md: bdr4
+          garden/inspo/cards/Quantum-Tunneling.md: dr8m
+          garden/inspo/cards/Quantum-Ripples.md: g4QU
+          garden/inspo/cards/Quantum-DiffractionGrating.md: iHiC
+          garden/inspo/cards/Physics_LightSim.md: kUzu
+          garden/inspo/cards/Iridescent_Plant.md: miHc
+          garden/inspo/cards/Iridescent_Leaf.md: ovZK
+          garden/inspo/cards/Begonia_OilSlick.md: r8r2
+          garden/inspo/cards/Begonia-IridGarden.md: tM8k
+          garden/inspo/cards/Begonia-IridBlue2.md: vZQS
+          garden/inspo/cards/Begonia-IridBlue.md: xmiA
+      galleryImageField: image
+      galleryCardSize: 160
+      boardImageField: ""
+      statusPresets: []
+      defaultStatusPresetId: ""
+      filterLogic: and
+      filters:
+        - field: file.tags
+          op: eq
+          value: UI
+          comparison: typed
+      summaryRules: []
+      conditionalFormats: []
+      chartType: bar
+      chartGroupField: ""
+      chartDateBucket: ""
+      chartNumberBucket: ""
+      chartStackField: ""
+      chartSeriesField: ""
+      chartAggregation: count
+      chartValueField: ""
+      chartSecondaryAggregation: count
+      chartSecondaryValueField: ""
+      chartSortBy: ""
+      chartHiddenGroups: {}
+      chartOmitZeroValues: false
+      chartCumulative: false
+      chartHeight: ""
+      chartGridLines: ""
+      chartAxisNames: ""
+      chartTitle: ""
+      chartDataLabelMode: ""
+      chartDataLabelColor: ""
+      chartSmoothLine: false
+      chartGradientArea: false
+      chartColorPalette: ""
+      chartColorByValue: false
+      chartShowDonutCenter: false
+      chartDonutCenterMode: ""
+      chartValueAxisRange: ""
+      chartReferenceLines: []
+      calendarMonth: ""
+      calendarStartDateField: ""
+      calendarEndDateField: ""
+      calendarTitleField: ""
+      calendarColorField: ""
+      calendarKeepCellAspectRatio: false
+      calendarScale: ""
+      calendarDay: ""
+      calendarWeekStart: ""
+      timelineStartDateField: ""
+      timelineEndDateField: ""
+      timelineGroupField: ""
+      timelineTitleField: ""
+      timelineColorField: ""
+      timelineScale: ""
+      timelineAnchor: ""
+      timelineColumnSizeMode: ""
+      formTitle: ""
+      formCoverImage: ""
+      formCoverMode: banner
+      formRequiredFields: []
+      viewStates:
+        gallery:
+          filters:
+            - field: file.tags
+              op: eq
+              value: UI
+              comparison: typed
+    - id: mxtamgu3_egdfn4p
+      name: Light
+      viewType: gallery
+      sourceFolder: ""
+      sourceRules: []
+      sourceLogic: and
+      recordIconFieldOverrideEnabled: false
+      recordIconField: ""
+      newRecordFolder: ""
+      displayWidth: wide
+      sortColumn: ""
+      sortDirection: asc
+      sortRules: []
+      columnOrder:
+        - file.name
+        - image
+        - file.tags
+        - file.size
+      columnWidths: {}
+      hiddenColumns: []
+      sortColumnOrder: ""
+      statusFilter: ""
+      groupByField: ""
+      groupOrders: {}
+      showEmptyGroups: {}
+      collapsedGroups: {}
+      boardGroupField: ""
+      boardSubgroupEnabled: false
+      boardSubgroupField: ""
+      titleField: ""
+      boardCardOrders: {}
+      manualOrder:
+        ranks:
+          garden/inspo/cards/Light_halo.md: 2IMx
+          garden/inspo/cards/IMG-20261218114011969.md: 4aju
+          garden/inspo/cards/Caustics.md: 6t6r
+          garden/inspo/cards/ca5b03908fa2f02c2d5cc2ef7c5d1230.md: 9BTo
+          garden/inspo/cards/IMG-20261218121643063.md: BTql
+          garden/inspo/cards/634792ac829762e622a72fa576880ddd.md: DmDi
+          garden/inspo/cards/HGuzik_axesofinterference_2026.md: G4af
+          garden/inspo/cards/UI_Humanoid.md: IMxc
+          garden/inspo/cards/nter-dimensional-portal-for-the-science-fiction-inspired-disciplines-On-the-left.md: KfKZ
+          garden/inspo/cards/UI_cyber-sight.md: MxhW
+          garden/inspo/cards/UI_PlantSpecimen.md: PG4T
+          garden/inspo/cards/UI_PlantMap.md: RYRQ
+          garden/inspo/cards/UI_Glowy.md: TqoN
+          garden/inspo/cards/UI_FileNav.md: W9BK
+          garden/inspo/cards/UI_ArtistSite.md: YRYH
+          garden/inspo/cards/Quantum_Rhythm.md: ajvE
+          garden/inspo/cards/Quantum-Tunneling.md: d2IB
+          garden/inspo/cards/Quantum-Ripples.md: fKf8
+          garden/inspo/cards/Quantum-DiffractionGrating.md: hd25
+          garden/inspo/cards/Physics_LightSim.md: jvP2
+          garden/inspo/cards/Iridescent_Plant.md: mDlz
+          garden/inspo/cards/Iridescent_Leaf.md: oW8w
+          garden/inspo/cards/Begonia_OilSlick.md: qoVt
+          garden/inspo/cards/Begonia-IridGarden.md: t6sq
+          garden/inspo/cards/Begonia-IridBlue2.md: vPFn
+          garden/inspo/cards/Begonia-IridBlue.md: xhck
+      galleryImageField: image
+      boardImageField: ""
+      statusPresets: []
+      defaultStatusPresetId: ""
+      filterLogic: and
+      filters:
+        - field: file.tags
+          op: eq
+          value: Light
+          comparison: typed
+      summaryRules: []
+      conditionalFormats: []
+      chartType: bar
+      chartGroupField: ""
+      chartDateBucket: ""
+      chartNumberBucket: ""
+      chartStackField: ""
+      chartSeriesField: ""
+      chartAggregation: count
+      chartValueField: ""
+      chartSecondaryAggregation: count
+      chartSecondaryValueField: ""
+      chartSortBy: ""
+      chartHiddenGroups: {}
+      chartOmitZeroValues: false
+      chartCumulative: false
+      chartHeight: ""
+      chartGridLines: ""
+      chartAxisNames: ""
+      chartTitle: ""
+      chartDataLabelMode: ""
+      chartDataLabelColor: ""
+      chartSmoothLine: false
+      chartGradientArea: false
+      chartColorPalette: ""
+      chartColorByValue: false
+      chartShowDonutCenter: false
+      chartDonutCenterMode: ""
+      chartValueAxisRange: ""
+      chartReferenceLines: []
+      calendarMonth: ""
+      calendarStartDateField: ""
+      calendarEndDateField: ""
+      calendarTitleField: ""
+      calendarColorField: ""
+      calendarKeepCellAspectRatio: false
+      calendarScale: ""
+      calendarDay: ""
+      calendarWeekStart: ""
+      timelineStartDateField: ""
+      timelineEndDateField: ""
+      timelineGroupField: ""
+      timelineTitleField: ""
+      timelineColorField: ""
+      timelineScale: ""
+      timelineAnchor: ""
+      timelineColumnSizeMode: ""
+      formTitle: ""
+      formCoverImage: ""
+      formCoverMode: banner
+      formRequiredFields: []
+      viewStates:
+        gallery:
+          filters:
+            - field: file.tags
+              op: eq
+              value: Light
+              comparison: typed
+    - id: mxtao116_awlzui6
+      name: Gallery view
+      viewType: gallery
+      sourceFolder: ""
+      sourceRules: []
+      sourceLogic: and
+      recordIconFieldOverrideEnabled: false
+      recordIconField: ""
+      newRecordFolder: ""
+      displayWidth: wide
+      sortColumn: ""
+      sortDirection: asc
+      sortRules: []
+      columnOrder:
+        - file.name
+        - image
+        - file.tags
+        - file.size
+      columnWidths: {}
+      hiddenColumns: []
+      sortColumnOrder: ""
+      statusFilter: ""
+      groupByField: ""
+      groupOrders: {}
+      showEmptyGroups: {}
+      collapsedGroups: {}
+      boardGroupField: ""
+      boardSubgroupEnabled: false
+      boardSubgroupField: ""
+      titleField: ""
+      boardCardOrders: {}
+      manualOrder:
+        ranks:
+          garden/inspo/cards/Light_halo.md: 2IMx
+          garden/inspo/cards/IMG-20261218114011969.md: 4aju
+          garden/inspo/cards/Caustics.md: 6t6r
+          garden/inspo/cards/ca5b03908fa2f02c2d5cc2ef7c5d1230.md: 9BTo
+          garden/inspo/cards/IMG-20261218121643063.md: BTql
+          garden/inspo/cards/634792ac829762e622a72fa576880ddd.md: DmDi
+          garden/inspo/cards/HGuzik_axesofinterference_2026.md: G4af
+          garden/inspo/cards/UI_Humanoid.md: IMxc
+          garden/inspo/cards/nter-dimensional-portal-for-the-science-fiction-inspired-disciplines-On-the-left.md: KfKZ
+          garden/inspo/cards/UI_cyber-sight.md: MxhW
+          garden/inspo/cards/UI_PlantSpecimen.md: PG4T
+          garden/inspo/cards/UI_PlantMap.md: RYRQ
+          garden/inspo/cards/UI_Glowy.md: TqoN
+          garden/inspo/cards/UI_FileNav.md: W9BK
+          garden/inspo/cards/UI_ArtistSite.md: YRYH
+          garden/inspo/cards/Quantum_Rhythm.md: ajvE
+          garden/inspo/cards/Quantum-Tunneling.md: d2IB
+          garden/inspo/cards/Quantum-Ripples.md: fKf8
+          garden/inspo/cards/Quantum-DiffractionGrating.md: hd25
+          garden/inspo/cards/Physics_LightSim.md: jvP2
+          garden/inspo/cards/Iridescent_Plant.md: mDlz
+          garden/inspo/cards/Iridescent_Leaf.md: oW8w
+          garden/inspo/cards/Begonia_OilSlick.md: qoVt
+          garden/inspo/cards/Begonia-IridGarden.md: t6sq
+          garden/inspo/cards/Begonia-IridBlue2.md: vPFn
+          garden/inspo/cards/Begonia-IridBlue.md: xhck
+      galleryImageField: image
+      boardImageField: ""
+      statusPresets: []
+      defaultStatusPresetId: ""
+      filterLogic: and
+      filters:
+        - field: file.tags
+          op: contains
+          value: quantum
+          comparison: typed
+      summaryRules: []
+      conditionalFormats: []
+      chartType: bar
+      chartGroupField: ""
+      chartDateBucket: ""
+      chartNumberBucket: ""
+      chartStackField: ""
+      chartSeriesField: ""
+      chartAggregation: count
+      chartValueField: ""
+      chartSecondaryAggregation: count
+      chartSecondaryValueField: ""
+      chartSortBy: ""
+      chartHiddenGroups: {}
+      chartOmitZeroValues: false
+      chartCumulative: false
+      chartHeight: ""
+      chartGridLines: ""
+      chartAxisNames: ""
+      chartTitle: ""
+      chartDataLabelMode: ""
+      chartDataLabelColor: ""
+      chartSmoothLine: false
+      chartGradientArea: false
+      chartColorPalette: ""
+      chartColorByValue: false
+      chartShowDonutCenter: false
+      chartDonutCenterMode: ""
+      chartValueAxisRange: ""
+      chartReferenceLines: []
+      calendarMonth: ""
+      calendarStartDateField: ""
+      calendarEndDateField: ""
+      calendarTitleField: ""
+      calendarColorField: ""
+      calendarKeepCellAspectRatio: false
+      calendarScale: ""
+      calendarDay: ""
+      calendarWeekStart: ""
+      timelineStartDateField: ""
+      timelineEndDateField: ""
+      timelineGroupField: ""
+      timelineTitleField: ""
+      timelineColorField: ""
+      timelineScale: ""
+      timelineAnchor: ""
+      timelineColumnSizeMode: ""
+      formTitle: ""
+      formCoverImage: ""
+      formCoverMode: banner
+      formRequiredFields: []
+      viewStates:
+        gallery:
+          filters:
+            - field: file.tags
+              op: contains
+              value: quantum
+              comparison: typed
 ---
 

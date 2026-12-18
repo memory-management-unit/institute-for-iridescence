@@ -1,9 +1,10 @@
 ---
 type: inspo-card
-image: "[[HGuzik_axesofinterference_2026.jpg]]"
+image: "[[IMG-20261218123748387.jpg]]"
 source: ""
 tags:
   - inspo
+  - UI
 ---
 
 ![[HGuzik_axesofinterference_2026.jpg]]

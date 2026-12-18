@@ -4,6 +4,7 @@ image: "[[nter-dimensional-portal-for-the-science-fiction-inspired-disciplines-O
 source: ""
 tags:
   - inspo
+  - UI
 ---
 
 ![[nter-dimensional-portal-for-the-science-fiction-inspired-disciplines-On-the-left.webp]]

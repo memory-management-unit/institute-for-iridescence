@@ -4,6 +4,7 @@ image: "[[UI_Humanoid.jpg]]"
 source: ""
 tags:
   - inspo
+  - UI
 ---
 
 ![[UI_Humanoid.jpg]]

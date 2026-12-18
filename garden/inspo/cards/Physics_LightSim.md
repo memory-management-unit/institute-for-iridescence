@@ -3,7 +3,7 @@ type: inspo-card
 image: "[[Physics_LightSim.jpg]]"
 source: ""
 tags:
-  - inspo
+  - light
 ---
 
 ![[Physics_LightSim.jpg]]

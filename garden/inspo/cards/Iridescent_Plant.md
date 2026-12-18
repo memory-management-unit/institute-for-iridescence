@@ -4,6 +4,7 @@ image: "[[Iridescent_Plant.jpg]]"
 source: ""
 tags:
   - inspo
+  - begonia
 ---
 
 ![[Iridescent_Plant.jpg]]

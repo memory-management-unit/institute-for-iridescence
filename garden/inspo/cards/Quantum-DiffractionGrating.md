@@ -4,6 +4,7 @@ image: "[[Quantum-DiffractionGrating.jpg]]"
 source: ""
 tags:
   - inspo
+  - UI
 ---
 
 ![[Quantum-DiffractionGrating.jpg]]

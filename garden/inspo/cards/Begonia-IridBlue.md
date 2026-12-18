@@ -4,6 +4,7 @@ image: "[[Begonia-IridBlue.jpg]]"
 source: ""
 tags:
   - inspo
+  - begonia
 ---
 
 ![[Begonia-IridBlue.jpg]]
