@@ -8,9 +8,13 @@
 - Contact
 - Research Portal
 
+# Status Bar
+- Last updated
+- 
+
 # Footer
 - Site Index
-- 
+- Cop
 
 **Slogans**
 - Engineering living materials that harvest, store, and transform light.
@@ -33,7 +37,7 @@ We develop bio-inspired photonic materials that capture, convert, and store sola
 
 **Research Areas**
 - Photonic Surfaces - bio-inspired materials that produce structural colour and harvest light spectrum
-- Solar Skin - Flexible self healing photovoltaic membranes that maximize efficiency of living systems
+- Solar Skin - Flexible self healing photovoltaic membranes that maximize efficiency of living systems (Phase 3: Biomimetic photonic membrane - investigating cellular iridescence, micro-optical diffraction lattices, and bio-mimetric solar energy harvesting membrances. Syntheizing living chloroplast-quantum dots within triply periodic minimal surface gyroid scaffolding.)
 - Bioptic Materials - Hybrid organix systems that grow, adapt, ? to environmental stimulu
 - Sustainable Energy - Clean, scaleable solutioning from the principles of iridescent science
 
