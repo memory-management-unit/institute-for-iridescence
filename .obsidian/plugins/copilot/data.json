@@ -34,7 +34,7 @@
   "autoAttachActiveNote": true,
   "noteSelectionToolbar": true,
   "enableTabManagement": false,
-  "chatTabsOnboardingSeen": false,
+  "chatTabsOnboardingSeen": true,
   "defaultOpenArea": "view",
   "defaultSendShortcut": "enter",
   "customPromptsFolder": "copilot/copilot-custom-prompts",
@@ -99,7 +99,7 @@
   "convertedDocOutputFolder": "",
   "agentMode": {
     "byok": {},
-    "activeBackend": "claude",
+    "activeBackend": "opencode",
     "backends": {
       "opencode": {
         "defaultModel": {
@@ -428,15 +428,6 @@
       },
       "configuredModelId": "73f46189-a575-46cc-b826-5cdd5cf91962",
       "configuredAt": 1797522964762
-    },
-    {
-      "providerId": "5cde50fc-8270-4d8b-80b4-c544fc07aa40",
-      "info": {
-        "id": "opencode/tidepool-alpha-free",
-        "displayName": "opencode/Tidepool Alpha Free"
-      },
-      "configuredModelId": "ff123410-a04b-4ca6-9fc0-db464dc65705",
-      "configuredAt": 1797522964763
     }
   ],
   "backends": {
