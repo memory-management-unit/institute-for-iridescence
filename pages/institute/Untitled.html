@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}} — The Institute for Iridescence</title>
+  <link rel="stylesheet" href="/css/{{zone}}.css?v={{buildHash}}">
+  {{#each css}}<link rel="stylesheet" href="/css/{{this}}?v={{buildHash}}">{{/each}}
+</head>
+<body class="zone-{{zone}}" data-clearance="{{clearance}}" data-page="{{page}}">
+  <header class="zone-header">
+    <a href="/" class="zone-logo">iridescence.institute</a>
+    <nav>{{{nav}}}</nav>
+  </header>
+
+  <main>
+    {{#each slots}}<section class="slot" data-slot="{{@key}}">{{{this}}}</section>{{/each}}
+  </main>
+
+  <footer class="zone-footer">{{{footer}}}</footer>
+
+  <script>window.PAGE = {{{pageJson}}};</script>
+  {{#each js}}<script src="/js/{{this}}?v={{buildHash}}"></script>{{/each}}
+</body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "skin": "wire",
+  "view": {
+    "x": 185,
+    "y": 265,
+    "zoom": 0.495
+  },
+  "elements": [
+    {
+      "id": 1,
+      "type": "window",
+      "x": -224,
+      "y": -224,
+      "w": 900,
+      "h": 600,
+      "value": "Home | iridescence.institute/home"
+    },
+    {
+      "id": 2,
+      "type": "window",
+      "x": 744,
+      "y": -248,
+      "w": 900,
+      "h": 620,
+      "value": "Projects | app.example.com/projects"
+    },
+    {
+      "id": 3,
+      "type": "h1",
+      "x": -144,
+      "y": -74,
+      "w": 868,
+      "h": 44,
+      "value": "Projects"
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "x": -144,
+      "y": -20,
+      "w": 868,
+      "h": 44,
+      "value": "Screen content goes here"
+    }
+  ],
+  "links": []
+}

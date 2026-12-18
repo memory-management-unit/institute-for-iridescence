@@ -6,16 +6,17 @@ zone: institute
 css: []
 js: []
 clearance: public
+tended:
 nav: true
-nav-order: 0
 hidden: false
+nav-order: 0
 portal_link: ""
 tags:
   - page
   - institute
-tended:
 stage: seedling
 ---
+
 ::: nav
 :::
 

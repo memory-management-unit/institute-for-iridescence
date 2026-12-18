@@ -1,5 +1,5 @@
 # Concept 
-*axes of interference* is a digital gardening web project from the ongoing body of work, *īrιd · εscΣNc3*. Staged as a defunct research portal hosted by the Institute for Iridescence, the website appropriates institutional language and scientific aesthetics, inviting viewers to trace connections across an accumulating base of research that has been contaminated by fiction. 
+*axes of interference* is a digital gardening web project from the ongoing body of work, *īrιd·εscΣNc3*. Staged as a defunct research portal hosted by the Institute for Iridescence, the website appropriates institutional language and scientific aesthetics, inviting viewers to trace connections across an accumulating base of research that has been contaminated by fiction. 
 
 At the root of the project is a developing methodology called the ***iridescent operation***. This framework draws from research revealing iridescence as a survival mechanism in plants, enabled by cellular nanoscale geometries that interact with light, called photonic crystals. While scientific studies portray iridescence as a mechanism for photosynthetic efficiency and future biomimetic solar energy technologies, the iridescent operation intervenes otherwise.
 
