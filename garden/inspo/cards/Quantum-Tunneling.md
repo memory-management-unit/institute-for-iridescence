@@ -3,8 +3,7 @@ type: inspo-card
 image: "[[Quantum-Tunneling.jpg]]"
 source: ""
 tags:
-  - inspo
-  - UI
+  - quantum
 ---
 
 ![[Quantum-Tunneling.jpg]]

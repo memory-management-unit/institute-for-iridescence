@@ -3,8 +3,7 @@ type: inspo-card
 image: "[[Quantum-Ripples.jpg]]"
 source: ""
 tags:
-  - inspo
-  - UI
+  - quantum
 ---
 
 ![[Quantum-Ripples.jpg]]

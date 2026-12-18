@@ -3,8 +3,7 @@ type: inspo-card
 image: "[[Quantum-DiffractionGrating.jpg]]"
 source: ""
 tags:
-  - inspo
-  - UI
+  - quantum
 ---
 
 ![[Quantum-DiffractionGrating.jpg]]
