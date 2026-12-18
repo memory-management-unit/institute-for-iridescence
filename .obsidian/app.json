@@ -3,5 +3,6 @@
   "userIgnoreFilters": [
     "src/css/",
     "src/js/"
-  ]
+  ],
+  "settingsPopoutWindow": false
 }
