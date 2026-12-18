@@ -14,7 +14,7 @@
 
 # Footer
 - Site Index
-- Cop
+- Copyright / all rights reserved
 
 **Slogans**
 - Engineering living materials that harvest, store, and transform light.
@@ -28,22 +28,38 @@
 
 **The Institute of Iridescence**
 
-We are a private research organization dedicated to the development of iridescent solar skin. Our work sits at the intersection of light, botany, material, energy, informing the design of photovoltaic surfaces.
-
+We are a private research labratory dedicated to the development of iridescent solar skin. Our work sits at the intersection of light, botany, material, energy, informing the design of photovoltaic surfaces. 
 **Research**
 
 We develop bio-inspired photonic materials that capture, convert, and store solar energy. Our iridescent solar skin organs form with advanced photonics to capture and create energy for a more sustainable future.
 
 
 **Research Areas**
+- Science
+- Technology
+- Sustainable Energy
+- 
+- Iridescence
+- Physics
+- Botany / Plant Biology
+
+Advocating for a better tomorrow - copting the iridescent framework for technospirtual optimism
+
+
+
+
+
 - Photonic Surfaces - bio-inspired materials that produce structural colour and harvest light spectrum
-- Solar Skin - Flexible self healing photovoltaic membranes that maximize efficiency of living systems (Phase 3: Biomimetic photonic membrane - investigating cellular iridescence, micro-optical diffraction lattices, and bio-mimetric solar energy harvesting membrances. Syntheizing living chloroplast-quantum dots within triply periodic minimal surface gyroid scaffolding.)
+- Solar Skin - Flexible self healing photovoltaic membranes that maximize efficiency of living systems (Phase 3: Biomimetic photonic membrane - investigating cellular iridescence, micro-optical diffraction lattices, and bio-mimetric solar energy harvesting membrances. Synthesizing living epidermal photonic crystals using triply periodic gyroid geometries to capture, refract, and transduce multi-spectral radiation into bio-electric quantum resonance.
 - Bioptic Materials - Hybrid organix systems that grow, adapt, ? to environmental stimulu
 - Sustainable Energy - Clean, scaleable solutioning from the principles of iridescent science
 
 **Technology**
 
 Our solar skins combine iridescent photonic structures with photosynthetic biomimicry to achieve high-? energy from the visible light spectrum
+
+- SOLARSKIN
+- īrid_07 (Model 7 of in the Gardener Series)
 
 **Publications**
 
