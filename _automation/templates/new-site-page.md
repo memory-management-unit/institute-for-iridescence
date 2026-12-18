@@ -1,10 +1,11 @@
 ---
-fileClass: site-page
 title: New Page
+author: Institute for Iridescence
+seo-description: A description that search engines will display. Aim for 145-155 characters.
 site-path: new-page
-zone: institute
 css: []
 js: []
+zone: institute
 clearance: public
 tended:
 nav: true
