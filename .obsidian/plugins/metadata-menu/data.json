@@ -3,10 +3,10 @@
   "fileClassQueries": [],
   "displayFieldsInContextMenu": true,
   "globallyIgnoredFields": [],
-  "classFilesPath": null,
+  "classFilesPath": "fileclasses/",
   "isAutosuggestEnabled": true,
   "fileClassAlias": "fileClass",
-  "settingsVersion": "5.0",
+  "settingsVersion": "5.1",
   "firstDayOfWeek": 1,
   "enableLinks": true,
   "enableTabHeader": true,
@@ -20,7 +20,9 @@
   "frontmatterListDisplay": "asArray",
   "fileClassExcludedFolders": [],
   "showIndexingStatusInStatusBar": true,
-  "fileIndexingExcludedFolders": [],
+  "fileIndexingExcludedFolders": [
+    "_templates/"
+  ],
   "fileIndexingExcludedExtensions": [
     ".excalidraw.md"
   ],

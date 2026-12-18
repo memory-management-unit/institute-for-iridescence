@@ -1,27 +1,30 @@
 ---
-zone: institute            # institute | garden | portal | raw
-page: new-page             # url slug; filename if omitted
-title: "New Page"          # browser tab + default # title slot
-css: []                    # extra stylesheets, e.g. [portal-login.css]
-js: []                     # extra scripts, e.g. [terminal.js, three.min.js]
-stage: seedling            # seedling | sprout | evergreen | field-report | published
-clearance: public          # public | restricted | redacted  (narrative skin only)
+fileClass: site-page
+zone: institute
+page: new-page
+title: New Page
+css: []
+js: []
+stage: seedling
+clearance: public
 tended: <% tp.date.now("YYYY-MM-DD") %>
 tags: []
-nav: true                  # show in zone nav?
-hidden: false              # true = forage-only (in build, absent from nav/index)
-order: 0                   # sort position in nav
-portal_link: ""            # absolute URL if cross-zone link needed
+nav: true
+hidden: false
+order: 0
+portal_link: ""
 ---
-
 # title
 New Page
 
-# intro
+::: nav
+:::
+# H1 section
 Write the page copy here. Markdown, `[[wikilinks]]`, `![[assets/…]]` all work.
 
-# body
-…
+## H2 div
+
+
 
 # footer
 © the institute for iridescence
