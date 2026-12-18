@@ -4,7 +4,7 @@
   "accentColor": "#57ffb6",
   "translucency": false,
   "baseFontSizeAction": true,
-  "interfaceFontFamily": "",
+  "interfaceFontFamily": "CMU Sans Serif",
   "textFontFamily": "CMU Serif,CMU Typewriter Text,CMU Classical Serif,CMU Concrete,CMU Bright,CMU Sans Serif,CMU Sans Serif Demi Condensed,CMU Serif Extra,CMU Serif Upright Italic,CMU Typewriter Text Variable Width",
   "monospaceFontFamily": "Calling Code"
 }
