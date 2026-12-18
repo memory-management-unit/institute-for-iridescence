@@ -10,7 +10,7 @@
   "show_installation_warnings": true,
   "error_message_duration": 20,
   "notification_message_duration": 10,
-  "execution_notification_mode": "disabled",
+  "execution_notification_mode": "quick",
   "output_channel_clipboard_also_outputs_to_notification": true,
   "output_channel_notification_decorates_output": true,
   "enable_events": true,
@@ -26,12 +26,12 @@
     {
       "id": "4xfxdnkrfg",
       "platform_specific_commands": {
-        "default": "python3 '/Users/haileyguzik/Documents/GitHub/institute-for-iridescence/scripts/make-inspo-card.py' \"{{event_file_path:absolute}}\""
+        "default": "python3 '/Users/haileyguzik/Documents/GitHub/institute-for-iridescence/_automation/scripts/make-inspo-card.py' \"{{event_file_path:absolute}}\""
       },
       "shells": {},
       "alias": "",
       "icon": null,
-      "confirm_execution": false,
+      "confirm_execution": true,
       "ignore_error_codes": [],
       "input_contents": {
         "stdin": null
@@ -52,7 +52,7 @@
       },
       "output_channel_order": "stdout-first",
       "output_handling_mode": "buffered",
-      "execution_notification_mode": null,
+      "execution_notification_mode": "quick",
       "events": {
         "file-created": {
           "enabled": true

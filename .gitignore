@@ -1,11 +1,18 @@
+# npm
 node_modules/
+
+# Obsidian per-machine state
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
 .obsidian/cache
 .trash/
-.DS_Store
-Thumbs.db
-desktop.ini
+
+# Tool / agent state
 _copilot/
 .copilot/
 .opencode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
