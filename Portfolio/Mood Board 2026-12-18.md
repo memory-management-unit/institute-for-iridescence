@@ -13,12 +13,13 @@ _A collection of images, colors, and references that define the visual direction
 
 ### Image Grid
 
-|                           |             |                |       |                |       |
-| ------------------------- | ----------- | -------------- | ----- | -------------- | ----- |
-| ![[UI_PlantSpecimen.jpg]] |             | ![[image-2.png | 200]] | ![[image-3.png | 200]] |
-| *Caption 1*               | *Caption 2* | *Caption 3*    |       |                |       |
-| ![[image-4.png            | 200]]       | ![[image-5.png | 200]] | ![[image-6.png | 200]] |
-| *Caption 4*               | *Caption 5* | *Caption 6*    |       |                |       |
+
+|                           |                      |                        |                         |                |       |
+| ------------------------- | -------------------- | ---------------------- | ----------------------- | -------------- | ----- |
+| ![[UI_PlantSpecimen.jpg]] | ![[UI_PlantMap.jpg]] | ![[UI_ArtistSite.jpg]] | ![[UI_cyber-sight.jpg]] | ![[image-3.png | 200]] |
+| *Caption 1*               | *Caption 2*          | *Caption 3*            |                         |                |       |
+| ![[image-4.png            | 200]]                | ![[image-5.png         | 200]]                   | ![[image-6.png | 200]] |
+| *Caption 4*               | *Caption 5*          | *Caption 6*            |                         |                |       |
 
 ---
 
