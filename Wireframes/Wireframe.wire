@@ -2,9 +2,9 @@
   "version": 1,
   "skin": "wire",
   "view": {
-    "x": -142,
-    "y": 79,
-    "zoom": 0.731
+    "x": 0,
+    "y": 65,
+    "zoom": 0.652
   },
   "elements": [
     {
@@ -72,11 +72,11 @@
     {
       "id": 13,
       "type": "tabs",
-      "x": 856,
-      "y": 136,
-      "w": 520,
+      "x": 1144,
+      "y": 216,
+      "w": 144,
       "h": 56,
-      "value": "Overview* | Activity | Files | Notes"
+      "value": "Home* | Portal"
     }
   ],
   "links": []
