@@ -88,9 +88,14 @@ database:
           garden/inspo/cards/Begonia-IridBlue.md: wjgA
           garden/inspo/cards/Untitled.md: wjgAV
           garden/inspo/cards/Irid_mythic.md: wjgAVV
-          garden/inspo/cards/d69926ca082ceaca93756180cec898d3.md: wjgAVVV
+          garden/inspo/cards/Iridescent_light.md: wjgAVVV
           garden/inspo/cards/UI_Humanoid.md: wjgAVVVV
           garden/inspo/cards/HGuzik_axesofinterference_2026.md: wjgAVVVVV
+          garden/inspo/cards/Light_halo.md: wjgAVVVVVV
+          garden/inspo/cards/634792ac829762e622a72fa576880ddd.md: wjgAVVVVVVV
+          garden/inspo/cards/7cd81de01b350e4ad89dee0442af23a9.md: wjgAVVVVVVVV
+          garden/inspo/cards/IMG-20261218114011969.md: wjgAVVVVVVVVV
+          garden/inspo/cards/IMG-20261218121643063.md: wjgAVVVVVVVVVV
       galleryImageField: image
       galleryImageAspectRatio: 0.75
       galleryCardSize: 160

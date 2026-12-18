@@ -1,12 +1,12 @@
 ---
 type: inspo-card
-image: "[[d69926ca082ceaca93756180cec898d3.gif]]"
+image: "[[IMG-20261218114011969.gif]]"
 source: ""
 tags:
   - inspo
 ---
 
-![[d69926ca082ceaca93756180cec898d3.gif]]
+![[IMG-20261218114011969.gif]]
 
 # d69926ca082ceaca93756180cec898d3
 
