@@ -1,20 +1,20 @@
 ---
 fileClass: site-page
-zone: institute
-page: new-page
 title: New Page
+site-path: new-page
+zone: institute
 css: []
 js: []
-stage: seedling
 clearance: public
-tended: <% tp.date.now("YYYY-MM-DD") %>
+nav: true
+nav-order: 0
+hidden: false
+portal_link: ""
 tags:
   - page
   - institute
-nav: true
-hidden: false
-order: 0
-portal_link: ""
+tended:
+stage: seedling
 ---
 ::: nav
 :::
