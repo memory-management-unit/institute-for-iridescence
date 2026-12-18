@@ -21,6 +21,12 @@ database:
     - key: image
       label: Image
       type: text
+    - key: file.tags
+      label: file.tags
+      type: multi-select
+    - key: file.size
+      label: file.size
+      type: number
   computedFields: []
   statusPresets: []
   defaultStatusPresetId: ""
@@ -38,10 +44,16 @@ database:
       sortColumn: ""
       sortDirection: asc
       sortRules: []
-      columnOrder: []
+      columnOrder:
+        - file.name
+        - image
+        - file.tags
+        - file.size
       columnWidths:
         image: 190
-      hiddenColumns: []
+      hiddenColumns:
+        - image
+        - file.size
       sortColumnOrder: ""
       statusFilter: ""
       groupByField: ""
@@ -137,6 +149,9 @@ database:
       formRequiredFields: []
       viewStates:
         table: {}
-        gallery: {}
+        gallery:
+          hiddenColumns:
+            - image
+            - file.size
 ---
 
