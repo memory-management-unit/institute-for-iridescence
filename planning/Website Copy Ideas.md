@@ -10,7 +10,6 @@
 
 # Status Bar
 - Last updated
-- 
 
 # Footer
 - Site Index
@@ -25,6 +24,7 @@
 - Structural colour for a cleaner tomorrow.
 - Researching living materials that harvest, store, and return light.
 - Photosynthetic skin for a brighter tomorrow.
+- Advancing research to re-oxygenize the Earth since the start of the Solar Maximum
 
 **The Institute of Iridescence**
 
@@ -38,14 +38,12 @@ We develop bio-inspired photonic materials that capture, convert, and store sola
 - Science
 - Technology
 - Sustainable Energy
-- 
+
 - Iridescence
 - Physics
 - Botany / Plant Biology
 
 Advocating for a better tomorrow - copting the iridescent framework for technospirtual optimism
-
-
 
 
 
