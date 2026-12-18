@@ -87,6 +87,10 @@ database:
           garden/inspo/cards/Begonia-IridBlue2.md: tTMb
           garden/inspo/cards/Begonia-IridBlue.md: wjgA
           garden/inspo/cards/Untitled.md: wjgAV
+          garden/inspo/cards/Irid_mythic.md: wjgAVV
+          garden/inspo/cards/d69926ca082ceaca93756180cec898d3.md: wjgAVVV
+          garden/inspo/cards/UI_Humanoid.md: wjgAVVVV
+          garden/inspo/cards/HGuzik_axesofinterference_2026.md: wjgAVVVVV
       galleryImageField: image
       galleryImageAspectRatio: 0.75
       galleryCardSize: 160

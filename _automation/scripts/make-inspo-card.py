@@ -21,16 +21,19 @@ def clean_title(stem):
     return title
 
 
+def find_vault(path):
+    """Walk up from the file looking for a folder that has garden/inspo/img."""
+    parts = os.path.normpath(path).split(os.sep)
+    for i in range(len(parts), 0, -1):
+        candidate = os.sep.join(parts[:i])
+        if os.path.isdir(os.path.join(candidate, "garden", "inspo", "img")):
+            return candidate
+    return None
+
+
 def main(path):
     path = os.path.normpath(path)
-    parts = path.split(os.sep)
-    # Locate the vault root by walking up until the image path is found.
-    vault = None
-    for i in range(len(parts) - 1, -1, -1):
-        candidate = os.sep.join(parts[: i + 1])
-        if os.path.isdir(os.path.join(candidate, "garden", "inspo", "img")):
-            vault = candidate
-            break
+    vault = find_vault(path)
     if vault is None:
         print(f"no vault root found for: {path}")
         return 1
