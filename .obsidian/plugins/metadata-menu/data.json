@@ -20,9 +20,7 @@
   "frontmatterListDisplay": "asArray",
   "fileClassExcludedFolders": [],
   "showIndexingStatusInStatusBar": true,
-  "fileIndexingExcludedFolders": [
-    "_templates/"
-  ],
+  "fileIndexingExcludedFolders": [],
   "fileIndexingExcludedExtensions": [
     ".excalidraw.md"
   ],

@@ -8,23 +8,30 @@ js: []
 stage: seedling
 clearance: public
 tended: <% tp.date.now("YYYY-MM-DD") %>
-tags: []
+tags:
+  - page
+  - institute
 nav: true
 hidden: false
 order: 0
 portal_link: ""
 ---
+::: nav
+:::
+
 # title
 New Page
 
-::: nav
-:::
+
 # H1 section
 Write the page copy here. Markdown, `[[wikilinks]]`, `![[assets/…]]` all work.
 
 ## H2 div
+Write the page copy here. Markdown, `[[wikilinks]]`, `![[assets/…]]` all work.
 
+### H3 div
+Write the page copy here. Markdown, `[[wikilinks]]`, `![[assets/…]]` all work.
 
-
-# footer
-© the institute for iridescence
+---
+::: footer
+:::

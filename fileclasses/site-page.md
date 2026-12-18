@@ -22,7 +22,6 @@ fields:
         "1": institute
         "2": garden
         "3": portal
-        "4": raw
   - name: stage
     type: Select
     id: mmstage2
@@ -32,9 +31,7 @@ fields:
       valuesList:
         "1": seedling
         "2": sprout
-        "3": evergreen
-        "4": field-report
-        "5": published
+        "3": published
   - name: clearance
     type: Select
     id: mmclear3
@@ -63,8 +60,8 @@ Metadata Menu fileClass for pages built from [[_templates/new-site-page]].
 
 The frontmatter above defines the dropdown options; this note's body is ignored by the plugin.
 
-- `zone`: institute, garden, portal, raw
-- `stage`: seedling, sprout, evergreen, field-report, published
+- `zone`: institute, garden, portal
+- `stage`: seedling, sprout, published
 - `clearance`: public, restricted, redacted
 - `nav`, `hidden`: Boolean toggles
 
