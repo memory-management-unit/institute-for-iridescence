@@ -90,20 +90,21 @@ Starting point for the user on home page
 
 ## Vault Structure
 
-``` 
+```
+
 vault/
-	_copilot/
 	_automation/
+		scripts/ 
 		templates/
-			new-institute-page.md
-			new-portal-page.md
-		scripts/
-	garden/
-		planning/*.md
-		seeds/*.md
+			new-site-page.md
+	_copilot/
+	database/
+		Moodboard.db
+	garden/*.md	
 	pages/
 		institute/*.md
 		portal/*.md
+	planning/*.md
 	site/
 		components/
 			page/ (<!-- layout template, not a :::component -->)
