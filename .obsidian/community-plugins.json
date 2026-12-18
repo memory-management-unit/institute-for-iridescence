@@ -1,7 +1,6 @@
 [
   "templater-obsidian",
   "dataview",
-  "obsidian-shellcommands",
   "obsidian-git",
   "wireframy",
   "copilot",
@@ -13,5 +12,6 @@
   "obsidian-kanban",
   "quickadd",
   "attachment-management",
-  "note-database"
+  "note-database",
+  "obsidian-shellcommands"
 ]
