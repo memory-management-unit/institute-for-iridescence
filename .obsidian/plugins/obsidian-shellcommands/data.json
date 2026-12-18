@@ -28,9 +28,7 @@
       "platform_specific_commands": {
         "default": "python3 '/Users/haileyguzik/Documents/GitHub/institute-for-iridescence/scripts/make-inspo-card.py' \"{{event_file_path:absolute}}\""
       },
-      "shells": {
-        "darwin": "/bin/zsh"
-      },
+      "shells": {},
       "alias": "Inspo: make card for new image",
       "icon": "lucide-image-plus",
       "confirm_execution": false,
@@ -39,8 +37,14 @@
         "stdin": null
       },
       "output_handlers": {
-        "stdout": "notification",
-        "stderr": "notification"
+        "stdout": {
+          "handler": "ignore",
+          "convert_ansi_code": true
+        },
+        "stderr": {
+          "handler": "notification",
+          "convert_ansi_code": true
+        }
       },
       "output_wrappers": {
         "stdout": null,
@@ -48,7 +52,7 @@
       },
       "output_channel_order": "stdout-first",
       "output_handling_mode": "buffered",
-      "execution_notification_mode": "always",
+      "execution_notification_mode": null,
       "events": {
         "file-created": {
           "enabled": true

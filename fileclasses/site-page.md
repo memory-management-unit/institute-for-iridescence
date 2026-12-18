@@ -56,7 +56,7 @@ fields:
 
 # site-page
 
-Metadata Menu fileClass for pages built from [[_templates/new-site-page]].
+Metadata Menu fileClass for pages built from [[new-site-page]].
 
 The frontmatter above defines the dropdown options; this note's body is ignored by the plugin.
 
