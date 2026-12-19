@@ -1,8 +1,7 @@
 const actions = {
   "button": (button) => {
-    const isActive = document.body.classList.toggle("dark-mode");
-    button.setAttribute("aria-pressed", String(isActive));
-    window.alert("Button 1 JavaScript is working.");
+	
+    window.alert("Button is working.");
   },
 };
 
