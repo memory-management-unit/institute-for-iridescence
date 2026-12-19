@@ -1,0 +1,141 @@
+/* BUTTON STYLES */
+/*  copy-paste the styles you want to use to component.css*/
+
+
+/* ------- RETRO BUTTON ------- */
+.retro_button {
+  font-family: inherit;
+  border: none;
+  outline: 1px dotted rgb(37, 37, 37);
+  outline-offset: -4px;
+  background: hsl(0deg 0% 75%);
+  box-shadow: inset -1px -1px #292929, inset 1px 1px #fff, inset -2px -2px rgb(158, 158, 158), inset 2px 2px #ffffff;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 5px 30px;
+}
+
+.retro_button:active {
+  box-shadow: inset -1px -1px #fff, inset 1px 1px #292929, inset -2px -2px #ffffff, inset 2px 2px rgb(158, 158, 158);
+}
+
+
+/* ------- GLOWING BUTTON ------- */
+.glowing_button {
+  --accent: #6b8eff;
+  --boder-radius: 2px;
+  --corner-size: 10px;
+  --pad: 6px;
+  --transition: 0.25s;
+  --easing: ease;
+
+  position: relative;
+  padding: 0.75rem 2rem;
+  cursor: pointer;
+
+  display: inline-flex;
+  gap: 0;
+
+  font-family: "Garamond", serif;
+  font-style: italic;
+  font-size: 1.5rem;
+  color: color-mix(in oklab, var(--accent) 50%, #fff 50%);
+
+  background-color: #00000008;
+  border: 1px solid color-mix(in oklab, var(--accent) 30%, #fff0 70%);
+  border-radius: var(--boder-radius);
+
+  transition:
+    text-shadow var(--transition) var(--easing),
+    box-shadow var(--transition) var(--easing);
+  will-change: text-shadow, box-shadow;
+  box-shadow:
+    0 0 0 color-mix(in oklab, var(--accent) 20%, #fff 80%),
+    0 0 0 color-mix(in oklab, var(--accent) 20%, #fff 80%),
+    0 0 0 color-mix(in oklab, var(--accent) 20%, #fff 80%),
+    0 0 0 color-mix(in oklab, var(--accent) 20%, #fff9 80%);
+}
+
+.glowing_button::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  inset: -1px;
+  border: 1px solid var(--accent);
+  border-radius: inherit;
+  mask-image: linear-gradient(
+      to right,
+      #fff var(--corner-size),
+      #fff0 var(--corner-size),
+      #fff0 calc(100% - var(--corner-size)),
+      #fff calc(100% - var(--corner-size))
+    ),
+    linear-gradient(
+      to bottom,
+      #fff var(--corner-size),
+      #fff0 var(--corner-size),
+      #fff0 calc(100% - var(--corner-size)),
+      #fff calc(100% - var(--corner-size))
+    );
+  mask-composite: intersect;
+  transition:
+    inset var(--transition) var(--easing),
+    border-radius var(--transition) var(--easing);
+  will-change: inset;
+}
+
+.glowing_button .letter {
+  animation: letter-anim 2s ease infinite;
+  animation-delay: calc(var(--i) * 0.1s);
+  transition: color var(--transition) var(--easing);
+}
+
+.glowing_button:hover {
+  text-shadow: 0 0 2px white;
+  box-shadow:
+    0 0 2px 1px color-mix(in oklab, var(--accent) 10%, #fff 90%),
+    0 0 4px 1px color-mix(in oklab, var(--accent) 20%, #fff 80%),
+    0 0 12px 0px color-mix(in oklab, var(--accent) 40%, #fff 60%),
+    0 0 48px 0px color-mix(in oklab, var(--accent) 40%, #fff9 60%);
+  &::after {
+    inset: calc(-1 * var(--pad) - 2px);
+    border-radius: calc(var(--boder-radius) + var(--pad));
+  }
+  .letter {
+    animation: none;
+  }
+}
+
+.glowing_button:active {
+  text-shadow: 0 0 1px white;
+  box-shadow:
+    0 0 2px 0px color-mix(in oklab, var(--accent) 30%, #fff0 70%),
+    0 0 4px 0px color-mix(in oklab, var(--accent) 30%, #fff0 70%),
+    0 0 12px 0px color-mix(in oklab, var(--accent) 30%, #fff0 70%),
+    0 0 48px 0px color-mix(in oklab, var(--accent) 30%, #fff0 70%);
+  &::after {
+    inset: -1px;
+    border-radius: inherit;
+  }
+  .letter {
+    animation: none;
+    color: var(--accent);
+  }
+}
+
+@keyframes letter-anim {
+  50% {
+    color: var(--accent);
+  }
+}
+
+/* ------- CUSTOM IMAGE BUTTON ------- */
+.image_button {
+	width: 100px;
+	height: 100px;
+	background-image: url( 'https://media.geeksforgeeks.org/wp-content/uploads/20240905154658/gfglogo.jpg');   /* Replace with your image URL */
+	background-size: cover;
+	border: none;
+	cursor: pointer;
+}
