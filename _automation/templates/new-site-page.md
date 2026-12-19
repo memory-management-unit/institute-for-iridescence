@@ -1,7 +1,7 @@
 ---
 title: New Page
 author: Institute for Iridescence
-seo-description: A description that search engines will display. Aim for 145-155 characters.
+description: A description that search engines will display. Aim for 145-155 characters.
 site-path: new-page
 css: []
 js: []
