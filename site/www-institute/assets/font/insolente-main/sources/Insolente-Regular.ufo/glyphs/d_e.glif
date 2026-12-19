@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="d_e" format="2">
+	<advance width="904"/>
+	<unicode hex="F1710"/>
+	<anchor x="853" y="16" name="bottom"/>
+	<anchor x="1219" y="17" name="ogonek"/>
+	<anchor x="853" y="516" name="top"/>
+	<outline>
+		<component base="d"/>
+		<component base="demi_e" xOffset="375" yOffset="-8"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+			<array>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>0</integer>
+					<key>name</key>
+					<string>d</string>
+				</dict>
+			</array>
+			<key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+			<string>d</string>
+			<key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+			<string>e</string>
+		</dict>
+	</lib>
+</glyph>

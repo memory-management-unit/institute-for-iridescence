@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="asterisk" format="2">
+	<advance width="417"/>
+	<unicode hex="002A"/>
+	<outline>
+		<component base="period" xScale="1.32" yScale="1.32" xOffset="91" yOffset="534"/>
+		<component base="period" xScale="0.9334" xyScale="-0.9334" yScale="0.9334" yxScale="0.9334" xOffset="73" yOffset="633"/>
+	</outline>
+</glyph>

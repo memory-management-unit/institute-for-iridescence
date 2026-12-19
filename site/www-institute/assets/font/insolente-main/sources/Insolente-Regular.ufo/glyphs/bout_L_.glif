@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bout_L" format="2">
+	<advance width="804"/>
+	<outline>
+		<contour>
+			<point x="592" y="-140" type="curve"/>
+			<point x="608" y="-138" type="line"/>
+			<point x="612" y="-56"/>
+			<point x="660" y="35"/>
+			<point x="718" y="37" type="curve"/>
+			<point x="724" y="50" type="line"/>
+			<point x="584" y="138"/>
+			<point x="166" y="164"/>
+			<point x="109" y="-113" type="curve"/>
+			<point x="124" y="-111" type="line"/>
+			<point x="263" y="34"/>
+			<point x="534" y="48"/>
+		</contour>
+	</outline>
+</glyph>

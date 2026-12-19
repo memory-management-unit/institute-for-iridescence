@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="demi_e" format="2">
+	<advance width="579"/>
+	<outline>
+		<contour>
+			<point x="41" y="146" type="curve"/>
+			<point x="506" y="409" type="line"/>
+			<point x="509" y="425" type="line"/>
+			<point x="373" y="402"/>
+			<point x="253" y="554"/>
+			<point x="263" y="607" type="curve"/>
+			<point x="250" y="607" type="line"/>
+			<point x="239" y="549"/>
+			<point x="72" y="457"/>
+			<point x="5" y="496" type="curve"/>
+			<point x="25" y="445"/>
+			<point x="24" y="180"/>
+		</contour>
+		<contour>
+			<point x="94" y="244" type="line"/>
+			<point x="50" y="309"/>
+			<point x="57" y="395"/>
+			<point x="100" y="433" type="curve"/>
+			<point x="198" y="485" type="line"/>
+			<point x="212" y="441"/>
+			<point x="232" y="395"/>
+			<point x="321" y="372" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+			<string>e</string>
+			<key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+			<string>e</string>
+		</dict>
+	</lib>
+</glyph>

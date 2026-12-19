@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ascender</key>
+	<integer>800</integer>
+	<key>capHeight</key>
+	<integer>700</integer>
+	<key>descender</key>
+	<integer>-200</integer>
+	<key>familyName</key>
+	<string>Insolente</string>
+	<key>openTypeHeadCreated</key>
+	<string>2023/11/22 08:19:53</string>
+	<key>openTypeNameDescription</key>
+	<string>Insolente is spicy, sharp. It's incisive and determined to convey tough, committed, queer-trans-feminist, intersectional ideas.</string>
+	<key>openTypeNameLicenseURL</key>
+	<string>https://genderfluid.space/documents/2024_BBB_CUTE_FR.pdf</string>
+	<key>openTypeNameRecords</key>
+	<array>
+		<dict>
+			<key>encodingID</key>
+			<integer>1</integer>
+			<key>languageID</key>
+			<integer>1036</integer>
+			<key>nameID</key>
+			<integer>9</integer>
+			<key>platformID</key>
+			<integer>3</integer>
+			<key>string</key>
+			<string>Marie Godefroy</string>
+		</dict>
+		<dict>
+			<key>encodingID</key>
+			<integer>1</integer>
+			<key>languageID</key>
+			<integer>1036</integer>
+			<key>nameID</key>
+			<integer>0</integer>
+			<key>platformID</key>
+			<integer>3</integer>
+			<key>string</key>
+			<string>Marie Godefroy</string>
+		</dict>
+		<dict>
+			<key>encodingID</key>
+			<integer>1</integer>
+			<key>languageID</key>
+			<integer>1036</integer>
+			<key>nameID</key>
+			<integer>13</integer>
+			<key>platformID</key>
+			<integer>3</integer>
+			<key>string</key>
+			<string>CUTE</string>
+		</dict>
+		<dict>
+			<key>encodingID</key>
+			<integer>1</integer>
+			<key>languageID</key>
+			<integer>1036</integer>
+			<key>nameID</key>
+			<integer>10</integer>
+			<key>platformID</key>
+			<integer>3</integer>
+			<key>string</key>
+			<string>Insolente est piquante, tranchante. Elle se veut incisive et déterminée à véhiculer des idées coriaces, engagées, queer-trans-féministe, intersectionnelles.</string>
+		</dict>
+	</array>
+	<key>postscriptBlueValues</key>
+	<array>
+		<real>-30.0</real>
+		<real>0.0</real>
+		<real>500.0</real>
+		<real>530.0</real>
+		<real>700.0</real>
+		<real>730.0</real>
+		<real>800.0</real>
+		<real>830.0</real>
+	</array>
+	<key>postscriptFontName</key>
+	<string>Insolente-Regular</string>
+	<key>postscriptOtherBlues</key>
+	<array>
+		<real>-230.0</real>
+		<real>-200.0</real>
+	</array>
+	<key>styleName</key>
+	<string>Regular</string>
+	<key>unitsPerEm</key>
+	<integer>1000</integer>
+	<key>versionMajor</key>
+	<integer>1</integer>
+	<key>versionMinor</key>
+	<integer>0</integer>
+	<key>xHeight</key>
+	<integer>500</integer>
+</dict>
+</plist>

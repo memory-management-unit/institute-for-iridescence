@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="three_02" format="2">
+	<advance width="423"/>
+	<outline>
+		<contour>
+			<point x="263" y="243" type="curve"/>
+			<point x="267" y="407" type="line"/>
+			<point x="232" y="341"/>
+			<point x="182" y="344"/>
+			<point x="108" y="354" type="curve"/>
+			<point x="105" y="289" type="line"/>
+			<point x="182" y="298"/>
+			<point x="231" y="312"/>
+		</contour>
+		<component base="bout_3" yScale="-1" xOffset="-115" yOffset="652"/>
+		<component base="bout_3" xOffset="-110"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+			<array>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>1</integer>
+					<key>name</key>
+					<string>bout_3</string>
+				</dict>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>2</integer>
+					<key>name</key>
+					<string>bout_3</string>
+				</dict>
+			</array>
+		</dict>
+	</lib>
+</glyph>

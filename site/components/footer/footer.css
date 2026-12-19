@@ -25,11 +25,24 @@
 
 
 @font-face {
-	font-family: "EnclavAcadam-Regular";
-	src: url("../../www-institute/assets/font/enclavacadam-main/otf/EnclavAcadam-Regular.otf") format("opentype");
+	font-family: "Ornamental";
+	src: url("../../www-institute/assets/font/ornamental.otf") format("opentype");
 }
 
+@font-face {
+	font-family: "TMT-FT88RISD";
+	src: url("../../www-institute/assets/font/TMT-FT88RISD/variable/TMT-FT88RISDVF.woff2") format("woff2");
+}
 
+@font-face {
+	font-family: "TMT-FT88RISD-Dispersed";
+	src: url("../../www-institute/assets/font/TMT-FT88RISD/static/TMT-FT88RISD-Dispersed.woff2") format("woff2");
+}
+
+@font-face {
+	font-family: "Test";
+	src: url("../../www-institute/assets/font/TMT-FT88RISD/static/TMT-FT88RISD-Semi-Dispersed.woff2") format("woff2");
+}
 
 
 
@@ -73,7 +86,7 @@
 
 
 :root {
-	--font: "EnclavAcadam-Regular"; /* verdana, roboto*/
+	--font: "Test"; /* verdana, roboto*/
 	--footer-bg-color: rgb(98, 110, 137);
 	--footer-text-color: white;
 	--footer-text-shadow:

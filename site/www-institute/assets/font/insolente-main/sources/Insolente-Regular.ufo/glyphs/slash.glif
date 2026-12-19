@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="slash" format="2">
+	<advance width="521"/>
+	<unicode hex="002F"/>
+	<outline>
+		<component base="barre" xScale="0.9129" xyScale="-0.4257" yScale="1.6524" yxScale="0.7705" xOffset="-228" yOffset="-401"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+			<array>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>0</integer>
+					<key>name</key>
+					<string>barre</string>
+				</dict>
+			</array>
+		</dict>
+	</lib>
+</glyph>

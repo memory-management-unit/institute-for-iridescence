@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="e_s.01" format="2">
+	<advance width="961"/>
+	<anchor x="200" y="0" name="bottom"/>
+	<anchor x="566" y="1" name="ogonek"/>
+	<anchor x="200" y="500" name="top"/>
+	<outline>
+		<component base="s" xOffset="441" yOffset="18"/>
+		<component base="demi_e.01"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+			<array>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>0</integer>
+					<key>name</key>
+					<string>s</string>
+				</dict>
+			</array>
+			<key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+			<string>e</string>
+			<key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+			<string>s</string>
+		</dict>
+	</lib>
+</glyph>

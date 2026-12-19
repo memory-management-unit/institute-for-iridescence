@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="idieresis" format="2">
+	<advance width="348"/>
+	<unicode hex="00EF"/>
+	<outline>
+		<component base="bout_i" xOffset="-1"/>
+		<component base="period" xScale="0.9272" xyScale="0.3746" yScale="0.9272" yxScale="-0.3746" xOffset="-22" yOffset="626"/>
+		<component base="period" xScale="0.9272" xyScale="0.3746" yScale="0.9272" yxScale="-0.3746" xOffset="154" yOffset="658"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+			<array>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>0</integer>
+					<key>name</key>
+					<string>bout_i</string>
+				</dict>
+			</array>
+			<key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+			<string>=i</string>
+		</dict>
+	</lib>
+</glyph>
