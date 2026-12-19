@@ -1,13 +1,28 @@
 
-/* Footer Styles */
+
 :root {
+	--font: verdana, sans-serif;
 	--footer-bg-color: rgb(98, 110, 137);
 	--footer-text-color: white;
 	--footer-text-shadow:
 			-1px 1px 1.5px rgba(0, 0, 0, 0.6),
         	1px -1px 1.5px rgba(255, 255, 255, 0.6);
 }
+/* Header Styling */
 
+body {
+	margin: 20px;
+	padding: 0;
+	font-family: var(--font);
+	font-style: normal;
+	font-weight: normal;
+	font-size: 1rem;
+	text-align: left;
+}
+
+
+
+/* Footer Styling */
 .footer {
 	position: fixed;
 	left: 0;
