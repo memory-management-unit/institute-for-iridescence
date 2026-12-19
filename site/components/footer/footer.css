@@ -14,9 +14,37 @@
 }
 
 @font-face {
-	font-family: "Phase-FGX";
-	src: url("../../www-institute/assets/font/Phase-FGX_39-20-8.ttf") format("truetype");
+	font-family: "dematerialized";
+	src: url("../../www-institute/assets/font/dematerialized.otf") format("opentype");
 }
+
+@font-face {
+	font-family: "21Display-Regular";
+	src: url("../../www-institute/assets/font/21Display/21Display-Regular.otf") format("opentype");
+}
+
+
+@font-face {
+	font-family: "EnclavAcadam-Regular";
+	src: url("../../www-institute/assets/font/enclavacadam-main/otf/EnclavAcadam-Regular.otf") format("opentype");
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* Absolutely yes */
 @font-face {
@@ -45,7 +73,7 @@
 
 
 :root {
-	--font: "Phase-FGX"; /* verdana, roboto*/
+	--font: "EnclavAcadam-Regular"; /* verdana, roboto*/
 	--footer-bg-color: rgb(98, 110, 137);
 	--footer-text-color: white;
 	--footer-text-shadow:
