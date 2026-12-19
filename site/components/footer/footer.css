@@ -1,3 +1,5 @@
+
+/* Footer Styles */
 .footer {
 	position: fixed;
 	left: 0;
@@ -14,6 +16,7 @@
 	text-align: left;
 }
 
+/* Zero Out Margins + Padding */
 .footer .footer-content,
 .footer .footer-content p, 
 .footer .footer-content h2, 
@@ -22,10 +25,12 @@
 	padding: 0;
 }
 
+/* Background */
 .footer .footer-content {
 	background-color: rgb(98, 114, 137);
 }
 
+/* Font Styling */
 .footer .footer-content h2 {
 	margin-bottom: 6px;
 	font-style:italic;
@@ -40,7 +45,7 @@
 	font-size: 1rem;
 }
 
-
+/* Back to Top Button */
 .footer .footer-button {
 	position: relative;
 	left: 50%;
@@ -55,15 +60,14 @@
 }
 
 
-
+/* 2-col Layout */
 * {
   box-sizing: border-box;
 }
 
-/* Create two unequal columns that floats next to each other */
 .footer .footer-content .column {
   float: left;
-  padding: 10px;
+  padding: 50px;
   margin: 0;
 }
 
@@ -78,7 +82,6 @@
 
 }
 
-/* Clear floats after the columns */
 .footer .footer-content:after {
   content: "";
   display: table;
