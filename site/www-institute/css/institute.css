@@ -11,7 +11,7 @@
 
 @font-face {
   font-family: "Hanken Grotesk", Verdana, sans-serif;
-  src: url("assets/font/_sans%20serif/Hanken_Grotesk/HankenGrotesk-Italic-VariableFont_wght.ttf") format("truetype");
+  src: url("../assets/font/_sans%20serif/Hanken_Grotesk/HankenGrotesk-Italic-VariableFont_wght.ttf") format("truetype");
   font-style: italic;
   font-weight: 100 900;
   font-display: swap;
@@ -21,13 +21,13 @@
 
 @font-face {
   font-family: "Bank Gothic Regular", "Arial Black", sans-serif;
-  src: url("assets/font/Bank-Gothic-Regular.ttf") format("truetype");
+  src: url("../assets/font/Bank-Gothic-Regular.ttf") format("truetype");
   font-display: swap;
 }
 
 @font-face {
   font-family: "Michroma";
-  src: url("assets/font/Michroma-Regular.ttf") format("truetype");
+  src: url("../assets/font/Michroma-Regular.ttf") format("truetype");
   font-display: swap;
 }
 
@@ -37,13 +37,13 @@
 /* Pixel / Wayfinding */
 @font-face {
   font-family: "DotGothic16", Fixedsys, "Courier New", monospace;
-  src: url("assets/font/_pixellated/DotGothic16/DotGothic16-Regular.ttf") format("truetype");
+  src: url("../assets/font/_pixellated/DotGothic16/DotGothic16-Regular.ttf") format("truetype");
   font-display: swap;
 }
 
 @font-face {
   font-family: "Goozette";
-  src: url("assets/font/_pixellated/Goozette/Goozette.otf") format("opentype");
+  src: url("../assets/font/_pixellated/Goozette/Goozette.otf") format("opentype");
   font-display: swap;
 }
 
@@ -51,25 +51,25 @@
 /* Censor + Signal Loss */
 @font-face {
   font-family: "Redaction";
-  src: url("assets/font/_pixellated/redaction/webfonts/Redaction-Regular.woff2") format("woff2");
+  src: url("../assets/font/_pixellated/redaction/webfonts/Redaction-Regular.woff2") format("woff2");
   font-display: swap;
 }
 
 @font-face {
   font-family: "Redaction 10";
-  src: url("assets/font/_pixellated/redaction/webfonts/Redaction_10-Regular.woff2") format("woff2");
+  src: url("../assets/font/_pixellated/redaction/webfonts/Redaction_10-Regular.woff2") format("woff2");
   font-display: swap;
 }
 
 @font-face {
   font-family: "Redaction 35";
-  src: url("assets/font/_pixellated/redaction/webfonts/Redaction_35-Regular.woff2") format("woff2");
+  src: url("../assets/font/_pixellated/redaction/webfonts/Redaction_35-Regular.woff2") format("woff2");
   font-display: swap;
 }
 
 @font-face {
   font-family: "Redaction 70";
-  src: url("assets/font/_pixellated/redaction/webfonts/Redaction_70-Regular.woff2") format("woff2");
+  src: url("../assets/font/_pixellated/redaction/webfonts/Redaction_70-Regular.woff2") format("woff2");
   font-display: swap;
 }
 
@@ -78,20 +78,20 @@
 
 @font-face {
   font-family: "Times New Bastard", "Times New Roman", serif;
-  src: url("assets/font/_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-RegularWeb.woff2") format("woff2");
+  src: url("../assets/font/_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-RegularWeb.woff2") format("woff2");
   font-display: swap;
 }
 
 @font-face {
   font-family: "Times New Bastard";
-  src: url("assets/font/_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-ItalicWeb.woff2") format("woff2");
+  src: url("../assets/font/_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-ItalicWeb.woff2") format("woff2");
   font-style: italic;
   font-display: swap;
 }
 
 @font-face {
   font-family: "Cormorant Garamond";
-  src: url("assets/font/_serif/Cormorant_Garamond/CormorantGaramond-VariableFont_wght.ttf") format("truetype");
+  src: url("../assets/font/_serif/Cormorant_Garamond/CormorantGaramond-VariableFont_wght.ttf") format("truetype");
   font-style: normal;
   font-weight: 300 700;
   font-display: swap;
@@ -99,7 +99,7 @@
 
 @font-face {
   font-family: "Cormorant Garamond";
-  src: url("assets/font/_serif/Cormorant_Garamond/CormorantGaramond-Italic-VariableFont_wght.ttf") format("truetype");
+  src: url("../assets/font/_serif/Cormorant_Garamond/CormorantGaramond-Italic-VariableFont_wght.ttf") format("truetype");
   font-style: italic;
   font-weight: 300 700;
   font-display: swap;
@@ -110,7 +110,7 @@
 
 @font-face {
   font-family: "Material Science", "OCR A Extended", "Impact", monospace;
-  src: url("assets/font/_bold/material_science/MATERIAL%20SCIENCE-Bold.otf") format("opentype");
+  src: url("../assets/font/_bold/material_science/MATERIAL%20SCIENCE-Bold.otf") format("opentype");
   font-weight: 700;
   font-display: swap;
 }
@@ -120,14 +120,14 @@
 
 @font-face {
   font-family: "Plantasia Stingray Light";
-  src: url("assets/font/_experimental/PlantasiaStingray-Light.otf") format("opentype");
+  src: url("../assets/font/_experimental/PlantasiaStingray-Light.otf") format("opentype");
   font-weight: 300;
   font-display: swap;
 }
 
 @font-face {
   font-family: "Dematerialized";
-  src: url("assets/font/_experimental/dematerialized.otf") format("opentype");
+  src: url("../assets/font/_experimental/dematerialized.otf") format("opentype");
   font-display: swap;
 }
 
@@ -181,8 +181,19 @@ a:hover {
     color: var(--hot-link);
 }
 
+/* BRANDING */
 .wordmark {
     font-family: var(--wordmark-font);
+    letter-spacing: 0.2rem;
+
+}
+.tagline {
+    font-family: var(--wordmark-font);
+    font-size: 0.6rem;
+    letter-spacing: 0.2rem;
+    text-transform: uppercase;
+
+
 }
 
 
