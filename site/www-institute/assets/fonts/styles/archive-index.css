@@ -1,0 +1,258 @@
+.index-main {
+  width: min(1120px, calc(100% - 2.4rem));
+  margin: 0 auto;
+}
+
+.card-number {
+  font-family: var(--label-font);
+  font-size: 0.68rem;
+  letter-spacing: 0.09em;
+  line-height: 1.5;
+}
+
+.card-link {
+  font-family: var(--label-font);
+  font-size: 0.68rem;
+  letter-spacing: 0.09em;
+  line-height: 1.5;
+}
+
+.index-note {
+  font-family: var(--label-font);
+  font-size: 0.68rem;
+  letter-spacing: 0.09em;
+  line-height: 1.5;
+}
+
+.index-main {
+  padding: clamp(3rem, 7vw, 6rem) 0 2rem;
+}
+
+.index-hero {
+  max-width: 850px;
+  margin-bottom: 3rem;
+}
+
+.index-hero h1 {
+  max-width: 800px;
+  margin-bottom: 1rem;
+  font-family: "Michroma", sans-serif;
+  font-size: clamp(2.6rem, 7vw, 5.5rem);
+  line-height: 1.04;
+  letter-spacing: -0.06em;
+}
+
+.index-note {
+  margin: 1.5rem 0 0;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+
+.guide-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.guide-card {
+  display: flex;
+  min-height: 250px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  text-decoration: none;
+  transition: transform 160ms ease, border-color 160ms ease;
+}
+
+.guide-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+}
+
+.card-number {
+  color: var(--accent);
+}
+
+.guide-card h2 {
+  margin: 1.5rem 0 0.5rem;
+  font-family: var(--display-font);
+  font-size: clamp(1.4rem, 3vw, 2.2rem);
+  line-height: 1.15;
+}
+
+.guide-card p {
+  max-width: 480px;
+  margin-bottom: 1.5rem;
+  color: var(--muted);
+}
+
+.card-link {
+  margin-top: auto;
+  color: var(--accent);
+}
+
+.pack-index {
+  --paper: #f3f5f2;
+  --panel: #ffffff;
+  --ink: #172521;
+  --muted: #64736e;
+  --accent: #167c69;
+  --line: #cbd5d0;
+  --display-font: "Michroma", sans-serif;
+}
+
+@media (max-width: 760px) {
+.guide-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.index-main {
+  width: min(1120px, calc(100% - 32px));
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.guide-card {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.guide-card:hover {
+  transform: none;
+}
+
+.pack-index .site-header {
+  background: transparent;
+}
+
+.pack-index .index-main {
+  padding: 2rem 0 3rem;
+}
+
+.index-hero {
+  margin-top: 0;
+  padding: 0 0 1.4rem;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+}
+
+.index-hero h1 {
+  max-width: 15ch;
+  font-size: clamp(2.5rem, 5.8vw, 4.6rem);
+}
+
+.pack-index .index-hero {
+  max-width: none;
+  margin: 0 0 1.4rem;
+  padding: 0 0 1.4rem;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+}
+
+.pack-index .index-hero h1 {
+  max-width: 19ch;
+  margin-bottom: 0.8rem;
+  font-size: clamp(2rem, 6vw, 4.7rem);
+  letter-spacing: -0.045em;
+}
+
+.pack-index .index-hero .lede {
+  max-width: 780px;
+  font-size: 1.05rem;
+}
+
+.pack-index .index-note {
+  margin-top: 1rem;
+  padding-top: 0;
+  border-top: 0;
+  font-size: 0.62rem;
+}
+
+.guide-grid {
+  gap: 1rem 2rem;
+}
+
+.guide-card {
+  min-height: 190px;
+  padding: 1rem 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: var(--panel);
+}
+
+.pack-index .guide-card {
+  min-height: 170px;
+  padding: 1rem 0;
+  background: transparent;
+}
+
+.pack-index .guide-card:nth-child(even) {
+  background: transparent;
+}
+
+.guide-card h2 {
+  margin-top: 1.1rem;
+  text-decoration: none;
+}
+
+.pack-index .guide-card h2 {
+  margin-top: 0.7rem;
+  font-size: clamp(1.25rem, 2.5vw, 1.85rem);
+}
+
+.pack-index .card-link {
+  width: 100%;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.guide-card:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+.guide-card {
+    min-height: 0;
+  }
+}
+
+.variant-section {
+  margin-top: 3rem;
+}
+
+.variant-intro {
+  max-width: 760px;
+  margin: 0 0 1.5rem;
+  color: var(--muted);
+}
+
+.guide-grid--variants .guide-card {
+  min-height: 170px;
+  padding-left: 1rem;
+  border-left: 1px solid var(--accent);
+}
+
+.pack-index .reference-section {
+  margin-top: 3rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--line);
+}
+
+.pack-index .archive-note {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  margin: 2rem 0 0;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-family: var(--label-font);
+  font-size: 0.6rem;
+}

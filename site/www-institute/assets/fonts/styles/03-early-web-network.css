@@ -1,0 +1,134 @@
+.pack-network {
+  --paper: #e8ebfa;
+  --panel: #f8f8ff;
+  --ink: #191638;
+  --muted: #5f5a80;
+  --accent: #5142c5;
+  --line: #c7c7e4;
+  --display-font: "DotGothic16", monospace;
+  --label-font: "DotGothic16", monospace;
+  --accent-font: "Press Start 2P", monospace;
+}
+
+.pack-network .record-window {
+  border: 3px double var(--accent);
+  box-shadow: 7px 7px 0 rgb(81 66 197 / 15%);
+}
+
+.pack-network .window-bar {
+  background: #e4e3fa;
+}
+
+.pack-network .window-footer {
+  background: #e4e3fa;
+}
+
+.pack-network .record-content h3 {
+  font-size: clamp(1.7rem, 4vw, 3rem);
+  letter-spacing: 0;
+}
+
+.pack-network .role-reading {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.45rem;
+}
+
+.pack-network .role-index {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.4rem;
+  font-style: italic;
+}
+
+.pack-network .ornament-text {
+  font-size: clamp(1rem, 2vw, 1.6rem);
+  line-height: 1.8;
+}
+
+.pack-network {
+  /* Palette: AdobeColor-My Color Theme1.jpeg */
+  --paper: #202140;
+  --panel: #292950;
+  --ink: #f5f1f8;
+  --muted: #c4bed2;
+  --accent: #3bd952;
+  --line: #494a7a;
+  --hot: #ef6be6;
+  --accent-rgb: 59 217 82;
+  --ink-rgb: 32 33 64;
+  --hot-rgb: 239 107 230;
+  --button-ink: #202140;
+  color-scheme: dark;
+  background-image:
+    linear-gradient(90deg, rgb(var(--accent-rgb) / 4%) 1px, transparent 1px),
+    linear-gradient(0deg, rgb(var(--accent-rgb) / 4%) 1px, transparent 1px),
+    radial-gradient(ellipse at 75% 15%, rgb(var(--hot-rgb) / 15%), transparent 45%);
+  background-size: 72px 72px, 72px 72px, auto;
+}
+
+.pack-network .site-header {
+  background: transparent;
+}
+
+.pack-network .site-footer {
+  background: transparent;
+}
+
+.pack-network .wordmark {
+  color: var(--ink);
+}
+
+.pack-network .wordmark span {
+  color: var(--hot);
+}
+
+.pack-network .hero-index {
+  border-left-color: var(--hot);
+  background: linear-gradient(90deg, rgb(var(--hot-rgb) / 8%), transparent 78%);
+}
+
+.pack-network .hero-index::after {
+  display: block;
+  margin-top: 0.65rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--line);
+  content: "ROUTE TABLE / STALE";
+  color: var(--hot);
+  font-family: var(--label-font);
+  font-size: 0.58rem;
+}
+
+.pack-network .record-window {
+  border-style: solid;
+  border-width: 1px;
+  border-color: var(--line);
+  box-shadow: none;
+}
+
+.pack-network .window-bar {
+  background: rgb(255 255 255 / 2%);
+}
+
+.pack-network .window-footer {
+  background: rgb(255 255 255 / 2%);
+}
+
+.pack-network .guide-hero h1 {
+  font-family: "Hanken Grotesk", Arial, sans-serif;
+  font-weight: 500;
+  letter-spacing: -0.045em;
+}
+
+.pack-network .record-content h3 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-style: italic;
+  letter-spacing: -0.025em;
+}
+
+.pack-network .role-card:nth-child(odd) {
+  background: transparent;
+}
+
+.pack-network .button-primary {
+  color: var(--button-ink);
+}

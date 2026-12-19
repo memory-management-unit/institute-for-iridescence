@@ -1,0 +1,135 @@
+.pack-solar {
+  --paper: #081b36;
+  --panel: #102847;
+  --ink: #f1f3ea;
+  --muted: #aab8ca;
+  --accent: #ff6b36;
+  --line: #315174;
+  --body-font: "Hanken Grotesk", Arial, sans-serif;
+  --ui-font: "Hanken Grotesk", Arial, sans-serif;
+  --display-font: "Fastlynk", Impact, sans-serif;
+  --label-font: "Hexaline", sans-serif;
+  --accent-font: "Dune Rise", Impact, sans-serif;
+  color-scheme: dark;
+  background-image: radial-gradient(ellipse at 85% 4%, rgb(255 107 54 / 16%), transparent 34%), linear-gradient(160deg, transparent 65%, rgb(36 186 230 / 9%));
+}
+
+.pack-solar .site-header {
+  background: #081b36;
+}
+
+.pack-solar .site-footer {
+  background: #081b36;
+}
+
+.pack-solar .guide-hero h1 {
+  font-size: clamp(2.3rem, 4.6vw, 4.5rem);
+  font-style: italic;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+}
+
+.pack-solar .record-content h3 {
+  font-family: "Fastlynk", Impact, sans-serif;
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  font-style: italic;
+  text-transform: uppercase;
+}
+
+.pack-solar .role-index {
+  color: var(--accent);
+  font-family: "62DRAGZ", Impact, sans-serif;
+  font-size: 1.05rem;
+}
+
+.pack-solar .ornament-text {
+  font-family: "GottaCatch Electric", "Dune Rise", Impact, sans-serif;
+  font-size: clamp(1.8rem, 4vw, 3.8rem);
+  text-transform: uppercase;
+}
+
+.pack-solar .button-primary {
+  border-color: #ff6b36;
+  background: #ff6b36;
+  color: #081b36;
+}
+
+@media (max-width: 760px) {
+.pack-solar .guide-hero h1 {
+    font-size: clamp(1.65rem, 8vw, 2.3rem);
+  }
+}
+
+.pack-solar {
+  /* Palette: AdobeColor-My Color Theme14.jpeg */
+  --paper: #0d0d0d;
+  --panel: #142273;
+  --ink: #f2f2f2;
+  --muted: #b9b8bf;
+  --accent: #ff577e;
+  --line: #172da6;
+  --hot: #0f31f2;
+  --accent-rgb: 255 87 126;
+  --ink-rgb: 242 242 242;
+  --hot-rgb: 15 49 242;
+  --button-ink: #0d0d0d;
+  background-image:
+    radial-gradient(ellipse at 86% 12%, rgb(var(--accent-rgb) / 9%), transparent 34%),
+    linear-gradient(90deg, rgb(var(--accent-rgb) / 3%) 1px, transparent 1px),
+    linear-gradient(0deg, rgb(var(--accent-rgb) / 3%) 1px, transparent 1px);
+  background-size: auto, 88px 88px, 88px 88px;
+}
+
+.pack-solar .site-header {
+  background: var(--paper);
+}
+
+.pack-solar .site-footer {
+  background: var(--paper);
+}
+
+.pack-solar .hero-index {
+  border-left-color: var(--hot);
+  background: linear-gradient(90deg, rgb(var(--hot-rgb) / 8%), transparent 78%);
+}
+
+.pack-solar .guide-hero h1 {
+  font-family: "Hanken Grotesk", Arial, sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: -0.05em;
+  text-transform: none;
+}
+
+.pack-solar .record-window {
+  border-color: var(--hot);
+  box-shadow: none;
+}
+
+.pack-solar .window-bar {
+  background: rgb(var(--accent-rgb) / 3%);
+}
+
+.pack-solar .record-content {
+  background:
+    linear-gradient(90deg, transparent 49.8%, rgb(var(--accent-rgb) / 13%) 50%, transparent 50.2%),
+    repeating-linear-gradient(0deg, transparent 0 55px, rgb(var(--accent-rgb) / 5%) 56px 57px),
+    repeating-linear-gradient(90deg, transparent 0 55px, rgb(var(--accent-rgb) / 5%) 56px 57px),
+    var(--paper);
+}
+
+.pack-solar .role-card {
+  border-top-color: var(--line);
+  background: var(--panel);
+}
+
+.pack-solar .button-primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--button-ink);
+}
+
+.pack-solar .ornament-panel {
+  border-left-color: var(--hot);
+  background: linear-gradient(100deg, rgb(var(--hot-rgb) / 7%), transparent 50%);
+}

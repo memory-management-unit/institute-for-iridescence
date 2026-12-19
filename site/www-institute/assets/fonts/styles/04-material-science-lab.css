@@ -1,0 +1,118 @@
+.pack-material {
+  --paper: #171d1d;
+  --panel: #222b29;
+  --ink: #e4eee6;
+  --muted: #a4b7aa;
+  --accent: #c4f044;
+  --line: #47564c;
+  --body-font: "Hanken Grotesk", Arial, sans-serif;
+  --ui-font: "Hanken Grotesk", Arial, sans-serif;
+  --display-font: "Material Science", sans-serif;
+  --label-font: "Hanken Grotesk", sans-serif;
+  --accent-font: "Material Science Hollow", sans-serif;
+  color-scheme: dark;
+  background-image: linear-gradient(rgb(255 255 255 / 2%) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 2%) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.pack-material .site-header {
+  background: #171d1d;
+}
+
+.pack-material .site-footer {
+  background: #171d1d;
+}
+
+.pack-material .window-bar {
+  background: #2a342e;
+}
+
+.pack-material .window-footer {
+  background: #2a342e;
+}
+
+.pack-material .button-primary {
+  color: #141a16;
+}
+
+.pack-material .role-index {
+  color: var(--accent);
+  font-family: "Material Science Inverse", sans-serif;
+}
+
+.pack-material .ornament-panel {
+  background: #222b29;
+}
+
+.pack-material {
+  /* Palette: AdobeColor-My Color Theme4.jpeg */
+  --paper: #09090d;
+  --panel: #181926;
+  --ink: #f2f2f2;
+  --muted: #bfbab4;
+  --accent: #a0a603;
+  --line: #555459;
+  --hot: #a69438;
+  --accent-rgb: 160 166 3;
+  --ink-rgb: 242 242 242;
+  --hot-rgb: 166 148 56;
+  --signal-rgb: 51 57 166;
+  --button-ink: #09090d;
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgb(var(--signal-rgb) / 18%), transparent 48%),
+    linear-gradient(90deg, rgb(var(--accent-rgb) / 3%) 1px, transparent 1px),
+    linear-gradient(0deg, rgb(var(--accent-rgb) / 3%) 1px, transparent 1px);
+  background-size: auto, 84px 84px, 84px 84px;
+}
+
+.pack-material .site-header {
+  background: var(--paper);
+}
+
+.pack-material .site-footer {
+  background: var(--paper);
+}
+
+.pack-material .window-bar {
+  background: rgb(255 255 255 / 2%);
+}
+
+.pack-material .window-footer {
+  background: rgb(255 255 255 / 2%);
+}
+
+.pack-material .record-content {
+  background:
+    linear-gradient(90deg, transparent calc(50% - 0.5px), rgb(var(--accent-rgb) / 12%) 50%, transparent calc(50% + 0.5px)),
+    linear-gradient(0deg, transparent calc(50% - 0.5px), rgb(var(--accent-rgb) / 10%) 50%, transparent calc(50% + 0.5px)),
+    linear-gradient(27deg, transparent 49.85%, rgb(var(--hot-rgb) / 26%) 50%, transparent 50.15%),
+    repeating-linear-gradient(90deg, transparent 0 47px, rgb(var(--signal-rgb) / 5%) 47px 48px),
+    repeating-linear-gradient(0deg, transparent 0 47px, rgb(var(--signal-rgb) / 5%) 47px 48px),
+    var(--paper);
+}
+
+.pack-material .record-kicker {
+  color: var(--accent);
+}
+
+.pack-material .role-label {
+  color: var(--accent);
+}
+
+.pack-material .role-card {
+  border-top-color: var(--hot);
+  background: var(--panel);
+}
+
+.pack-material .ornament-panel {
+  background:
+    repeating-linear-gradient(90deg, transparent 0 48px, rgb(var(--accent-rgb) / 7%) 48px 49px),
+    repeating-linear-gradient(0deg, transparent 0 48px, rgb(var(--hot-rgb) / 6%) 48px 49px),
+    var(--paper);
+}
+
+.pack-material .button-primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--button-ink);
+}

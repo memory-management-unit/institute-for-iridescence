@@ -1,0 +1,65 @@
+.pack-clinical {
+  --paper: #eef4f1;
+  --panel: #fbfdfb;
+  --ink: #152b26;
+  --muted: #5a7169;
+  --accent: #087c67;
+  --line: #c6d6cf;
+  --display-font: "Michroma", sans-serif;
+  --label-font: "DotGothic16", monospace;
+  --accent-font: "Redaction 35", serif;
+}
+
+.pack-clinical {
+  /* Palette: AdobeColor-My Color Theme10.jpeg */
+  --paper: #f2f2f2;
+  --panel: #fcfafa;
+  --ink: #4e4d59;
+  --muted: #6c6373;
+  --accent: #4e4d59;
+  --line: #bfa5a3;
+  --hot: #5f638f;
+  --accent-rgb: 78 77 89;
+  --ink-rgb: 78 77 89;
+  --hot-rgb: 95 99 143;
+  --button-ink: #f2f2f2;
+  background-image:
+    linear-gradient(112deg, transparent 0 62%, rgb(var(--hot-rgb) / 5%) 62.1%, transparent 62.3%),
+    linear-gradient(0deg, rgb(var(--ink-rgb) / 2%) 1px, transparent 1px);
+  background-size: auto, 100% 48px;
+}
+
+.pack-clinical .site-header {
+  background: transparent;
+}
+
+.pack-clinical .site-footer {
+  background: transparent;
+}
+
+.pack-clinical .hero-index {
+  background: linear-gradient(90deg, rgb(var(--ink-rgb) / 5%), transparent 78%);
+}
+
+.pack-clinical .hero-index::after {
+  display: block;
+  margin-top: 0.65rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--line);
+  content: "REVISION / UNVERIFIED";
+  font-size: 0.6rem;
+}
+
+.pack-clinical .record-window {
+  border-color: var(--line);
+}
+
+.pack-clinical .window-bar {
+  background: rgb(var(--ink-rgb) / 3%);
+}
+
+.pack-clinical .button-primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--button-ink);
+}

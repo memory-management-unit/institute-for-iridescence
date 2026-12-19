@@ -1,0 +1,113 @@
+.pack-variant {
+  color-scheme: dark;
+}
+
+.pack-variant .site-header {
+  background: transparent;
+}
+
+.pack-variant .site-footer {
+  background: transparent;
+}
+
+.pack-variant .hero-index {
+  border-left-color: var(--hot);
+}
+
+.pack-variant .record-window {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  box-shadow: none;
+}
+
+.pack-variant .window-bar {
+  background: rgb(255 255 255 / 2%);
+}
+
+.pack-variant .window-footer {
+  background: rgb(255 255 255 / 2%);
+}
+
+.pack-variant .role-card {
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: transparent;
+}
+
+.pack-variant .ornament-panel {
+  border: 0;
+  border-left: 1px solid var(--hot);
+  background: linear-gradient(90deg, rgb(255 255 255 / 3%), transparent 72%);
+}
+
+.pack-variant .button-primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--button-ink);
+}
+
+.pack-bastard {
+  /* Palette: AdobeColor-My Color Theme19.jpeg */
+  --paper: #e6ccb1;
+  --panel: #f5e9df;
+  --ink: #3f302b;
+  --muted: #6b554c;
+  --accent: #66503e;
+  --line: #d8b7a7;
+  --hot: #58567f;
+  --accent-rgb: 102 80 62;
+  --ink-rgb: 63 48 43;
+  --hot-rgb: 88 86 127;
+  --signal-rgb: 177 188 230;
+  --button-ink: #ffffff;
+  color-scheme: light;
+  --body-font: "Hanken Grotesk", Arial, sans-serif;
+  --display-font: "Times New Bastard", Georgia, serif;
+  --label-font: "Michroma", sans-serif;
+  --accent-font: "Redaction 70", serif;
+  background-image:
+    radial-gradient(circle, rgb(var(--ink-rgb) / 7%) 0.55px, transparent 0.8px),
+    linear-gradient(90deg, rgb(var(--accent-rgb) / 5%) 1px, transparent 1px);
+  background-size: 5px 5px, 104px 104px;
+}
+
+.pack-bastard .guide-hero h1 {
+  font-family: "Times New Bastard", Georgia, serif;
+  font-weight: 400;
+}
+
+.pack-bastard .record-content h3 {
+  font-family: "Times New Bastard", Georgia, serif;
+  font-weight: 400;
+}
+
+.pack-bastard .guide-hero h1 {
+  font-size: clamp(3rem, 6.3vw, 6rem);
+  font-style: italic;
+}
+
+.pack-bastard .hero-index {
+  border-left-color: var(--accent);
+}
+
+.pack-bastard .record-content {
+  border-left: 2px solid var(--accent);
+  background:
+    linear-gradient(90deg, rgb(var(--accent-rgb) / 5%), transparent 38%),
+    var(--panel);
+}
+
+.pack-bastard .role-reading {
+  font-family: "Times New Bastard", Georgia, serif;
+  font-size: 1.25rem;
+  font-style: italic;
+}
+
+.pack-bastard .role-index {
+  color: var(--hot);
+  font-family: "Michroma", sans-serif;
+}
+
+.pack-bastard .ornament-text {
+  font-family: "Redaction 70", serif;
+}

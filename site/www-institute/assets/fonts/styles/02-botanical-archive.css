@@ -1,0 +1,85 @@
+.pack-botanical {
+  --paper: #f5f0e2;
+  --panel: #fffdf6;
+  --ink: #2d3020;
+  --muted: #756f5a;
+  --accent: #8c6341;
+  --line: #d8cdb5;
+  --body-font: "Cormorant Garamond", Georgia, serif;
+  --display-font: "Cormorant Garamond", Georgia, serif;
+  --label-font: "Michroma", sans-serif;
+  --accent-font: "Plantasia Arbo", serif;
+}
+
+.pack-botanical .guide-hero h1 {
+  font-size: clamp(4rem, 10vw, 8.5rem);
+  font-weight: 500;
+  letter-spacing: -0.07em;
+}
+
+.pack-botanical .record-content h3 {
+  font-weight: 600;
+}
+
+.pack-botanical .role-display {
+  font-weight: 600;
+}
+
+.pack-botanical .role-index {
+  font-family: "Michroma", sans-serif;
+  font-size: 0.72rem;
+}
+
+.pack-botanical {
+  /* Palette: AdobeColor-My Color Theme20.jpeg */
+  --paper: #e5f2d0;
+  --panel: #f1f6e7;
+  --ink: #173a25;
+  --muted: #486a52;
+  --accent: #207335;
+  --line: #b0bfb4;
+  --hot: #317a29;
+  --accent-rgb: 32 115 53;
+  --ink-rgb: 23 58 37;
+  --hot-rgb: 49 122 41;
+  --button-ink: #ffffff;
+  background-image:
+    radial-gradient(ellipse at 82% 18%, rgb(var(--hot-rgb) / 11%), transparent 28%),
+    linear-gradient(145deg, var(--paper), var(--panel));
+  background-size: auto, auto;
+  background-repeat: no-repeat;
+}
+
+.pack-botanical .site-header {
+  background: transparent;
+}
+
+.pack-botanical .site-footer {
+  background: transparent;
+}
+
+.pack-botanical .hero-index {
+  background: linear-gradient(115deg, rgb(var(--accent-rgb) / 8%), transparent 78%);
+}
+
+.pack-botanical .accent-sample {
+  color: var(--hot);
+}
+
+.pack-botanical .role-card:nth-child(2) .role-index {
+  color: var(--hot);
+}
+
+.pack-botanical .role-card:nth-child(2) {
+  border-top-color: var(--hot);
+}
+
+.pack-botanical .ornament-panel {
+  background:
+    radial-gradient(ellipse at 88% 40%, rgb(var(--accent-rgb) / 10%), transparent 33%),
+    transparent;
+}
+
+.pack-botanical .button-primary {
+  color: var(--button-ink);
+}

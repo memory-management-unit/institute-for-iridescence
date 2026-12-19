@@ -1,0 +1,113 @@
+.pack-variant {
+  color-scheme: dark;
+}
+
+.pack-variant .site-header {
+  background: transparent;
+}
+
+.pack-variant .site-footer {
+  background: transparent;
+}
+
+.pack-variant .hero-index {
+  border-left-color: var(--hot);
+}
+
+.pack-variant .record-window {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  box-shadow: none;
+}
+
+.pack-variant .window-bar {
+  background: rgb(255 255 255 / 2%);
+}
+
+.pack-variant .window-footer {
+  background: rgb(255 255 255 / 2%);
+}
+
+.pack-variant .role-card {
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: transparent;
+}
+
+.pack-variant .ornament-panel {
+  border: 0;
+  border-left: 1px solid var(--hot);
+  background: linear-gradient(90deg, rgb(255 255 255 / 3%), transparent 72%);
+}
+
+.pack-variant .button-primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--button-ink);
+}
+
+.pack-nymeria {
+  /* Palette: AdobeColor-My Color Theme18.jpeg */
+  --paper: #fffdfa;
+  --panel: #eedbbd;
+  --ink: #352d3d;
+  --muted: #64566a;
+  --accent: #825461;
+  --line: #d8b7af;
+  --hot: #536a82;
+  --accent-rgb: 130 84 97;
+  --ink-rgb: 53 45 61;
+  --hot-rgb: 83 106 130;
+  --signal-rgb: 192 156 217;
+  --button-ink: #ffffff;
+  color-scheme: light;
+  --body-font: "Hanken Grotesk", Arial, sans-serif;
+  --display-font: "Ethereal Nymeria Personal Use", Georgia, serif;
+  --label-font: "Michroma", sans-serif;
+  --accent-font: "Times New Bastard", Georgia, serif;
+  background-image:
+    radial-gradient(ellipse at 52% 0%, rgb(var(--signal-rgb) / 10%), transparent 38%),
+    linear-gradient(135deg, transparent 49.9%, rgb(var(--hot-rgb) / 7%) 50%, transparent 50.1%);
+  background-repeat: no-repeat;
+}
+
+.pack-nymeria .guide-hero h1 {
+  font-family: "Ethereal Nymeria Personal Use", Georgia, serif;
+  font-weight: 400;
+}
+
+.pack-nymeria .record-content h3 {
+  font-family: "Ethereal Nymeria Personal Use", Georgia, serif;
+  font-weight: 400;
+}
+
+.pack-nymeria .role-display {
+  font-family: "Ethereal Nymeria Personal Use", Georgia, serif;
+  font-weight: 400;
+}
+
+.pack-nymeria .guide-hero h1 {
+  font-size: clamp(3rem, 6vw, 5.7rem);
+}
+
+.pack-nymeria .hero-index {
+  border-left-color: var(--hot);
+}
+
+.pack-nymeria .record-content {
+  background:
+    linear-gradient(90deg, transparent 0 51%, rgb(var(--hot-rgb) / 9%) 51.1%, transparent 51.3%),
+    radial-gradient(ellipse at 90% 15%, rgb(var(--signal-rgb) / 10%), transparent 25%),
+    var(--panel);
+}
+
+.pack-nymeria .role-index {
+  color: var(--hot);
+  font-family: "Michroma", sans-serif;
+  font-size: 0.7rem;
+}
+
+.pack-nymeria .ornament-text {
+  font-family: "Times New Bastard", Georgia, serif;
+  font-style: italic;
+}
