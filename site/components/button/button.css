@@ -1,6 +1,17 @@
 /* BUTTON STYLES */
 /*  copy-paste the styles you want to use to component.css*/
 
+/* ------- BASIC BUTTON ------- */
+.button {
+  font-family: inherit;
+  border: 1px solid rgb(37, 37, 37);
+  outline: none;
+  background: none;
+  cursor: pointer;
+  padding: 10px;
+  margin: 0;
+  box-sizing: border-box;
+}
 
 /* ------- RETRO BUTTON ------- */
 .retro_button {

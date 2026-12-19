@@ -1,12 +1,15 @@
 const actions = {
   "btn-1": (button) => {
-    // Define the first button's behavior here.
+    const isActive = document.body.classList.toggle("dark-mode");
+    button.setAttribute("aria-pressed", String(isActive));
+    window.alert("Button 1 JavaScript is working.");
   },
   "btn-2": (button) => {
-    // Define the second button's behavior here.
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.alert("Button 2 JavaScript is working.");
   },
   "btn-3": (button) => {
-    // Define the third button's behavior here.
+    window.alert("Button 3 JavaScript is working.");
   },
 };
 
