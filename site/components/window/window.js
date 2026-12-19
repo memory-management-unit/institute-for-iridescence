@@ -1,43 +1,44 @@
-// Make the DIV element draggable:
-dragElement(document.getElementById("window"));
+(() => {
+  function setPosition(box, left, top) {
+    const maxLeft = Math.max(0, window.innerWidth - box.offsetWidth);
+    const maxTop = Math.max(0, window.innerHeight - box.offsetHeight);
 
-function dragElement(elmnt) {
-  var pos1 = 0, pos2 = 0, pos3 = 0, pos4 = 0;
-  if (document.getElementById(elmnt.id + "header")) {
-    // if present, the header is where you move the DIV from:
-    document.getElementById(elmnt.id + "header").onmousedown = dragMouseDown;
-  } else {
-    // otherwise, move the DIV from anywhere inside the DIV:
-    elmnt.onmousedown = dragMouseDown;
+    box.style.left = `${Math.min(Math.max(left, 0), maxLeft)}px`;
+    box.style.top = `${Math.min(Math.max(top, 0), maxTop)}px`;
   }
 
-  function dragMouseDown(e) {
-    e = e || window.event;
-    e.preventDefault();
-    // get the mouse cursor position at startup:
-    pos3 = e.clientX;
-    pos4 = e.clientY;
-    document.onmouseup = closeDragElement;
-    // call a function whenever the cursor moves:
-    document.onmousemove = elementDrag;
-  }
+  document.addEventListener("pointerdown", (event) => {
+    if (!(event.target instanceof Element) || event.button !== 0) return;
 
-  function elementDrag(e) {
-    e = e || window.event;
-    e.preventDefault();
-    // calculate the new cursor position:
-    pos1 = pos3 - e.clientX;
-    pos2 = pos4 - e.clientY;
-    pos3 = e.clientX;
-    pos4 = e.clientY;
-    // set the element's new position:
-    elmnt.style.top = (elmnt.offsetTop - pos2) + "px";
-    elmnt.style.left = (elmnt.offsetLeft - pos1) + "px";
-  }
+    const box = event.target.closest(".window");
+    if (!box) return;
 
-  function closeDragElement() {
-    // stop moving when mouse button is released:
-    document.onmouseup = null;
-    document.onmousemove = null;
-  }
-}
+    event.preventDefault();
+    const bounds = box.getBoundingClientRect();
+    const offsetX = event.clientX - bounds.left;
+    const offsetY = event.clientY - bounds.top;
+    const pointerId = event.pointerId;
+
+    box.style.transform = "none";
+    setPosition(box, bounds.left, bounds.top);
+    box.classList.add("is-dragging");
+    box.setPointerCapture(event.pointerId);
+
+    const onPointerMove = (moveEvent) => {
+      if (moveEvent.pointerId !== pointerId) return;
+      setPosition(box, moveEvent.clientX - offsetX, moveEvent.clientY - offsetY);
+    };
+
+    const stopDragging = (endEvent) => {
+      if (endEvent.pointerId !== pointerId) return;
+      box.removeEventListener("pointermove", onPointerMove);
+      box.removeEventListener("pointerup", stopDragging);
+      box.removeEventListener("pointercancel", stopDragging);
+      box.classList.remove("is-dragging");
+    };
+
+    box.addEventListener("pointermove", onPointerMove);
+    box.addEventListener("pointerup", stopDragging);
+    box.addEventListener("pointercancel", stopDragging);
+  });
+})();
