@@ -1,84 +1,126 @@
-
-@import url('https://fonts.googleapis.com/css2?family=DotGothic16&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Libre+Barcode+128+Text&family=Michroma&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap');
-
-
-
+/* ------ FONTS ----- */
+/* ------------------------------------------------------------------------ */
+/* Reading + UI */
 @font-face {
-	font-family: "Immortalist-Light";
-	src: url("../../www-institute/assets/font/Immortalist-Light.otf") format("opentype");
-}
-
-@font-face {
-	font-family: "Phase-EGX";
-	src: url("../../www-institute/assets/font/Phase-EGX_52-76-70.ttf") format("truetype");
-}
-
-@font-face {
-	font-family: "dematerialized";
-	src: url("../../www-institute/assets/font/dematerialized.otf") format("opentype");
-}
-
-@font-face {
-	font-family: "21Display-Regular";
-	src: url("../../www-institute/assets/font/21Display/21Display-Regular.otf") format("opentype");
-}
-
-
-@font-face {
-	font-family: "Ornamental";
-	src: url("../../www-institute/assets/font/ornamental.otf") format("opentype");
-}
-
-@font-face {
-	font-family: "TMT-FT88RISD";
-	src: url("../../www-institute/assets/font/TMT-FT88RISD/variable/TMT-FT88RISDVF.woff2") format("woff2");
-}
-
-@font-face {
-	font-family: "TMT-FT88RISD-Dispersed";
-	src: url("../../www-institute/assets/font/TMT-FT88RISD/static/TMT-FT88RISD-Dispersed.woff2") format("woff2");
-}
-
-@font-face {
-	font-family: "TMT-FT88RISD-Semi-Dispersed";
-	src: url("../../www-institute/assets/font/TMT-FT88RISD/static/TMT-FT88RISD-Semi-Dispersed.woff2") format("woff2");
-}
-
-@font-face {
-	font-family: "Test";
-	src: url("../../www-institute/assets/font/TMT-FT88RISD/static/TMT-FT88RISD-Semi-Dispersed.woff2") format("woff2");
-}
-
-
-
-
-
-
-
-
-
-
-@font-face {
-	font-family: "gog";
-	src: url("../../www-institute/assets/font/gog-regular/gog-regular.woff") format("woff");
-}
-
-
-
-/* Absolutely yes */
-@font-face {
-	font-family: "DotGothic16";
-	src: url(https://fonts.gstatic.com/s/dotgothic16/v9/HI_KiYsKILxRpg3hIP6s9w.woff2) format("woff2");
-}
-
-/* Potential Accent */
-@font-face {
-  font-family: "Michroma";
+  font-family: "Hanken Grotesk", Verdana, sans-serif;
+  src: url("../font/_sans%20serif/Hanken_Grotesk/HankenGrotesk-VariableFont_wght.ttf") format("truetype");
   font-style: normal;
-  font-weight: 400;
+  font-weight: 100 900;
   font-display: swap;
-  src: url(https://fonts.gstatic.com/s/michroma/v9/HI_KiYsKILxRpg3hIP6s9w.woff2) format("woff2");
-} 
+}
+
+@font-face {
+  font-family: "Hanken Grotesk", Verdana, sans-serif;
+  src: url("../font/_sans%20serif/Hanken_Grotesk/HankenGrotesk-Italic-VariableFont_wght.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* Technical Display */
+@font-face {
+  font-family: "Michroma", BankGothic, "Arial Black", sans-serif;
+  src: url("../font/_sans%20serif/Michroma/Michroma-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+/* ------------------------------------------------------------------------ */
+/* Pixel / Wayfinding */
+@font-face {
+  font-family: "DotGothic16", Fixedsys, "Courier New", monospace;
+  src: url("../font/_pixellated/DotGothic16/DotGothic16-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Goozette";
+  src: url("../font/_pixellated/Goozette/Goozette.otf") format("opentype");
+  font-display: swap;
+}
+
+/* ------------------------------------------------------------------------ */
+/* Censor + Signal Loss */
+@font-face {
+  font-family: "Redaction";
+  src: url("../font/_pixellated/redaction/webfonts/Redaction-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Redaction 10";
+  src: url("../font/_pixellated/redaction/webfonts/Redaction_10-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Redaction 35";
+  src: url("../font/_pixellated/redaction/webfonts/Redaction_35-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Redaction 70";
+  src: url("../font/_pixellated/redaction/webfonts/Redaction_70-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+/* ------------------------------------------------------------------------ */
+/* Editorial + Typography */
+
+@font-face {
+  font-family: "Times New Bastard", "Times New Roman", serif;
+  src: url("../font/_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-RegularWeb.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Times New Bastard";
+  src: url("../font/_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-ItalicWeb.woff2") format("woff2");
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../font/_serif/Cormorant_Garamond/CormorantGaramond-VariableFont_wght.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../font/_serif/Cormorant_Garamond/CormorantGaramond-Italic-VariableFont_wght.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+/* ------------------------------------------------------------------------ */
+/* Instrument / Display */
+
+@font-face {
+  font-family: "Material Science", "OCR A Extended", "Impact", monospace;
+  src: url("../font/_bold/material_science/MATERIAL%20SCIENCE-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* ------------------------------------------------------------------------ */
+/* Mythic / Spiritual / Esoteric / Experimental */
+
+@font-face {
+  font-family: "Plantasia Stingray Light";
+  src: url("../font/_experimental/PlantasiaStingray-Light.otf") format("opentype");
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dematerialized";
+  src: url("../font/_experimental/dematerialized.otf") format("opentype");
+  font-display: swap;
+}
 
 /* Barcode Font */
 @font-face {
@@ -92,7 +134,14 @@
 
 
 :root {
-	--font: "gog"; /* verdana, roboto*/
+	--base-font: Hanken Grotesk, Verdana, sans-serif;
+	--h1-font: Michroma, BankGothic, "Arial Black", sans-serif;
+	--h2-font: ;
+	--h3-font: ;
+	--h4-font: ;
+	--h5-font: ;
+	--h6-font: ;
+	
 	--footer-bg-color: rgb(98, 110, 137);
 	--footer-text-color: white;
 	--footer-text-shadow:
