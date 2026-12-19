@@ -1,3 +1,162 @@
-body {
-background-color:#ffffff;
+/* ------ FONTS ----- */
+/* ------------------------------------------------------------------------ */
+/* Reading + UI */
+@font-face {
+  font-family: "Hanken Grotesk", Verdana, sans-serif;
+  src: url("assets/font/Hanken_Grotesk/HankenGrotesk-VariableFont_wght.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
 }
+
+@font-face {
+  font-family: "Hanken Grotesk", Verdana, sans-serif;
+  src: url("assets/font/_sans%20serif/Hanken_Grotesk/HankenGrotesk-Italic-VariableFont_wght.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* Technical Display */
+@font-face {
+  font-family: "Michroma", BankGothic, "Arial Black", sans-serif;
+  src: url("assets/font/_sans%20serif/Michroma/Michroma-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+/* ------------------------------------------------------------------------ */
+/* Pixel / Wayfinding */
+@font-face {
+  font-family: "DotGothic16", Fixedsys, "Courier New", monospace;
+  src: url("assets/font/_pixellated/DotGothic16/DotGothic16-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Goozette";
+  src: url("assets/font/_pixellated/Goozette/Goozette.otf") format("opentype");
+  font-display: swap;
+}
+
+/* ------------------------------------------------------------------------ */
+/* Censor + Signal Loss */
+@font-face {
+  font-family: "Redaction";
+  src: url("assets/font/_pixellated/redaction/webfonts/Redaction-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Redaction 10";
+  src: url("assets/font/_pixellated/redaction/webfonts/Redaction_10-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Redaction 35";
+  src: url("assets/font/_pixellated/redaction/webfonts/Redaction_35-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Redaction 70";
+  src: url("assets/font/_pixellated/redaction/webfonts/Redaction_70-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+/* ------------------------------------------------------------------------ */
+/* Editorial + Typography */
+
+@font-face {
+  font-family: "Times New Bastard", "Times New Roman", serif;
+  src: url("assets/font/_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-RegularWeb.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Times New Bastard";
+  src: url("assets/font/_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-ItalicWeb.woff2") format("woff2");
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("assets/font/_serif/Cormorant_Garamond/CormorantGaramond-VariableFont_wght.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("assets/font/_serif/Cormorant_Garamond/CormorantGaramond-Italic-VariableFont_wght.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+/* ------------------------------------------------------------------------ */
+/* Instrument / Display */
+
+@font-face {
+  font-family: "Material Science", "OCR A Extended", "Impact", monospace;
+  src: url("assets/font/_bold/material_science/MATERIAL%20SCIENCE-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* ------------------------------------------------------------------------ */
+/* Mythic / Spiritual / Esoteric / Experimental */
+
+@font-face {
+  font-family: "Plantasia Stingray Light";
+  src: url("assets/font/_experimental/PlantasiaStingray-Light.otf") format("opentype");
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dematerialized";
+  src: url("assets/font/_experimental/dematerialized.otf") format("opentype");
+  font-display: swap;
+}
+
+/* Barcode Font */
+@font-face {
+  font-family: "Libre Barcode 128 Text";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librebarcode128text/v9/HI_KiYsKILxRpg3hIP6s9w.woff2) format("woff2");
+}
+
+
+
+:root {
+	--base-font: Hanken Grotesk, Verdana, sans-serif;
+	--h1-font: Michroma, BankGothic, "Arial Black", sans-serif;
+	--h2-font: ;
+	--h3-font: ;
+	--h4-font: ;
+	--h5-font: ;
+	--h6-font: ;
+	
+	--footer-bg-color: rgb(98, 110, 137);
+	--footer-text-color: white;
+	--footer-text-shadow:
+			-1px 1px 1.5px rgba(0, 0, 0, 0.6),
+        	1px -1px 1.5px rgba(255, 255, 255, 0.6);
+}
+/* Header Styling */
+
+body {
+	margin: 20px;
+	padding: 0;
+	font-family: var(--base-font);
+	font-style: normal;
+	font-weight: normal;
+	font-size: 1rem;
+	text-align: left;
+}
+

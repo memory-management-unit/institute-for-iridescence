@@ -3,7 +3,7 @@
 /* Reading + UI */
 @font-face {
   font-family: "Hanken Grotesk", Verdana, sans-serif;
-  src: url("../font/_sans%20serif/Hanken_Grotesk/HankenGrotesk-VariableFont_wght.ttf") format("truetype");
+  src: url("assets/font/Hanken_Grotesk/HankenGrotesk-VariableFont_wght.ttf") format("truetype");
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
@@ -153,7 +153,7 @@
 body {
 	margin: 20px;
 	padding: 0;
-	font-family: var(--font);
+	font-family: var(--base-font);
 	font-style: normal;
 	font-weight: normal;
 	font-size: 1rem;
