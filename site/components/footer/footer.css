@@ -2,6 +2,22 @@
 @import url('https://fonts.googleapis.com/css2?family=DotGothic16&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Libre+Barcode+128+Text&family=Michroma&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap');
 
 
+
+@font-face {
+	font-family: "Immortalist-Light";
+	src: url("../../www-institute/assets/font/Immortalist-Light.otf") format("opentype");
+}
+
+@font-face {
+	font-family: "Phase-EGX";
+	src: url("../../www-institute/assets/font/Phase-EGX_52-76-70.ttf") format("truetype");
+}
+
+@font-face {
+	font-family: "Phase-FGX";
+	src: url("../../www-institute/assets/font/Phase-FGX_39-20-8.ttf") format("truetype");
+}
+
 /* Absolutely yes */
 @font-face {
 	font-family: "DotGothic16";
@@ -29,7 +45,7 @@
 
 
 :root {
-	--font: "DotGothic16", system-ui; /* verdana, roboto*/
+	--font: "Phase-FGX"; /* verdana, roboto*/
 	--footer-bg-color: rgb(98, 110, 137);
 	--footer-text-color: white;
 	--footer-text-shadow:
