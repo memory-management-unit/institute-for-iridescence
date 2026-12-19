@@ -58,7 +58,10 @@
 
 
 
-
+@font-face {
+	font-family: "gog";
+	src: url("../../www-institute/assets/font/gog-regular/gog-regular.woff") format("woff");
+}
 
 
 
@@ -89,7 +92,7 @@
 
 
 :root {
-	--font: "Test"; /* verdana, roboto*/
+	--font: "gog"; /* verdana, roboto*/
 	--footer-bg-color: rgb(98, 110, 137);
 	--footer-text-color: white;
 	--footer-text-shadow:
