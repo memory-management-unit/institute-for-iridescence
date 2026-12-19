@@ -2,53 +2,34 @@
 @import url('https://fonts.googleapis.com/css2?family=DotGothic16&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Libre+Barcode+128+Text&family=Michroma&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap');
 
 
-.hanken-grotesk-regular {
-  font-family: "Hanken Grotesk", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
+/* Absolutely yes */
+@font-face {
+	font-family: "DotGothic16";
+	src: url(https://fonts.gstatic.com/s/dotgothic16/v9/HI_KiYsKILxRpg3hIP6s9w.woff2) format("woff2");
 }
 
-.press-start-2p-regular {
-  font-family: "Press Start 2P", system-ui;
+/* Potential Accent */
+@font-face {
+  font-family: "Michroma";
+  font-style: normal;
   font-weight: 400;
-  font-style: normal;
-}
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/michroma/v9/HI_KiYsKILxRpg3hIP6s9w.woff2) format("woff2");
+} 
 
-.dotgothic16-regular {
-  font-family: "DotGothic16", sans-serif;
+/* Barcode Font */
+@font-face {
+  font-family: "Libre Barcode 128 Text";
+  font-style: normal;
   font-weight: 400;
-  font-style: normal;
-}
-
-.michroma-regular {
-  font-family: "Michroma", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-}
-
-.silkscreen-regular {
-  font-family: "Silkscreen", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-}
-
-.silkscreen-bold {
-  font-family: "Silkscreen", sans-serif;
-  font-weight: 700;
-  font-style: normal;
-}
-
-.libre-barcode-128-text-regular {
-  font-family: "Libre Barcode 128 Text", system-ui;
-  font-weight: 400;
-  font-style: normal;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librebarcode128text/v9/HI_KiYsKILxRpg3hIP6s9w.woff2) format("woff2");
 }
 
 
 
 :root {
-	--font: hanken-grotesk-regular; /* verdana, roboto*/
+	--font: "DotGothic16", system-ui; /* verdana, roboto*/
 	--footer-bg-color: rgb(98, 110, 137);
 	--footer-text-color: white;
 	--footer-text-shadow:
