@@ -1,7 +1,7 @@
 
 
 :root {
-	--font: verdana, sans-serif;
+	--font: "Inter"; /* verdana, roboto*/
 	--footer-bg-color: rgb(98, 110, 137);
 	--footer-text-color: white;
 	--footer-text-shadow:
