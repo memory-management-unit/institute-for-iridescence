@@ -1989,6 +1989,96 @@ a:focus-visible {
   border-top: 1px solid var(--line);
 }
 
+.palette-register {
+  display: grid;
+  grid-template-columns: minmax(150px, 0.7fr) minmax(0, 2fr);
+  align-items: center;
+  gap: 1.2rem;
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.palette-register__meta {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.palette-register__label,
+.palette-register__source,
+.palette-swatch__name {
+  margin: 0;
+  font-family: var(--label-font);
+  font-size: 0.58rem;
+  letter-spacing: 0.07em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.palette-register__label {
+  color: var(--muted);
+}
+
+.palette-register__source {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.palette-swatches {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.palette-swatch {
+  display: grid;
+  min-width: 0;
+  gap: 0.3rem;
+}
+
+.palette-swatch__chip {
+  display: block;
+  width: 100%;
+  height: 28px;
+  border: 1px solid color-mix(in srgb, var(--ink) 28%, transparent);
+}
+
+.palette-swatch--paper .palette-swatch__chip {
+  background: var(--paper);
+}
+
+.palette-swatch--panel .palette-swatch__chip {
+  background: var(--panel);
+}
+
+.palette-swatch--ink .palette-swatch__chip {
+  background: var(--ink);
+}
+
+.palette-swatch--muted .palette-swatch__chip {
+  background: var(--muted);
+}
+
+.palette-swatch--accent .palette-swatch__chip {
+  background: var(--accent);
+}
+
+.palette-swatch--hot .palette-swatch__chip {
+  background: var(--hot);
+}
+
+.palette-swatch--line .palette-swatch__chip {
+  background: var(--line);
+}
+
+.palette-swatch__name {
+  color: var(--muted);
+  font-size: 0.5rem;
+}
+
 .pack-web1-comparison .site-header,
 .pack-web1-comparison .site-footer {
   width: min(1180px, calc(100% - 32px));
@@ -2266,6 +2356,11 @@ a:focus-visible {
 }
 
 @media (max-width: 700px) {
+  .palette-register {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+
   .comparison-hero {
     grid-template-columns: 1fr;
     gap: 1.2rem;
