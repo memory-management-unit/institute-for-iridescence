@@ -1,0 +1,1430 @@
+@font-face {
+  font-family: "GottaCatch Ghost";
+  src: url("_bold/GottaCatch-Ghost.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "GottaCatch Rock";
+  src: url("_bold/GottaCatch-Rock.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Plantasia Arbo Bold";
+  src: url("_bold/PlantasiaArbo-Bold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Plantasia Arbo Italic";
+  src: url("_bold/PlantasiaArbo-Italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Plantasia Gymmi Bold";
+  src: url("_bold/PlantasiaGymmi-Bold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Plantasia Myrtillo Bold";
+  src: url("_bold/PlantasiaMyrtillo-Bold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Plantasia Stingray Heavy";
+  src: url("_bold/PlantasiaStingray-Heavy.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Amour fort";
+  src: url("_bold/xxAmour-fort.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Stardust super";
+  src: url("_bold/xxStardust-super.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "62DRAGZ";
+  src: url("_bold/62dragz/62DRAGZ.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Fastlynk";
+  src: url("_bold/fastlynk/Fastlynk.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Hexaline";
+  src: url("_bold/hexaline/Hexaline.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Material Science Bold Italic";
+  src: url("_bold/material_science/MATERIAL%20SCIENCE-Bold-Italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Material Science Bold";
+  src: url("_bold/material_science/MATERIAL%20SCIENCE-Bold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Material Science Hollow";
+  src: url("_bold/material_science/MATERIAL%20SCIENCE-Hollow.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Material Science Inverse";
+  src: url("_bold/material_science/MATERIAL%20SCIENCE-Inverse.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Material Science Italic";
+  src: url("_bold/material_science/MATERIAL%20SCIENCE-Italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Material Science Light";
+  src: url("_bold/material_science/MATERIAL%20SCIENCE-Light.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Material Science";
+  src: url("_bold/material_science/MATERIAL%20SCIENCE.otf") format("opentype");
+}
+
+h2.gotta-catch-ghost { font-family: "GottaCatch Ghost", sans-serif; }
+h2.gotta-catch-rock { font-family: "GottaCatch Rock", sans-serif; }
+h2.plantasia-arbo-bold { font-family: "Plantasia Arbo Bold", sans-serif; }
+h2.plantasia-arbo-italic { font-family: "Plantasia Arbo Italic", sans-serif; }
+h2.plantasia-gymmi-bold { font-family: "Plantasia Gymmi Bold", sans-serif; }
+h2.plantasia-myrtillo-bold { font-family: "Plantasia Myrtillo Bold", sans-serif; }
+h2.plantasia-stingray-heavy { font-family: "Plantasia Stingray Heavy", sans-serif; }
+h2.amour-fort { font-family: "Amour fort", sans-serif; }
+h2.stardust-super { font-family: "Stardust super", sans-serif; }
+h2.dragz { font-family: "62DRAGZ", sans-serif; }
+h2.fastlynk { font-family: "Fastlynk", sans-serif; }
+h2.hexaline { font-family: "Hexaline", sans-serif; }
+h2.material-science-bold-italic { font-family: "Material Science Bold Italic", sans-serif; }
+h2.material-science-bold { font-family: "Material Science Bold", sans-serif; }
+h2.material-science-hollow { font-family: "Material Science Hollow", sans-serif; }
+h2.material-science-inverse { font-family: "Material Science Inverse", sans-serif; }
+h2.material-science-italic { font-family: "Material Science Italic", sans-serif; }
+h2.material-science-light { font-family: "Material Science Light", sans-serif; }
+h2.material-science { font-family: "Material Science", sans-serif; }
+
+/* Category font specimens */
+@font-face {
+  font-family: "catalog-curly-aravool";
+  src: url("_curly/aravool/aravool.woff") format("woff");
+}
+
+@font-face {
+  font-family: "catalog-decorative-der75";
+  src: url("_decorative/Der75/der75.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-decorative-gottacatch-dragon";
+  src: url("_decorative/GottaCatch-Dragon.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-decorative-gottacatch-fighting";
+  src: url("_decorative/GottaCatch-Fighting.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-decorative-librebarcode128text-regular";
+  src: url("_decorative/LibreBarcode128Text-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-decorative-outata";
+  src: url("_decorative/Outata/Outata.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-decorative-plantasia-fryd-italic";
+  src: url("_decorative/Plantasia-Fryd-Italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-decorative-plantasiamyrtillo-regular";
+  src: url("_decorative/PlantasiaMyrtillo-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-decorative-plantasiapileapeper-bold";
+  src: url("_decorative/Plantasia-Pileapeper/PlantasiaPileapeper-Bold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-decorative-plantasiapileapeper-regular";
+  src: url("_decorative/Plantasia-Pileapeper/PlantasiaPileapeper-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-decorative-serpentcresh-regular";
+  src: url("_decorative/serpent-cresh/SerpentCresh-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-decorative-soleilnoir-regular-7";
+  src: url("_decorative/SoleilNoir-Regular-7.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-decorative-supermarkettypeface-regular";
+  src: url("_decorative/SuperMarketTypeface-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-decorative-wrinkfont-regular";
+  src: url("_decorative/WrinkFont-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-dematerialized";
+  src: url("_experimental/dematerialized.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-ferro";
+  src: url("_experimental/ferro/ferro.woff") format("woff");
+}
+
+@font-face {
+  font-family: "catalog-experimental-gottacatch-bug";
+  src: url("_experimental/GottaCatch-Bug.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-gottacatch-electric";
+  src: url("_experimental/GottaCatch-Electric.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-gottacatch-fire";
+  src: url("_experimental/GottaCatch-Fire.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-gottacatch-flying";
+  src: url("_experimental/GottaCatch-Flying.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-gottacatch-psychic";
+  src: url("_experimental/GottaCatch-Psychic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-immortalist-light";
+  src: url("_experimental/Immortalist-Light.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-maurizio";
+  src: url("_experimental/maurizio.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-phase-egx-52-76-70";
+  src: url("_experimental/Phase-GX/Phase-EGX_52-76-70.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-phase-fgx-1-92-63";
+  src: url("_experimental/Phase-GX/Phase-FGX_1-92-63.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-phase-fgx-39-20-8";
+  src: url("_experimental/Phase-FGX_39-20-8.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-plantasia-fryd-regular";
+  src: url("_experimental/Plantasia-Fryd-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-plantasiacalacarn-italic";
+  src: url("_experimental/PlantasiaCalacarn-italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-plantasiaglycine-regular";
+  src: url("_experimental/Plantasia-Glycine/PlantasiaGlycine-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-plantasiagymmi-italic";
+  src: url("_experimental/PlantasiaGymmi-Italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-plantasiamyrtillo-italic";
+  src: url("_experimental/PlantasiaMyrtillo-Italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-plantasiastingray-light";
+  src: url("_experimental/PlantasiaStingray-Light.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-rami";
+  src: url("_experimental/RAMI/RAMI.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-xxqueen-basic";
+  src: url("_experimental/xxQueen-basic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-xxqueen-juicy";
+  src: url("_experimental/xxQueen-juicy.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-experimental-xxtreasure-radical";
+  src: url("_experimental/xxTreasure-radical.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-groovy-calacarn";
+  src: url("_groovy/Calacarn.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-groovy-flowstate";
+  src: url("_groovy/flowstate.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-groovy-gottacatch-water";
+  src: url("_groovy/GottaCatch-Water.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-groovy-heavy";
+  src: url("_groovy/heavy/heavy.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-groovy-hypha";
+  src: url("_groovy/hypha.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-groovy-plantasia-fryd-bold";
+  src: url("_groovy/Plantasia-Fryd-Bold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-groovy-plantasiabioma-italic";
+  src: url("_groovy/PlantasiaBioma-Italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-groovy-plantasiacalacarn-bold";
+  src: url("_groovy/PlantasiaCalacarn-Bold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-groovy-scorpius";
+  src: url("_groovy/Scorpius/scorpius.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-mythic-insolente-regular";
+  src: url("_mythic/insolente-main/webfonts/Insolente-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-mythic-kultum-ramadhan";
+  src: url("_mythic/kultum-ramadhan/Kultum%20Ramadhan.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-mythic-plantasiagymmi-regular";
+  src: url("_mythic/PlantasiaGymmi-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-mythic-sealgair-demo";
+  src: url("_mythic/sealgair/Sealgair-Demo.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-21display-condensed";
+  src: url("_pixellated/21Display/21Display-Condensed.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-21display-extended";
+  src: url("_pixellated/21Display/21Display-Extended.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-21display-regular";
+  src: url("_pixellated/21Display-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-dotgothic16-regular";
+  src: url("_pixellated/DotGothic16-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-goozette";
+  src: url("_pixellated/Goozette/Goozette.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-plantasiacalacarn-italic";
+  src: url("_pixellated/PlantasiaCalacarn-italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-pressstart2p-regular";
+  src: url("_pixellated/Press_Start_2P/PressStart2P-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-bold";
+  src: url("_pixellated/redaction/webfonts/Redaction-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-italic";
+  src: url("_pixellated/redaction/webfonts/Redaction-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-regular";
+  src: url("_pixellated/redaction/webfonts/Redaction-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction10-bold";
+  src: url("_pixellated/redaction/OTF/Redaction10-Bold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction10-italic";
+  src: url("_pixellated/redaction/OTF/Redaction10-Italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction10-regular";
+  src: url("_pixellated/redaction/OTF/Redaction10-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction100-bold";
+  src: url("_pixellated/redaction/OTF/Redaction100-Bold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction100-italic";
+  src: url("_pixellated/redaction/OTF/Redaction100-Italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction100-regular";
+  src: url("_pixellated/redaction/OTF/Redaction100-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction20-bold";
+  src: url("_pixellated/redaction/OTF/Redaction20-Bold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction20-italic";
+  src: url("_pixellated/redaction/OTF/Redaction20-Italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction20-regular";
+  src: url("_pixellated/redaction/OTF/Redaction20-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction35-bold";
+  src: url("_pixellated/redaction/OTF/Redaction35-Bold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction35-italic";
+  src: url("_pixellated/redaction/OTF/Redaction35-Italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction35-regular";
+  src: url("_pixellated/redaction/OTF/Redaction35-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction50-bold";
+  src: url("_pixellated/redaction/OTF/Redaction50-Bold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction50-italic";
+  src: url("_pixellated/redaction/OTF/Redaction50-Italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction50-regular";
+  src: url("_pixellated/redaction/OTF/Redaction50-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction70-bold";
+  src: url("_pixellated/redaction/OTF/Redaction70-Bold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction70-italic";
+  src: url("_pixellated/redaction/OTF/Redaction70-Italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction70-regular";
+  src: url("_pixellated/redaction/OTF/Redaction70-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-10-bold";
+  src: url("_pixellated/redaction/webfonts/Redaction_10-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-10-italic";
+  src: url("_pixellated/redaction/webfonts/Redaction_10-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-10-regular";
+  src: url("_pixellated/redaction/webfonts/Redaction_10-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-100-bold";
+  src: url("_pixellated/redaction/webfonts/Redaction_100-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-100-italic";
+  src: url("_pixellated/redaction/webfonts/Redaction_100-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-100-regular";
+  src: url("_pixellated/redaction/webfonts/Redaction_100-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-20-bold";
+  src: url("_pixellated/redaction/webfonts/Redaction_20-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-20-italic";
+  src: url("_pixellated/redaction/webfonts/Redaction_20-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-20-regular";
+  src: url("_pixellated/redaction/webfonts/Redaction_20-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-35-bold";
+  src: url("_pixellated/redaction/webfonts/Redaction_35-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-35-italic";
+  src: url("_pixellated/redaction/webfonts/Redaction_35-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-35-regular";
+  src: url("_pixellated/redaction/webfonts/Redaction_35-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-50-bold";
+  src: url("_pixellated/redaction/webfonts/Redaction_50-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-50-italic";
+  src: url("_pixellated/redaction/webfonts/Redaction_50-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-50-regular";
+  src: url("_pixellated/redaction/webfonts/Redaction_50-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-70-bold";
+  src: url("_pixellated/redaction/webfonts/Redaction_70-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-70-italic";
+  src: url("_pixellated/redaction/webfonts/Redaction_70-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-redaction-70-regular";
+  src: url("_pixellated/redaction/webfonts/Redaction_70-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-reganrtbask";
+  src: url("_pixellated/regularsquare-main-FINAL/RegAnrtBask/RegAnrtBask.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-regbask";
+  src: url("_pixellated/regularsquare-main-FINAL/RegBask/RegBask.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-regfust";
+  src: url("_pixellated/regularsquare-main-FINAL/RegFust/RegFust.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-regitalicanrtbask";
+  src: url("_pixellated/regularsquare-main-FINAL/RegItalicAnrtBask/RegItalicAnrtBask.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-regitalicbask";
+  src: url("_pixellated/regularsquare-main-FINAL/RegItalicBask/RegItalicBask.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-regitalictimes";
+  src: url("_pixellated/regularsquare-main-FINAL/RegItalicTimes/RegItalicTimes.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-regmono";
+  src: url("_pixellated/regularsquare-main-FINAL/RegMono/RegMono.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-regopenblack";
+  src: url("_pixellated/regularsquare-main-FINAL/RegOpenBlack/RegOpenBlack.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-regstandard";
+  src: url("_pixellated/regularsquare-main-FINAL/RegStandard/RegStandard.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-regstandardbold";
+  src: url("_pixellated/regularsquare-main-FINAL/RegStandardBold/RegStandardBold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-regstandardbolditalic";
+  src: url("_pixellated/regularsquare-main-FINAL/RegStandardBoldItalic/RegStandardBoldItalic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-regstandarditalic";
+  src: url("_pixellated/regularsquare-main-FINAL/RegStandardItalic/RegStandardItalic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-regtimes";
+  src: url("_pixellated/regularsquare-main-FINAL/RegTimes/RegTimes.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-silkscreen-bold";
+  src: url("_pixellated/Silkscreen/Silkscreen-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-silkscreen-regular";
+  src: url("_pixellated/Silkscreen/Silkscreen-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-spacenotoriousrounded";
+  src: url("_pixellated/SuperNotoriousRounded/SpaceNotoriousRounded.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-super-clip";
+  src: url("_pixellated/SUPERCLIP/SUPER-CLIP.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-tmt-ft88risd-dispersed";
+  src: url("_pixellated/TMT-FT88RISD/static/TMT-FT88RISD-Dispersed.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-tmt-ft88risd-regular";
+  src: url("_pixellated/TMT-FT88RISD/static/TMT-FT88RISD-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-tmt-ft88risd-semi-dispersed";
+  src: url("_pixellated/TMT-FT88RISD/static/TMT-FT88RISD-Semi-Dispersed.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-pixellated-tmt-ft88risdvf";
+  src: url("_pixellated/TMT-FT88RISD/variable/TMT-FT88RISDVF.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-combine";
+  src: url("_sans%20serif/Combine.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-fiato";
+  src: url("_sans%20serif/Fiato.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-gamolademo-regular";
+  src: url("_sans%20serif/gamola-demo/GamolaDemo-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-black";
+  src: url("_sans%20serif/Hanken_Grotesk/static/HankenGrotesk-Black.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-blackitalic";
+  src: url("_sans%20serif/Hanken_Grotesk/static/HankenGrotesk-BlackItalic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-bold";
+  src: url("_sans%20serif/Hanken_Grotesk/static/HankenGrotesk-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-bolditalic";
+  src: url("_sans%20serif/Hanken_Grotesk/static/HankenGrotesk-BoldItalic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-extrabold";
+  src: url("_sans%20serif/Hanken_Grotesk/static/HankenGrotesk-ExtraBold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-extrabolditalic";
+  src: url("_sans%20serif/Hanken_Grotesk/static/HankenGrotesk-ExtraBoldItalic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-extralight";
+  src: url("_sans%20serif/Hanken_Grotesk/static/HankenGrotesk-ExtraLight.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-extralightitalic";
+  src: url("_sans%20serif/Hanken_Grotesk/static/HankenGrotesk-ExtraLightItalic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-italic";
+  src: url("_sans%20serif/Hanken_Grotesk/static/HankenGrotesk-Italic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-italic-variablefont-wght";
+  src: url("_sans%20serif/Hanken_Grotesk/HankenGrotesk-Italic-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-light";
+  src: url("_sans%20serif/Hanken_Grotesk/static/HankenGrotesk-Light.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-lightitalic";
+  src: url("_sans%20serif/Hanken_Grotesk/static/HankenGrotesk-LightItalic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-medium";
+  src: url("_sans%20serif/Hanken_Grotesk/static/HankenGrotesk-Medium.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-mediumitalic";
+  src: url("_sans%20serif/Hanken_Grotesk/static/HankenGrotesk-MediumItalic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-regular";
+  src: url("_sans%20serif/Hanken_Grotesk/static/HankenGrotesk-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-semibold";
+  src: url("_sans%20serif/Hanken_Grotesk/static/HankenGrotesk-SemiBold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-semibolditalic";
+  src: url("_sans%20serif/Hanken_Grotesk/static/HankenGrotesk-SemiBoldItalic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-thin";
+  src: url("_sans%20serif/Hanken_Grotesk/static/HankenGrotesk-Thin.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-thinitalic";
+  src: url("_sans%20serif/Hanken_Grotesk/static/HankenGrotesk-ThinItalic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-hankengrotesk-variablefont-wght";
+  src: url("_sans%20serif/Hanken_Grotesk/HankenGrotesk-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-karvest-trial";
+  src: url("_sans%20serif/karvest-trial/Karvest%20Trial.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-meronnydemo-regular";
+  src: url("_sans%20serif/meronnydemo/MeronnyDEMO-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-michroma-regular";
+  src: url("_sans%20serif/Michroma-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-miracle-mono-bold";
+  src: url("_sans%20serif/miracle-mono/Miracle%20Mono%20Bold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-miracle-mono-bold-italic";
+  src: url("_sans%20serif/miracle-mono/Miracle%20Mono%20Bold%20Italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-miracle-mono-regular";
+  src: url("_sans%20serif/miracle-mono/Miracle%20Mono%20Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-miracle-mono-regular-italic";
+  src: url("_sans%20serif/miracle-mono/Miracle%20Mono%20Regular%20Italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-miracle-mono-thin";
+  src: url("_sans%20serif/miracle-mono/Miracle%20Mono%20Thin.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-miracle-mono-thin-italic";
+  src: url("_sans%20serif/miracle-mono/Miracle%20Mono%20Thin%20Italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-rasedia-regular";
+  src: url("_sans%20serif/rasedia/Rasedia-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-sans-serif-salena";
+  src: url("_sans%20serif/salena/Salena.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-scifi-dune-rise";
+  src: url("_scifi/dune_rise/Dune_Rise.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-serif-basteleur-bold";
+  src: url("_serif/basteleur-master-20260605T170626Z-3-001/basteleur-master/fonts/webfonts/Basteleur-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-serif-basteleur-moonlight";
+  src: url("_serif/basteleur-master-20260605T170626Z-3-001/basteleur-master/fonts/webfonts/Basteleur-Moonlight.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-serif-cormorantgaramond-bold";
+  src: url("_serif/Cormorant_Garamond/static/CormorantGaramond-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-serif-cormorantgaramond-bolditalic";
+  src: url("_serif/Cormorant_Garamond/static/CormorantGaramond-BoldItalic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-serif-cormorantgaramond-italic";
+  src: url("_serif/Cormorant_Garamond/static/CormorantGaramond-Italic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-serif-cormorantgaramond-italic-variablefont-wght";
+  src: url("_serif/Cormorant_Garamond/CormorantGaramond-Italic-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-serif-cormorantgaramond-light";
+  src: url("_serif/Cormorant_Garamond/static/CormorantGaramond-Light.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-serif-cormorantgaramond-lightitalic";
+  src: url("_serif/Cormorant_Garamond/static/CormorantGaramond-LightItalic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-serif-cormorantgaramond-medium";
+  src: url("_serif/Cormorant_Garamond/static/CormorantGaramond-Medium.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-serif-cormorantgaramond-mediumitalic";
+  src: url("_serif/Cormorant_Garamond/static/CormorantGaramond-MediumItalic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-serif-cormorantgaramond-regular";
+  src: url("_serif/Cormorant_Garamond/static/CormorantGaramond-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-serif-cormorantgaramond-semibold";
+  src: url("_serif/Cormorant_Garamond/static/CormorantGaramond-SemiBold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-serif-cormorantgaramond-semibolditalic";
+  src: url("_serif/Cormorant_Garamond/static/CormorantGaramond-SemiBoldItalic.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-serif-cormorantgaramond-variablefont-wght";
+  src: url("_serif/Cormorant_Garamond/CormorantGaramond-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-serif-droidiga-g11e";
+  src: url("_serif/droidiga-font/Droidiga-g11E.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-enclavacadam-regular";
+  src: url("_serif/enclavacadam-main/webfonts/EnclavAcadam-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-serif-ethereal-nymeria-personal-use";
+  src: url("_serif/ethereal-nymeria-personal-use/Ethereal%20Nymeria%20Personal%20Use.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-serif-gottacatch-normal";
+  src: url("_serif/GottaCatch-Normal.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-gottacatch-poison";
+  src: url("_serif/GottaCatch-Poison.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-isenheim-fin";
+  src: url("_serif/isenheim-main/fonts/OpenType-PS/Isenheim_Fin.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-isenheim-regulier";
+  src: url("_serif/isenheim-main/fonts/OpenType-PS/Isenheim_Regulier.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-nyghtserif-bold";
+  src: url("_serif/nyght-serif-main/fonts/WEB/NyghtSerif-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-serif-nyghtserif-bolditalic";
+  src: url("_serif/nyght-serif-main/fonts/WEB/NyghtSerif-BoldItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-serif-nyghtserif-dark";
+  src: url("_serif/nyght-serif-main/fonts/WEB/NyghtSerif-Dark.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-serif-nyghtserif-darkitalic";
+  src: url("_serif/nyght-serif-main/fonts/WEB/NyghtSerif-DarkItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-serif-nyghtserif-light";
+  src: url("_serif/nyght-serif-main/fonts/WEB/NyghtSerif-Light.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-serif-nyghtserif-lightitalic";
+  src: url("_serif/nyght-serif-main/fonts/WEB/NyghtSerif-LightItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-serif-nyghtserif-medium";
+  src: url("_serif/nyght-serif-main/fonts/WEB/NyghtSerif-Medium.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-serif-nyghtserif-mediumitalic";
+  src: url("_serif/nyght-serif-main/fonts/WEB/NyghtSerif-MediumItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-serif-nyghtserif-regular";
+  src: url("_serif/nyght-serif-main/fonts/WEB/NyghtSerif-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-serif-nyghtserif-regularitalic";
+  src: url("_serif/nyght-serif-main/fonts/WEB/NyghtSerif-RegularItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-serif-orangeavenuedemo-regular";
+  src: url("_serif/orange-avenue-demo/OrangeAvenueDEMO-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-orangeavenueoutlinedemo-regular";
+  src: url("_serif/orange-avenue-demo/OrangeAvenueOutlineDEMO-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-oreichalkon-bold";
+  src: url("_serif/oreichalkon_100/Oreichalkon-Bold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-oreichalkon-extralight";
+  src: url("_serif/oreichalkon_100/Oreichalkon-ExtraLight.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-oreichalkon-light";
+  src: url("_serif/oreichalkon_100/Oreichalkon-Light.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-oreichalkon-medium";
+  src: url("_serif/oreichalkon_100/Oreichalkon-Medium.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-oreichalkon-regular";
+  src: url("_serif/oreichalkon_100/Oreichalkon-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-oreichalkon-semibold";
+  src: url("_serif/oreichalkon_100/Oreichalkon-SemiBold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-oreichalkon-thin";
+  src: url("_serif/oreichalkon_100/Oreichalkon-Thin.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-oreichalkonvf";
+  src: url("_serif/oreichalkon_100/OreichalkonVF.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-serif-ornamental";
+  src: url("_serif/ornamental.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-plantasiaarbo-regular";
+  src: url("_serif/PlantasiaArbo-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-runiga";
+  src: url("_serif/runiga/Runiga.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-thetimesapex";
+  src: url("_serif/thetimesapex.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-serif-timesnewbastard-bold";
+  src: url("_serif/TimesNewBastardv1.0/TimesNewBastard-Bold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-timesnewbastard-bolditalic";
+  src: url("_serif/TimesNewBastardv1.0/TimesNewBastard-BoldItalic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-timesnewbastard-bolditalicweb";
+  src: url("_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-BoldItalicWeb.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-serif-timesnewbastard-boldweb";
+  src: url("_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-BoldWeb.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-serif-timesnewbastard-italic";
+  src: url("_serif/TimesNewBastardv1.0/TimesNewBastard-Italic.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-timesnewbastard-italicweb";
+  src: url("_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-ItalicWeb.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-serif-timesnewbastard-regular";
+  src: url("_serif/TimesNewBastardv1.0/TimesNewBastard-Regular.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-serif-timesnewbastard-regularweb";
+  src: url("_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-RegularWeb.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "catalog-serif-xxdopamine-mono";
+  src: url("_serif/xxDopamine-Mono.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-serif-zaslia";
+  src: url("_serif/zaslia/Zaslia.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-tech-barlowfold";
+  src: url("_tech/Barlowfold/Barlowfold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-tech-deltha";
+  src: url("_tech/deltha/Deltha.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-tech-gog-regular";
+  src: url("_tech/gog-regular/gog-regular.woff") format("woff");
+}
+
+@font-face {
+  font-family: "catalog-tech-methanerse-free-trial";
+  src: url("_tech/methanerse-free-trial/METHANERSE%20Free%20Trial.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-tech-microbots-demo";
+  src: url("_tech/microbots-demo/Microbots%20Demo.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-tech-mythical-creatures-demo";
+  src: url("_tech/mythical-creatures-demo/Mythical%20Creatures%20Demo.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "catalog-tech-neoform-demo";
+  src: url("_tech/neoform/Neoform-Demo.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-tech-seona-demo";
+  src: url("_tech/seona/Seona-DEMO.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-wireframe-fourmi-light";
+  src: url("_wireframe/Fourmi/FOURMI-light.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-wireframe-gento";
+  src: url("_wireframe/gento/gento.woff") format("woff");
+}
+
+@font-face {
+  font-family: "catalog-wireframe-gottacatch-ice";
+  src: url("_wireframe/GottaCatch-Ice.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-wireframe-marion";
+  src: url("_wireframe/Marion.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "catalog-wireframe-plantasiabioma-regular";
+  src: url("_wireframe/PlantasiaBioma-Regular.otf") format("opentype");
+}
+
+h2.font-curly-aravool { font-family: "catalog-curly-aravool", sans-serif; }
+h2.font-decorative-der75 { font-family: "catalog-decorative-der75", sans-serif; }
+h2.font-decorative-gottacatch-dragon { font-family: "catalog-decorative-gottacatch-dragon", sans-serif; }
+h2.font-decorative-gottacatch-fighting { font-family: "catalog-decorative-gottacatch-fighting", sans-serif; }
+h2.font-decorative-librebarcode128text-regular { font-family: "catalog-decorative-librebarcode128text-regular", sans-serif; }
+h2.font-decorative-outata { font-family: "catalog-decorative-outata", sans-serif; }
+h2.font-decorative-plantasia-fryd-italic { font-family: "catalog-decorative-plantasia-fryd-italic", sans-serif; }
+h2.font-decorative-plantasiamyrtillo-regular { font-family: "catalog-decorative-plantasiamyrtillo-regular", sans-serif; }
+h2.font-decorative-plantasiapileapeper-bold { font-family: "catalog-decorative-plantasiapileapeper-bold", sans-serif; }
+h2.font-decorative-plantasiapileapeper-regular { font-family: "catalog-decorative-plantasiapileapeper-regular", sans-serif; }
+h2.font-decorative-serpentcresh-regular { font-family: "catalog-decorative-serpentcresh-regular", sans-serif; }
+h2.font-decorative-soleilnoir-regular-7 { font-family: "catalog-decorative-soleilnoir-regular-7", sans-serif; }
+h2.font-decorative-supermarkettypeface-regular { font-family: "catalog-decorative-supermarkettypeface-regular", sans-serif; }
+h2.font-decorative-wrinkfont-regular { font-family: "catalog-decorative-wrinkfont-regular", sans-serif; }
+h2.font-experimental-dematerialized { font-family: "catalog-experimental-dematerialized", sans-serif; }
+h2.font-experimental-ferro { font-family: "catalog-experimental-ferro", sans-serif; }
+h2.font-experimental-gottacatch-bug { font-family: "catalog-experimental-gottacatch-bug", sans-serif; }
+h2.font-experimental-gottacatch-electric { font-family: "catalog-experimental-gottacatch-electric", sans-serif; }
+h2.font-experimental-gottacatch-fire { font-family: "catalog-experimental-gottacatch-fire", sans-serif; }
+h2.font-experimental-gottacatch-flying { font-family: "catalog-experimental-gottacatch-flying", sans-serif; }
+h2.font-experimental-gottacatch-psychic { font-family: "catalog-experimental-gottacatch-psychic", sans-serif; }
+h2.font-experimental-immortalist-light { font-family: "catalog-experimental-immortalist-light", sans-serif; }
+h2.font-experimental-maurizio { font-family: "catalog-experimental-maurizio", sans-serif; }
+h2.font-experimental-phase-egx-52-76-70 { font-family: "catalog-experimental-phase-egx-52-76-70", sans-serif; }
+h2.font-experimental-phase-fgx-1-92-63 { font-family: "catalog-experimental-phase-fgx-1-92-63", sans-serif; }
+h2.font-experimental-phase-fgx-39-20-8 { font-family: "catalog-experimental-phase-fgx-39-20-8", sans-serif; }
+h2.font-experimental-plantasia-fryd-regular { font-family: "catalog-experimental-plantasia-fryd-regular", sans-serif; }
+h2.font-experimental-plantasiacalacarn-italic { font-family: "catalog-experimental-plantasiacalacarn-italic", sans-serif; }
+h2.font-experimental-plantasiaglycine-regular { font-family: "catalog-experimental-plantasiaglycine-regular", sans-serif; }
+h2.font-experimental-plantasiagymmi-italic { font-family: "catalog-experimental-plantasiagymmi-italic", sans-serif; }
+h2.font-experimental-plantasiamyrtillo-italic { font-family: "catalog-experimental-plantasiamyrtillo-italic", sans-serif; }
+h2.font-experimental-plantasiastingray-light { font-family: "catalog-experimental-plantasiastingray-light", sans-serif; }
+h2.font-experimental-rami { font-family: "catalog-experimental-rami", sans-serif; }
+h2.font-experimental-xxqueen-basic { font-family: "catalog-experimental-xxqueen-basic", sans-serif; }
+h2.font-experimental-xxqueen-juicy { font-family: "catalog-experimental-xxqueen-juicy", sans-serif; }
+h2.font-experimental-xxtreasure-radical { font-family: "catalog-experimental-xxtreasure-radical", sans-serif; }
+h2.font-groovy-calacarn { font-family: "catalog-groovy-calacarn", sans-serif; }
+h2.font-groovy-flowstate { font-family: "catalog-groovy-flowstate", sans-serif; }
+h2.font-groovy-gottacatch-water { font-family: "catalog-groovy-gottacatch-water", sans-serif; }
+h2.font-groovy-heavy { font-family: "catalog-groovy-heavy", sans-serif; }
+h2.font-groovy-hypha { font-family: "catalog-groovy-hypha", sans-serif; }
+h2.font-groovy-plantasia-fryd-bold { font-family: "catalog-groovy-plantasia-fryd-bold", sans-serif; }
+h2.font-groovy-plantasiabioma-italic { font-family: "catalog-groovy-plantasiabioma-italic", sans-serif; }
+h2.font-groovy-plantasiacalacarn-bold { font-family: "catalog-groovy-plantasiacalacarn-bold", sans-serif; }
+h2.font-groovy-scorpius { font-family: "catalog-groovy-scorpius", sans-serif; }
+h2.font-mythic-insolente-regular { font-family: "catalog-mythic-insolente-regular", sans-serif; }
+h2.font-mythic-kultum-ramadhan { font-family: "catalog-mythic-kultum-ramadhan", sans-serif; }
+h2.font-mythic-plantasiagymmi-regular { font-family: "catalog-mythic-plantasiagymmi-regular", sans-serif; }
+h2.font-mythic-sealgair-demo { font-family: "catalog-mythic-sealgair-demo", sans-serif; }
+h2.font-pixellated-21display-condensed { font-family: "catalog-pixellated-21display-condensed", sans-serif; }
+h2.font-pixellated-21display-extended { font-family: "catalog-pixellated-21display-extended", sans-serif; }
+h2.font-pixellated-21display-regular { font-family: "catalog-pixellated-21display-regular", sans-serif; }
+h2.font-pixellated-dotgothic16-regular { font-family: "catalog-pixellated-dotgothic16-regular", sans-serif; }
+h2.font-pixellated-goozette { font-family: "catalog-pixellated-goozette", sans-serif; }
+h2.font-pixellated-plantasiacalacarn-italic { font-family: "catalog-pixellated-plantasiacalacarn-italic", sans-serif; }
+h2.font-pixellated-pressstart2p-regular { font-family: "catalog-pixellated-pressstart2p-regular", sans-serif; }
+h2.font-pixellated-redaction-bold { font-family: "catalog-pixellated-redaction-bold", sans-serif; }
+h2.font-pixellated-redaction-italic { font-family: "catalog-pixellated-redaction-italic", sans-serif; }
+h2.font-pixellated-redaction-regular { font-family: "catalog-pixellated-redaction-regular", sans-serif; }
+h2.font-pixellated-redaction10-bold { font-family: "catalog-pixellated-redaction10-bold", sans-serif; }
+h2.font-pixellated-redaction10-italic { font-family: "catalog-pixellated-redaction10-italic", sans-serif; }
+h2.font-pixellated-redaction10-regular { font-family: "catalog-pixellated-redaction10-regular", sans-serif; }
+h2.font-pixellated-redaction100-bold { font-family: "catalog-pixellated-redaction100-bold", sans-serif; }
+h2.font-pixellated-redaction100-italic { font-family: "catalog-pixellated-redaction100-italic", sans-serif; }
+h2.font-pixellated-redaction100-regular { font-family: "catalog-pixellated-redaction100-regular", sans-serif; }
+h2.font-pixellated-redaction20-bold { font-family: "catalog-pixellated-redaction20-bold", sans-serif; }
+h2.font-pixellated-redaction20-italic { font-family: "catalog-pixellated-redaction20-italic", sans-serif; }
+h2.font-pixellated-redaction20-regular { font-family: "catalog-pixellated-redaction20-regular", sans-serif; }
+h2.font-pixellated-redaction35-bold { font-family: "catalog-pixellated-redaction35-bold", sans-serif; }
+h2.font-pixellated-redaction35-italic { font-family: "catalog-pixellated-redaction35-italic", sans-serif; }
+h2.font-pixellated-redaction35-regular { font-family: "catalog-pixellated-redaction35-regular", sans-serif; }
+h2.font-pixellated-redaction50-bold { font-family: "catalog-pixellated-redaction50-bold", sans-serif; }
+h2.font-pixellated-redaction50-italic { font-family: "catalog-pixellated-redaction50-italic", sans-serif; }
+h2.font-pixellated-redaction50-regular { font-family: "catalog-pixellated-redaction50-regular", sans-serif; }
+h2.font-pixellated-redaction70-bold { font-family: "catalog-pixellated-redaction70-bold", sans-serif; }
+h2.font-pixellated-redaction70-italic { font-family: "catalog-pixellated-redaction70-italic", sans-serif; }
+h2.font-pixellated-redaction70-regular { font-family: "catalog-pixellated-redaction70-regular", sans-serif; }
+h2.font-pixellated-redaction-10-bold { font-family: "catalog-pixellated-redaction-10-bold", sans-serif; }
+h2.font-pixellated-redaction-10-italic { font-family: "catalog-pixellated-redaction-10-italic", sans-serif; }
+h2.font-pixellated-redaction-10-regular { font-family: "catalog-pixellated-redaction-10-regular", sans-serif; }
+h2.font-pixellated-redaction-100-bold { font-family: "catalog-pixellated-redaction-100-bold", sans-serif; }
+h2.font-pixellated-redaction-100-italic { font-family: "catalog-pixellated-redaction-100-italic", sans-serif; }
+h2.font-pixellated-redaction-100-regular { font-family: "catalog-pixellated-redaction-100-regular", sans-serif; }
+h2.font-pixellated-redaction-20-bold { font-family: "catalog-pixellated-redaction-20-bold", sans-serif; }
+h2.font-pixellated-redaction-20-italic { font-family: "catalog-pixellated-redaction-20-italic", sans-serif; }
+h2.font-pixellated-redaction-20-regular { font-family: "catalog-pixellated-redaction-20-regular", sans-serif; }
+h2.font-pixellated-redaction-35-bold { font-family: "catalog-pixellated-redaction-35-bold", sans-serif; }
+h2.font-pixellated-redaction-35-italic { font-family: "catalog-pixellated-redaction-35-italic", sans-serif; }
+h2.font-pixellated-redaction-35-regular { font-family: "catalog-pixellated-redaction-35-regular", sans-serif; }
+h2.font-pixellated-redaction-50-bold { font-family: "catalog-pixellated-redaction-50-bold", sans-serif; }
+h2.font-pixellated-redaction-50-italic { font-family: "catalog-pixellated-redaction-50-italic", sans-serif; }
+h2.font-pixellated-redaction-50-regular { font-family: "catalog-pixellated-redaction-50-regular", sans-serif; }
+h2.font-pixellated-redaction-70-bold { font-family: "catalog-pixellated-redaction-70-bold", sans-serif; }
+h2.font-pixellated-redaction-70-italic { font-family: "catalog-pixellated-redaction-70-italic", sans-serif; }
+h2.font-pixellated-redaction-70-regular { font-family: "catalog-pixellated-redaction-70-regular", sans-serif; }
+h2.font-pixellated-reganrtbask { font-family: "catalog-pixellated-reganrtbask", sans-serif; }
+h2.font-pixellated-regbask { font-family: "catalog-pixellated-regbask", sans-serif; }
+h2.font-pixellated-regfust { font-family: "catalog-pixellated-regfust", sans-serif; }
+h2.font-pixellated-regitalicanrtbask { font-family: "catalog-pixellated-regitalicanrtbask", sans-serif; }
+h2.font-pixellated-regitalicbask { font-family: "catalog-pixellated-regitalicbask", sans-serif; }
+h2.font-pixellated-regitalictimes { font-family: "catalog-pixellated-regitalictimes", sans-serif; }
+h2.font-pixellated-regmono { font-family: "catalog-pixellated-regmono", sans-serif; }
+h2.font-pixellated-regopenblack { font-family: "catalog-pixellated-regopenblack", sans-serif; }
+h2.font-pixellated-regstandard { font-family: "catalog-pixellated-regstandard", sans-serif; }
+h2.font-pixellated-regstandardbold { font-family: "catalog-pixellated-regstandardbold", sans-serif; }
+h2.font-pixellated-regstandardbolditalic { font-family: "catalog-pixellated-regstandardbolditalic", sans-serif; }
+h2.font-pixellated-regstandarditalic { font-family: "catalog-pixellated-regstandarditalic", sans-serif; }
+h2.font-pixellated-regtimes { font-family: "catalog-pixellated-regtimes", sans-serif; }
+h2.font-pixellated-silkscreen-bold { font-family: "catalog-pixellated-silkscreen-bold", sans-serif; }
+h2.font-pixellated-silkscreen-regular { font-family: "catalog-pixellated-silkscreen-regular", sans-serif; }
+h2.font-pixellated-spacenotoriousrounded { font-family: "catalog-pixellated-spacenotoriousrounded", sans-serif; }
+h2.font-pixellated-super-clip { font-family: "catalog-pixellated-super-clip", sans-serif; }
+h2.font-pixellated-tmt-ft88risd-dispersed { font-family: "catalog-pixellated-tmt-ft88risd-dispersed", sans-serif; }
+h2.font-pixellated-tmt-ft88risd-regular { font-family: "catalog-pixellated-tmt-ft88risd-regular", sans-serif; }
+h2.font-pixellated-tmt-ft88risd-semi-dispersed { font-family: "catalog-pixellated-tmt-ft88risd-semi-dispersed", sans-serif; }
+h2.font-pixellated-tmt-ft88risdvf { font-family: "catalog-pixellated-tmt-ft88risdvf", sans-serif; }
+h2.font-sans-serif-combine { font-family: "catalog-sans-serif-combine", sans-serif; }
+h2.font-sans-serif-fiato { font-family: "catalog-sans-serif-fiato", sans-serif; }
+h2.font-sans-serif-gamolademo-regular { font-family: "catalog-sans-serif-gamolademo-regular", sans-serif; }
+h2.font-sans-serif-hankengrotesk-black { font-family: "catalog-sans-serif-hankengrotesk-black", sans-serif; }
+h2.font-sans-serif-hankengrotesk-blackitalic { font-family: "catalog-sans-serif-hankengrotesk-blackitalic", sans-serif; }
+h2.font-sans-serif-hankengrotesk-bold { font-family: "catalog-sans-serif-hankengrotesk-bold", sans-serif; }
+h2.font-sans-serif-hankengrotesk-bolditalic { font-family: "catalog-sans-serif-hankengrotesk-bolditalic", sans-serif; }
+h2.font-sans-serif-hankengrotesk-extrabold { font-family: "catalog-sans-serif-hankengrotesk-extrabold", sans-serif; }
+h2.font-sans-serif-hankengrotesk-extrabolditalic { font-family: "catalog-sans-serif-hankengrotesk-extrabolditalic", sans-serif; }
+h2.font-sans-serif-hankengrotesk-extralight { font-family: "catalog-sans-serif-hankengrotesk-extralight", sans-serif; }
+h2.font-sans-serif-hankengrotesk-extralightitalic { font-family: "catalog-sans-serif-hankengrotesk-extralightitalic", sans-serif; }
+h2.font-sans-serif-hankengrotesk-italic { font-family: "catalog-sans-serif-hankengrotesk-italic", sans-serif; }
+h2.font-sans-serif-hankengrotesk-italic-variablefont-wght { font-family: "catalog-sans-serif-hankengrotesk-italic-variablefont-wght", sans-serif; }
+h2.font-sans-serif-hankengrotesk-light { font-family: "catalog-sans-serif-hankengrotesk-light", sans-serif; }
+h2.font-sans-serif-hankengrotesk-lightitalic { font-family: "catalog-sans-serif-hankengrotesk-lightitalic", sans-serif; }
+h2.font-sans-serif-hankengrotesk-medium { font-family: "catalog-sans-serif-hankengrotesk-medium", sans-serif; }
+h2.font-sans-serif-hankengrotesk-mediumitalic { font-family: "catalog-sans-serif-hankengrotesk-mediumitalic", sans-serif; }
+h2.font-sans-serif-hankengrotesk-regular { font-family: "catalog-sans-serif-hankengrotesk-regular", sans-serif; }
+h2.font-sans-serif-hankengrotesk-semibold { font-family: "catalog-sans-serif-hankengrotesk-semibold", sans-serif; }
+h2.font-sans-serif-hankengrotesk-semibolditalic { font-family: "catalog-sans-serif-hankengrotesk-semibolditalic", sans-serif; }
+h2.font-sans-serif-hankengrotesk-thin { font-family: "catalog-sans-serif-hankengrotesk-thin", sans-serif; }
+h2.font-sans-serif-hankengrotesk-thinitalic { font-family: "catalog-sans-serif-hankengrotesk-thinitalic", sans-serif; }
+h2.font-sans-serif-hankengrotesk-variablefont-wght { font-family: "catalog-sans-serif-hankengrotesk-variablefont-wght", sans-serif; }
+h2.font-sans-serif-karvest-trial { font-family: "catalog-sans-serif-karvest-trial", sans-serif; }
+h2.font-sans-serif-meronnydemo-regular { font-family: "catalog-sans-serif-meronnydemo-regular", sans-serif; }
+h2.font-sans-serif-michroma-regular { font-family: "catalog-sans-serif-michroma-regular", sans-serif; }
+h2.font-sans-serif-miracle-mono-bold { font-family: "catalog-sans-serif-miracle-mono-bold", sans-serif; }
+h2.font-sans-serif-miracle-mono-bold-italic { font-family: "catalog-sans-serif-miracle-mono-bold-italic", sans-serif; }
+h2.font-sans-serif-miracle-mono-regular { font-family: "catalog-sans-serif-miracle-mono-regular", sans-serif; }
+h2.font-sans-serif-miracle-mono-regular-italic { font-family: "catalog-sans-serif-miracle-mono-regular-italic", sans-serif; }
+h2.font-sans-serif-miracle-mono-thin { font-family: "catalog-sans-serif-miracle-mono-thin", sans-serif; }
+h2.font-sans-serif-miracle-mono-thin-italic { font-family: "catalog-sans-serif-miracle-mono-thin-italic", sans-serif; }
+h2.font-sans-serif-rasedia-regular { font-family: "catalog-sans-serif-rasedia-regular", sans-serif; }
+h2.font-sans-serif-salena { font-family: "catalog-sans-serif-salena", sans-serif; }
+h2.font-scifi-dune-rise { font-family: "catalog-scifi-dune-rise", sans-serif; }
+h2.font-serif-basteleur-bold { font-family: "catalog-serif-basteleur-bold", sans-serif; }
+h2.font-serif-basteleur-moonlight { font-family: "catalog-serif-basteleur-moonlight", sans-serif; }
+h2.font-serif-cormorantgaramond-bold { font-family: "catalog-serif-cormorantgaramond-bold", sans-serif; }
+h2.font-serif-cormorantgaramond-bolditalic { font-family: "catalog-serif-cormorantgaramond-bolditalic", sans-serif; }
+h2.font-serif-cormorantgaramond-italic { font-family: "catalog-serif-cormorantgaramond-italic", sans-serif; }
+h2.font-serif-cormorantgaramond-italic-variablefont-wght { font-family: "catalog-serif-cormorantgaramond-italic-variablefont-wght", sans-serif; }
+h2.font-serif-cormorantgaramond-light { font-family: "catalog-serif-cormorantgaramond-light", sans-serif; }
+h2.font-serif-cormorantgaramond-lightitalic { font-family: "catalog-serif-cormorantgaramond-lightitalic", sans-serif; }
+h2.font-serif-cormorantgaramond-medium { font-family: "catalog-serif-cormorantgaramond-medium", sans-serif; }
+h2.font-serif-cormorantgaramond-mediumitalic { font-family: "catalog-serif-cormorantgaramond-mediumitalic", sans-serif; }
+h2.font-serif-cormorantgaramond-regular { font-family: "catalog-serif-cormorantgaramond-regular", sans-serif; }
+h2.font-serif-cormorantgaramond-semibold { font-family: "catalog-serif-cormorantgaramond-semibold", sans-serif; }
+h2.font-serif-cormorantgaramond-semibolditalic { font-family: "catalog-serif-cormorantgaramond-semibolditalic", sans-serif; }
+h2.font-serif-cormorantgaramond-variablefont-wght { font-family: "catalog-serif-cormorantgaramond-variablefont-wght", sans-serif; }
+h2.font-serif-droidiga-g11e { font-family: "catalog-serif-droidiga-g11e", sans-serif; }
+h2.font-serif-enclavacadam-regular { font-family: "catalog-serif-enclavacadam-regular", sans-serif; }
+h2.font-serif-ethereal-nymeria-personal-use { font-family: "catalog-serif-ethereal-nymeria-personal-use", sans-serif; }
+h2.font-serif-gottacatch-normal { font-family: "catalog-serif-gottacatch-normal", sans-serif; }
+h2.font-serif-gottacatch-poison { font-family: "catalog-serif-gottacatch-poison", sans-serif; }
+h2.font-serif-isenheim-fin { font-family: "catalog-serif-isenheim-fin", sans-serif; }
+h2.font-serif-isenheim-regulier { font-family: "catalog-serif-isenheim-regulier", sans-serif; }
+h2.font-serif-nyghtserif-bold { font-family: "catalog-serif-nyghtserif-bold", sans-serif; }
+h2.font-serif-nyghtserif-bolditalic { font-family: "catalog-serif-nyghtserif-bolditalic", sans-serif; }
+h2.font-serif-nyghtserif-dark { font-family: "catalog-serif-nyghtserif-dark", sans-serif; }
+h2.font-serif-nyghtserif-darkitalic { font-family: "catalog-serif-nyghtserif-darkitalic", sans-serif; }
+h2.font-serif-nyghtserif-light { font-family: "catalog-serif-nyghtserif-light", sans-serif; }
+h2.font-serif-nyghtserif-lightitalic { font-family: "catalog-serif-nyghtserif-lightitalic", sans-serif; }
+h2.font-serif-nyghtserif-medium { font-family: "catalog-serif-nyghtserif-medium", sans-serif; }
+h2.font-serif-nyghtserif-mediumitalic { font-family: "catalog-serif-nyghtserif-mediumitalic", sans-serif; }
+h2.font-serif-nyghtserif-regular { font-family: "catalog-serif-nyghtserif-regular", sans-serif; }
+h2.font-serif-nyghtserif-regularitalic { font-family: "catalog-serif-nyghtserif-regularitalic", sans-serif; }
+h2.font-serif-orangeavenuedemo-regular { font-family: "catalog-serif-orangeavenuedemo-regular", sans-serif; }
+h2.font-serif-orangeavenueoutlinedemo-regular { font-family: "catalog-serif-orangeavenueoutlinedemo-regular", sans-serif; }
+h2.font-serif-oreichalkon-bold { font-family: "catalog-serif-oreichalkon-bold", sans-serif; }
+h2.font-serif-oreichalkon-extralight { font-family: "catalog-serif-oreichalkon-extralight", sans-serif; }
+h2.font-serif-oreichalkon-light { font-family: "catalog-serif-oreichalkon-light", sans-serif; }
+h2.font-serif-oreichalkon-medium { font-family: "catalog-serif-oreichalkon-medium", sans-serif; }
+h2.font-serif-oreichalkon-regular { font-family: "catalog-serif-oreichalkon-regular", sans-serif; }
+h2.font-serif-oreichalkon-semibold { font-family: "catalog-serif-oreichalkon-semibold", sans-serif; }
+h2.font-serif-oreichalkon-thin { font-family: "catalog-serif-oreichalkon-thin", sans-serif; }
+h2.font-serif-oreichalkonvf { font-family: "catalog-serif-oreichalkonvf", sans-serif; }
+h2.font-serif-ornamental { font-family: "catalog-serif-ornamental", sans-serif; }
+h2.font-serif-plantasiaarbo-regular { font-family: "catalog-serif-plantasiaarbo-regular", sans-serif; }
+h2.font-serif-runiga { font-family: "catalog-serif-runiga", sans-serif; }
+h2.font-serif-thetimesapex { font-family: "catalog-serif-thetimesapex", sans-serif; }
+h2.font-serif-timesnewbastard-bold { font-family: "catalog-serif-timesnewbastard-bold", sans-serif; }
+h2.font-serif-timesnewbastard-bolditalic { font-family: "catalog-serif-timesnewbastard-bolditalic", sans-serif; }
+h2.font-serif-timesnewbastard-bolditalicweb { font-family: "catalog-serif-timesnewbastard-bolditalicweb", sans-serif; }
+h2.font-serif-timesnewbastard-boldweb { font-family: "catalog-serif-timesnewbastard-boldweb", sans-serif; }
+h2.font-serif-timesnewbastard-italic { font-family: "catalog-serif-timesnewbastard-italic", sans-serif; }
+h2.font-serif-timesnewbastard-italicweb { font-family: "catalog-serif-timesnewbastard-italicweb", sans-serif; }
+h2.font-serif-timesnewbastard-regular { font-family: "catalog-serif-timesnewbastard-regular", sans-serif; }
+h2.font-serif-timesnewbastard-regularweb { font-family: "catalog-serif-timesnewbastard-regularweb", sans-serif; }
+h2.font-serif-xxdopamine-mono { font-family: "catalog-serif-xxdopamine-mono", sans-serif; }
+h2.font-serif-zaslia { font-family: "catalog-serif-zaslia", sans-serif; }
+h2.font-tech-barlowfold { font-family: "catalog-tech-barlowfold", sans-serif; }
+h2.font-tech-deltha { font-family: "catalog-tech-deltha", sans-serif; }
+h2.font-tech-gog-regular { font-family: "catalog-tech-gog-regular", sans-serif; }
+h2.font-tech-methanerse-free-trial { font-family: "catalog-tech-methanerse-free-trial", sans-serif; }
+h2.font-tech-microbots-demo { font-family: "catalog-tech-microbots-demo", sans-serif; }
+h2.font-tech-mythical-creatures-demo { font-family: "catalog-tech-mythical-creatures-demo", sans-serif; }
+h2.font-tech-neoform-demo { font-family: "catalog-tech-neoform-demo", sans-serif; }
+h2.font-tech-seona-demo { font-family: "catalog-tech-seona-demo", sans-serif; }
+h2.font-wireframe-fourmi-light { font-family: "catalog-wireframe-fourmi-light", sans-serif; }
+h2.font-wireframe-gento { font-family: "catalog-wireframe-gento", sans-serif; }
+h2.font-wireframe-gottacatch-ice { font-family: "catalog-wireframe-gottacatch-ice", sans-serif; }
+h2.font-wireframe-marion { font-family: "catalog-wireframe-marion", sans-serif; }
+h2.font-wireframe-plantasiabioma-regular { font-family: "catalog-wireframe-plantasiabioma-regular", sans-serif; }

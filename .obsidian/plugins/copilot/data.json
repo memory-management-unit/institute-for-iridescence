@@ -141,18 +141,6 @@
     }
   },
   "providers": {
-    "8aff036c-6c0a-41e4-b9c1-6b3c1be6caf8": {
-      "providerType": "openai-compatible",
-      "displayName": "Copilot",
-      "baseUrl": "https://models.brevilabs.com/v1",
-      "origin": {
-        "kind": "copilot-plus"
-      },
-      "requiresApiKey": false,
-      "providerId": "8aff036c-6c0a-41e4-b9c1-6b3c1be6caf8",
-      "addedAt": 1797522924779,
-      "apiKeyKeychainId": "copilot-v938742d3-provider-plus-api-key"
-    },
     "5cde50fc-8270-4d8b-80b4-c544fc07aa40": {
       "providerType": "openai-compatible",
       "displayName": "OpenCode",
@@ -167,178 +155,6 @@
     }
   },
   "configuredModels": [
-    {
-      "providerId": "8aff036c-6c0a-41e4-b9c1-6b3c1be6caf8",
-      "info": {
-        "id": "copilot-plus-flash",
-        "displayName": "Copilot Plus Flash",
-        "description": "The default model: fastest responses and the most quota.",
-        "toolCall": true,
-        "reasoning": true,
-        "reasoningEfforts": [],
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1048576
-        }
-      },
-      "configuredModelId": "3c4525e7-ee29-463c-9993-b7701a9861c3",
-      "configuredAt": 1797522924789
-    },
-    {
-      "providerId": "8aff036c-6c0a-41e4-b9c1-6b3c1be6caf8",
-      "info": {
-        "id": "glm-5.2",
-        "displayName": "GLM-5.2",
-        "description": "A frontier open-weight model.",
-        "toolCall": true,
-        "reasoning": true,
-        "reasoningEfforts": [],
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1048576
-        }
-      },
-      "configuredModelId": "059dd436-c2e0-4478-b71d-b206b87bee2b",
-      "configuredAt": 1797522924796
-    },
-    {
-      "providerId": "8aff036c-6c0a-41e4-b9c1-6b3c1be6caf8",
-      "info": {
-        "id": "glm-5.3-flash",
-        "displayName": "GLM-5.3-Flash",
-        "description": "Fast, cost-efficient coding and long-horizon agent tasks.",
-        "toolCall": true,
-        "reasoning": true,
-        "reasoningEfforts": [],
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1048576
-        }
-      },
-      "configuredModelId": "cde465ae-a374-4f0f-9a04-0414b01dd099",
-      "configuredAt": 1797522924800
-    },
-    {
-      "providerId": "8aff036c-6c0a-41e4-b9c1-6b3c1be6caf8",
-      "info": {
-        "id": "deepseek-v4-pro",
-        "displayName": "DeepSeek V4 Pro",
-        "description": "A top-tier model for the hardest reasoning and agentic tasks.",
-        "toolCall": true,
-        "reasoning": true,
-        "reasoningEfforts": [],
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1048576
-        }
-      },
-      "configuredModelId": "d723277b-f081-4cc5-960d-86f69cd164a3",
-      "configuredAt": 1797522924805
-    },
-    {
-      "providerId": "8aff036c-6c0a-41e4-b9c1-6b3c1be6caf8",
-      "info": {
-        "id": "deepseek-v4.1-flash",
-        "displayName": "DeepSeek V4.1 Flash",
-        "description": "Fast multimodal reasoning for coding and agentic tasks.",
-        "toolCall": true,
-        "reasoning": true,
-        "reasoningEfforts": [],
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1048576
-        }
-      },
-      "configuredModelId": "58a9254d-858b-47c2-8bab-c83b51a28ce6",
-      "configuredAt": 1797522924806
-    },
-    {
-      "providerId": "8aff036c-6c0a-41e4-b9c1-6b3c1be6caf8",
-      "info": {
-        "id": "mimo-v2.6-flash",
-        "displayName": "MiMo V2.6 Flash",
-        "description": "Cost-effective model for everyday use.",
-        "toolCall": true,
-        "reasoning": true,
-        "reasoningEfforts": [],
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1048576
-        }
-      },
-      "configuredModelId": "52407935-d9a7-48fb-bf8b-5070acdd6d2c",
-      "configuredAt": 1797522924811
-    },
-    {
-      "providerId": "8aff036c-6c0a-41e4-b9c1-6b3c1be6caf8",
-      "info": {
-        "id": "minimax-m3",
-        "displayName": "MiniMax M3",
-        "description": "Long-context model for coding and agentic tasks.",
-        "toolCall": true,
-        "reasoning": true,
-        "reasoningEfforts": [],
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 524288
-        }
-      },
-      "configuredModelId": "1b1eda05-f64f-459e-9ec1-a8b7851592c1",
-      "configuredAt": 1797522924812
-    },
     {
       "providerId": "5cde50fc-8270-4d8b-80b4-c544fc07aa40",
       "info": {
@@ -432,17 +248,10 @@
   ],
   "backends": {
     "chat": {
-      "enabledModels": [
-        "3c4525e7-ee29-463c-9993-b7701a9861c3",
-        "cde465ae-a374-4f0f-9a04-0414b01dd099",
-        "58a9254d-858b-47c2-8bab-c83b51a28ce6"
-      ]
+      "enabledModels": []
     },
     "opencode": {
       "enabledModels": [
-        "3c4525e7-ee29-463c-9993-b7701a9861c3",
-        "cde465ae-a374-4f0f-9a04-0414b01dd099",
-        "58a9254d-858b-47c2-8bab-c83b51a28ce6",
         "b2887ee5-a48d-45b6-9314-c5c808531d5d",
         "e8e28c0c-5f42-4734-a5ed-aac0f60154ce",
         "bbf551f5-777b-4fcf-9e92-e3960decdaab"

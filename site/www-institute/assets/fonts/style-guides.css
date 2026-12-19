@@ -1,0 +1,1907 @@
+@font-face {
+  font-family: "Hanken Grotesk";
+  src: url("../font/_sans%20serif/Hanken_Grotesk/HankenGrotesk-VariableFont_wght.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Hanken Grotesk";
+  src: url("../font/_sans%20serif/Hanken_Grotesk/HankenGrotesk-Italic-VariableFont_wght.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Michroma";
+  src: url("../font/_sans%20serif/Michroma/Michroma-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DotGothic16";
+  src: url("../font/_pixellated/DotGothic16/DotGothic16-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Press Start 2P";
+  src: url("../font/_pixellated/Press_Start_2P/PressStart2P-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../font/_serif/Cormorant_Garamond/CormorantGaramond-VariableFont_wght.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../font/_serif/Cormorant_Garamond/CormorantGaramond-Italic-VariableFont_wght.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Redaction";
+  src: url("../font/_pixellated/redaction/webfonts/Redaction-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Redaction 10";
+  src: url("../font/_pixellated/redaction/webfonts/Redaction_10-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Redaction 35";
+  src: url("../font/_pixellated/redaction/webfonts/Redaction_35-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Redaction 70";
+  src: url("../font/_pixellated/redaction/webfonts/Redaction_70-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Times New Bastard";
+  src: url("../font/_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-RegularWeb.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Times New Bastard";
+  src: url("../font/_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-ItalicWeb.woff2") format("woff2");
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Material Science";
+  src: url("../font/_bold/material_science/MATERIAL%20SCIENCE-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Material Science Hollow";
+  src: url("../font/_bold/material_science/MATERIAL%20SCIENCE-Hollow.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Material Science Inverse";
+  src: url("../font/_bold/material_science/MATERIAL%20SCIENCE-Inverse.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plantasia Arbo";
+  src: url("../font/_serif/PlantasiaArbo-Regular.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plantasia Arbo";
+  src: url("../font/_bold/PlantasiaArbo-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plantasia Gymmi";
+  src: url("../font/_bold/PlantasiaGymmi-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plantasia Myrtillo";
+  src: url("../font/_bold/PlantasiaMyrtillo-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Hypha";
+  src: url("../font/_groovy/hypha.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Flowstate";
+  src: url("../font/_groovy/flowstate.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fastlynk";
+  src: url("../font/_bold/fastlynk/Fastlynk.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "62DRAGZ";
+  src: url("../font/_bold/62dragz/62DRAGZ.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Hexaline";
+  src: url("../font/_bold/hexaline/Hexaline.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dune Rise";
+  src: url("../font/_scifi/dune_rise/Dune_Rise.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GottaCatch Electric";
+  src: url("../font/_experimental/GottaCatch-Electric.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plantasia Stingray Light";
+  src: url("../font/_experimental/PlantasiaStingray-Light.otf") format("opentype");
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dematerialized";
+  src: url("../font/_experimental/dematerialized.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Goozette";
+  src: url("../font/_pixellated/Goozette/Goozette.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ethereal Nymeria Personal Use";
+  src: url("../font/_serif/ethereal-nymeria-personal-use/Ethereal%20Nymeria%20Personal%20Use.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mythical Creatures Demo";
+  src: url("../font/_tech/mythical-creatures-demo/Mythical%20Creatures%20Demo.otf") format("opentype");
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  font-family: "Hanken Grotesk", Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  --paper: #f3f5f2;
+  --panel: #ffffff;
+  --ink: #172521;
+  --muted: #64736e;
+  --accent: #167c69;
+  --line: #cbd5d0;
+  --body-font: "Hanken Grotesk", Arial, sans-serif;
+  --ui-font: "Hanken Grotesk", Arial, sans-serif;
+  --display-font: "Michroma", sans-serif;
+  --label-font: "DotGothic16", monospace;
+  --accent-font: "Redaction 35", serif;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body-font);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.site-header,
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.05rem clamp(1.2rem, 5vw, 5.5rem);
+  border-bottom: 1px solid var(--line);
+  font-family: var(--ui-font);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+}
+
+.site-footer {
+  margin-top: 5rem;
+  border-top: 1px solid var(--line);
+  border-bottom: 0;
+  color: var(--muted);
+}
+
+.wordmark {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.wordmark span,
+.header-code {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.header-link {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.guide-main,
+.index-main {
+  width: min(1120px, calc(100% - 2.4rem));
+  margin: 0 auto;
+}
+
+.guide-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 300px);
+  align-items: end;
+  gap: 3rem;
+  padding: clamp(3.5rem, 8vw, 7rem) 0 3.5rem;
+}
+
+.eyebrow,
+.hero-index span,
+.role-label,
+.record-kicker,
+.window-bar,
+.window-footer,
+.ornament-label,
+.section-title > span,
+.card-number,
+.card-link,
+.index-note {
+  font-family: var(--label-font);
+  font-size: 0.68rem;
+  letter-spacing: 0.09em;
+  line-height: 1.5;
+}
+
+.eyebrow {
+  margin: 0 0 1.2rem;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+.guide-hero h1 {
+  max-width: 850px;
+  margin-bottom: 1rem;
+  font-family: var(--display-font);
+  font-size: clamp(3rem, 8vw, 7rem);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.055em;
+}
+
+.lede {
+  max-width: 650px;
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: clamp(1.05rem, 1.7vw, 1.35rem);
+}
+
+.hero-index {
+  padding: 1.25rem 1.35rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+
+.hero-index span {
+  display: block;
+  color: var(--muted);
+}
+
+.hero-index p {
+  margin: 0.45rem 0 1.1rem;
+  font-family: var(--label-font);
+  font-size: 0.8rem;
+  line-height: 1.8;
+}
+
+.hero-index p:last-child {
+  margin-bottom: 0;
+}
+
+.hero-index .accent-sample {
+  color: var(--accent);
+  font-family: var(--accent-font);
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+.specimen-section,
+.role-section,
+.ornament-section {
+  padding: 2rem 0 1rem;
+}
+
+.section-title {
+  display: flex;
+  align-items: baseline;
+  gap: 0.85rem;
+  margin-bottom: 1.2rem;
+}
+
+.section-title > span {
+  color: var(--accent);
+}
+
+.section-title h2 {
+  margin: 0;
+  font-family: var(--ui-font);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.record-window {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  box-shadow: 0 18px 50px rgb(22 39 33 / 7%);
+}
+
+.window-bar,
+.window-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1.25rem;
+  background: color-mix(in srgb, var(--accent) 8%, var(--panel));
+  color: var(--muted);
+}
+
+.record-content {
+  padding: clamp(1.5rem, 5vw, 3.75rem);
+}
+
+.record-kicker {
+  margin-bottom: 1rem;
+  color: var(--accent);
+}
+
+.record-kicker span {
+  padding: 0 0.4rem;
+}
+
+.record-content h3 {
+  max-width: 760px;
+  margin-bottom: 1rem;
+  font-family: var(--display-font);
+  font-size: clamp(1.8rem, 4vw, 3.6rem);
+  font-weight: 600;
+  line-height: 1.12;
+}
+
+.record-copy {
+  max-width: 700px;
+  margin-bottom: 1.7rem;
+  color: var(--muted);
+  font-size: 1.12rem;
+}
+
+.record-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+}
+
+.button,
+.text-link {
+  font-family: var(--ui-font);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.055em;
+  text-decoration: none;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.9rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--accent);
+}
+
+.button-primary {
+  background: var(--accent);
+  color: var(--panel);
+}
+
+.text-link {
+  color: var(--accent);
+}
+
+.window-footer {
+  border-top: 1px solid var(--line);
+  background: transparent;
+}
+
+.role-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.role-card {
+  min-height: 220px;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+
+.role-label {
+  margin-bottom: 1.15rem;
+  color: var(--accent);
+}
+
+.role-card h3 {
+  margin-bottom: 0.7rem;
+}
+
+.role-card p:last-child {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.role-display {
+  font-family: var(--display-font);
+  font-size: clamp(1.2rem, 2.5vw, 2rem);
+  line-height: 1.2;
+}
+
+.role-reading {
+  font-family: var(--body-font);
+  font-size: 1.22rem;
+  line-height: 1.4;
+}
+
+.role-index {
+  font-family: var(--label-font);
+  font-size: 0.84rem;
+  line-height: 1.6;
+}
+
+.ornament-panel {
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+
+.ornament-label {
+  color: var(--accent);
+}
+
+.ornament-text {
+  margin: 1rem 0;
+  font-family: var(--accent-font);
+  font-size: clamp(1.8rem, 5vw, 4.5rem);
+  line-height: 1.1;
+}
+
+.ornament-note {
+  max-width: 680px;
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.index-main {
+  padding: clamp(3rem, 7vw, 6rem) 0 2rem;
+}
+
+.index-hero {
+  max-width: 850px;
+  margin-bottom: 3rem;
+}
+
+.index-hero h1 {
+  max-width: 800px;
+  margin-bottom: 1rem;
+  font-family: "Michroma", sans-serif;
+  font-size: clamp(2.6rem, 7vw, 5.5rem);
+  line-height: 1.04;
+  letter-spacing: -0.06em;
+}
+
+.index-note {
+  margin: 1.5rem 0 0;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+
+.guide-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.guide-card {
+  display: flex;
+  min-height: 250px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  text-decoration: none;
+  transition: transform 160ms ease, border-color 160ms ease;
+}
+
+.guide-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+}
+
+.card-number {
+  color: var(--accent);
+}
+
+.guide-card h2 {
+  margin: 1.5rem 0 0.5rem;
+  font-family: var(--display-font);
+  font-size: clamp(1.4rem, 3vw, 2.2rem);
+  line-height: 1.15;
+}
+
+.guide-card p {
+  max-width: 480px;
+  margin-bottom: 1.5rem;
+  color: var(--muted);
+}
+
+.card-link {
+  margin-top: auto;
+  color: var(--accent);
+}
+
+.pack-index {
+  --paper: #f3f5f2;
+  --panel: #ffffff;
+  --ink: #172521;
+  --muted: #64736e;
+  --accent: #167c69;
+  --line: #cbd5d0;
+  --display-font: "Michroma", sans-serif;
+}
+
+.pack-clinical {
+  --paper: #eef4f1;
+  --panel: #fbfdfb;
+  --ink: #152b26;
+  --muted: #5a7169;
+  --accent: #087c67;
+  --line: #c6d6cf;
+  --display-font: "Michroma", sans-serif;
+  --label-font: "DotGothic16", monospace;
+  --accent-font: "Redaction 35", serif;
+}
+
+.pack-botanical {
+  --paper: #f5f0e2;
+  --panel: #fffdf6;
+  --ink: #2d3020;
+  --muted: #756f5a;
+  --accent: #8c6341;
+  --line: #d8cdb5;
+  --body-font: "Cormorant Garamond", Georgia, serif;
+  --display-font: "Cormorant Garamond", Georgia, serif;
+  --label-font: "Michroma", sans-serif;
+  --accent-font: "Plantasia Arbo", serif;
+}
+
+.pack-botanical .guide-hero h1 {
+  font-size: clamp(4rem, 10vw, 8.5rem);
+  font-weight: 500;
+  letter-spacing: -0.07em;
+}
+
+.pack-botanical .record-content h3,
+.pack-botanical .role-display {
+  font-weight: 600;
+}
+
+.pack-botanical .role-index {
+  font-family: "Michroma", sans-serif;
+  font-size: 0.72rem;
+}
+
+.pack-network {
+  --paper: #e8ebfa;
+  --panel: #f8f8ff;
+  --ink: #191638;
+  --muted: #5f5a80;
+  --accent: #5142c5;
+  --line: #c7c7e4;
+  --display-font: "DotGothic16", monospace;
+  --label-font: "DotGothic16", monospace;
+  --accent-font: "Press Start 2P", monospace;
+}
+
+.pack-network .record-window {
+  border: 3px double var(--accent);
+  box-shadow: 7px 7px 0 rgb(81 66 197 / 15%);
+}
+
+.pack-network .window-bar,
+.pack-network .window-footer {
+  background: #e4e3fa;
+}
+
+.pack-network .record-content h3 {
+  font-size: clamp(1.7rem, 4vw, 3rem);
+  letter-spacing: 0;
+}
+
+.pack-network .role-reading {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.45rem;
+}
+
+.pack-network .role-index {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.4rem;
+  font-style: italic;
+}
+
+.pack-network .ornament-text {
+  font-size: clamp(1rem, 2vw, 1.6rem);
+  line-height: 1.8;
+}
+
+.pack-material {
+  --paper: #171d1d;
+  --panel: #222b29;
+  --ink: #e4eee6;
+  --muted: #a4b7aa;
+  --accent: #c4f044;
+  --line: #47564c;
+  --body-font: "Hanken Grotesk", Arial, sans-serif;
+  --ui-font: "Hanken Grotesk", Arial, sans-serif;
+  --display-font: "Material Science", sans-serif;
+  --label-font: "Hanken Grotesk", sans-serif;
+  --accent-font: "Material Science Hollow", sans-serif;
+  color-scheme: dark;
+  background-image: linear-gradient(rgb(255 255 255 / 2%) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 2%) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.pack-material .site-header,
+.pack-material .site-footer {
+  background: #171d1d;
+}
+
+.pack-material .window-bar,
+.pack-material .window-footer {
+  background: #2a342e;
+}
+
+.pack-material .button-primary {
+  color: #141a16;
+}
+
+.pack-material .role-index {
+  color: var(--accent);
+  font-family: "Material Science Inverse", sans-serif;
+}
+
+.pack-material .ornament-panel {
+  background: #222b29;
+}
+
+.pack-living {
+  --paper: #f3ede0;
+  --panel: #fbf8ef;
+  --ink: #31281f;
+  --muted: #77685a;
+  --accent: #8e573d;
+  --line: #d8c6ad;
+  --body-font: "Hanken Grotesk", Arial, sans-serif;
+  --ui-font: "Hanken Grotesk", Arial, sans-serif;
+  --display-font: "Plantasia Arbo", Georgia, serif;
+  --label-font: "Hanken Grotesk", sans-serif;
+  --accent-font: "Hypha", serif;
+}
+
+.pack-living .guide-hero h1 {
+  font-size: clamp(3.7rem, 9vw, 7.5rem);
+  font-weight: 400;
+}
+
+.pack-living .record-content h3 {
+  font-family: "Plantasia Gymmi", "Plantasia Arbo", serif;
+  font-weight: 700;
+}
+
+.pack-living .role-display {
+  font-family: "Plantasia Myrtillo", "Plantasia Arbo", serif;
+  font-weight: 700;
+}
+
+.pack-living .role-reading {
+  font-family: "Times New Bastard", Georgia, serif;
+}
+
+.pack-living .role-index {
+  font-family: "Flowstate", serif;
+  font-size: 1.5rem;
+}
+
+.pack-living .ornament-text {
+  font-family: "Hypha", serif;
+  font-size: clamp(2rem, 5vw, 4rem);
+}
+
+.pack-solar {
+  --paper: #081b36;
+  --panel: #102847;
+  --ink: #f1f3ea;
+  --muted: #aab8ca;
+  --accent: #ff6b36;
+  --line: #315174;
+  --body-font: "Hanken Grotesk", Arial, sans-serif;
+  --ui-font: "Hanken Grotesk", Arial, sans-serif;
+  --display-font: "Fastlynk", Impact, sans-serif;
+  --label-font: "Hexaline", sans-serif;
+  --accent-font: "Dune Rise", Impact, sans-serif;
+  color-scheme: dark;
+  background-image: radial-gradient(ellipse at 85% 4%, rgb(255 107 54 / 16%), transparent 34%), linear-gradient(160deg, transparent 65%, rgb(36 186 230 / 9%));
+}
+
+.pack-solar .site-header,
+.pack-solar .site-footer {
+  background: #081b36;
+}
+
+.pack-solar .guide-hero h1 {
+  font-size: clamp(2.3rem, 4.6vw, 4.5rem);
+  font-style: italic;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+}
+
+.pack-solar .record-content h3 {
+  font-family: "Fastlynk", Impact, sans-serif;
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  font-style: italic;
+  text-transform: uppercase;
+}
+
+.pack-solar .role-index {
+  color: var(--accent);
+  font-family: "62DRAGZ", Impact, sans-serif;
+  font-size: 1.05rem;
+}
+
+.pack-solar .ornament-text {
+  font-family: "GottaCatch Electric", "Dune Rise", Impact, sans-serif;
+  font-size: clamp(1.8rem, 4vw, 3.8rem);
+  text-transform: uppercase;
+}
+
+.pack-solar .button-primary {
+  border-color: #ff6b36;
+  background: #ff6b36;
+  color: #081b36;
+}
+
+@media (max-width: 760px) {
+  .guide-hero {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .pack-solar .guide-hero h1 {
+    font-size: clamp(1.65rem, 8vw, 2.3rem);
+  }
+
+  .hero-index {
+    max-width: 420px;
+  }
+
+  .role-grid,
+  .guide-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .site-header,
+  .site-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .window-bar,
+  .window-footer {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background-image:
+    linear-gradient(90deg, rgb(95 117 137 / 4%) 1px, transparent 1px),
+    linear-gradient(0deg, rgb(95 117 137 / 4%) 1px, transparent 1px);
+  background-size: 84px 84px;
+  line-height: 1.45;
+}
+
+a {
+  text-decoration: none;
+  text-underline-offset: 0.14em;
+}
+
+a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+.site-header,
+.site-footer {
+  width: min(1180px, calc(100% - 32px));
+  margin-right: auto;
+  margin-left: auto;
+  padding: 0.8rem 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+.site-header {
+  margin-top: 14px;
+}
+
+.site-footer {
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+  border-top: 1px solid var(--line);
+  border-bottom: 0;
+  font-size: 0.68rem;
+}
+
+.guide-main,
+.index-main {
+  width: min(1120px, calc(100% - 32px));
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.guide-hero {
+  grid-template-columns: minmax(0, 1fr) minmax(190px, 250px);
+  gap: 2rem;
+  padding: 2.7rem 0 2rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.guide-hero h1 {
+  font-size: clamp(2.7rem, 6vw, 5.4rem);
+  text-shadow: none;
+}
+
+.hero-index {
+  align-self: stretch;
+  padding: 0.65rem 0 0.65rem 1rem;
+  border: 0;
+  border-left: 1px solid var(--accent);
+  border-radius: 0;
+  box-shadow: none;
+  font-size: 0.75rem;
+  background: linear-gradient(90deg, rgb(127 150 170 / 7%), transparent 72%);
+}
+
+.section-title {
+  gap: 0.65rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.section-title > span {
+  padding: 0;
+  border: 0;
+  color: var(--accent);
+}
+
+.record-window {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.window-bar {
+  gap: 0.7rem;
+  padding: 0.55rem 0.85rem;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+}
+
+.window-bar::before {
+  display: block;
+  flex: 0 0 auto;
+  width: 5px;
+  height: 5px;
+  content: "";
+  background: var(--accent);
+  transform: rotate(45deg);
+}
+
+.record-content {
+  padding: clamp(1rem, 3.5vw, 2.2rem);
+}
+
+.record-content h3 {
+  line-height: 1.08;
+}
+
+.window-footer {
+  padding: 0.5rem 0.7rem;
+  border-top: 1px solid var(--line);
+  background: transparent;
+}
+
+.button {
+  border: 1px solid var(--accent);
+  border-radius: 0;
+  box-shadow: none;
+  background: var(--accent);
+  color: var(--paper);
+  text-decoration: none;
+}
+
+.button:active {
+  border-style: solid;
+  transform: none;
+  filter: brightness(0.82);
+}
+
+.role-card,
+.ornament-panel,
+.guide-card {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.role-card {
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: transparent;
+  transition: none;
+}
+
+.role-card:hover,
+.guide-card:hover {
+  transform: none;
+}
+
+.ornament-panel {
+  border: 0;
+  border-left: 1px solid var(--accent);
+  background: linear-gradient(90deg, rgb(127 150 170 / 8%), transparent 72%);
+}
+
+.pack-index .site-header {
+  background: transparent;
+}
+
+.pack-index .index-main {
+  padding: 2rem 0 3rem;
+}
+
+.index-hero {
+  margin-top: 0;
+  padding: 0 0 1.4rem;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+}
+
+.index-hero h1 {
+  max-width: 15ch;
+  font-size: clamp(2.5rem, 5.8vw, 4.6rem);
+}
+
+.pack-index .index-hero {
+  max-width: none;
+  margin: 0 0 1.4rem;
+  padding: 0 0 1.4rem;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+}
+
+.pack-index .index-hero h1 {
+  max-width: 19ch;
+  margin-bottom: 0.8rem;
+  font-size: clamp(2rem, 6vw, 4.7rem);
+  letter-spacing: -0.045em;
+}
+
+.pack-index .index-hero .lede {
+  max-width: 780px;
+  font-size: 1.05rem;
+}
+
+.pack-index .index-note {
+  margin-top: 1rem;
+  padding-top: 0;
+  border-top: 0;
+  font-size: 0.62rem;
+}
+
+.guide-grid {
+  gap: 1rem 2rem;
+}
+
+.guide-card {
+  min-height: 190px;
+  padding: 1rem 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: var(--panel);
+}
+
+.pack-index .guide-card {
+  min-height: 170px;
+  padding: 1rem 0;
+  background: transparent;
+}
+
+.pack-index .guide-card:nth-child(even) {
+  background: transparent;
+}
+
+.guide-card h2 {
+  margin-top: 1.1rem;
+  text-decoration: none;
+}
+
+.pack-index .guide-card h2 {
+  margin-top: 0.7rem;
+  font-size: clamp(1.25rem, 2.5vw, 1.85rem);
+}
+
+.pack-index .card-link {
+  width: 100%;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.guide-card:focus-visible,
+.button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.pack-clinical {
+  --paper: #dfe3df;
+  --panel: #eef0ea;
+  --ink: #121d30;
+  --muted: #5e6875;
+  --accent: #a4ca43;
+  --line: #64707d;
+  --hot: #bd6385;
+  background-image:
+    linear-gradient(112deg, transparent 0 62%, rgb(153 84 164 / 5%) 62.1%, transparent 62.3%),
+    linear-gradient(0deg, rgb(18 29 48 / 2%) 1px, transparent 1px);
+  background-size: auto, 100% 48px;
+}
+
+.pack-clinical .site-header,
+.pack-clinical .site-footer {
+  background: transparent;
+}
+
+.pack-clinical .hero-index {
+  background: linear-gradient(90deg, rgb(18 29 48 / 5%), transparent 78%);
+}
+
+.pack-clinical .hero-index::after {
+  display: block;
+  margin-top: 0.65rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--line);
+  content: "REVISION / UNVERIFIED";
+  font-size: 0.6rem;
+}
+
+.pack-clinical .record-window {
+  border-color: var(--line);
+}
+
+.pack-clinical .window-bar {
+  background: rgb(18 29 48 / 3%);
+}
+
+.pack-clinical .button-primary {
+  border-color: #17243b;
+  background: #17243b;
+  color: #edf0e9;
+}
+
+.pack-botanical {
+  --paper: #151e1c;
+  --panel: #1d2925;
+  --ink: #e3e8dc;
+  --muted: #a4b0a1;
+  --accent: #a8d75c;
+  --line: #45554d;
+  --hot: #ce7899;
+  background-image:
+    radial-gradient(ellipse at 82% 18%, rgb(127 179 101 / 11%), transparent 28%),
+    linear-gradient(145deg, #151e1c, #1a2522);
+  background-size: auto, auto;
+  background-repeat: no-repeat;
+}
+
+.pack-botanical .site-header,
+.pack-botanical .site-footer {
+  background: transparent;
+}
+
+.pack-botanical .hero-index {
+  background: linear-gradient(115deg, rgb(168 215 92 / 8%), transparent 78%);
+}
+
+.pack-botanical .accent-sample,
+.pack-botanical .role-card:nth-child(2) .role-index {
+  color: var(--hot);
+}
+
+.pack-botanical .role-card:nth-child(2) {
+  border-top-color: var(--hot);
+}
+
+.pack-botanical .ornament-panel {
+  background:
+    radial-gradient(ellipse at 88% 40%, rgb(168 215 92 / 10%), transparent 33%),
+    transparent;
+}
+
+.pack-network {
+  --paper: #0d1523;
+  --panel: #131e30;
+  --ink: #e0e8ef;
+  --muted: #9eacbd;
+  --accent: #62dce4;
+  --line: #35445a;
+  --hot: #b690e2;
+  background-image:
+    linear-gradient(90deg, rgb(98 220 228 / 4%) 1px, transparent 1px),
+    linear-gradient(0deg, rgb(98 220 228 / 4%) 1px, transparent 1px),
+    radial-gradient(ellipse at 75% 15%, rgb(81 107 151 / 15%), transparent 45%);
+  background-size: 72px 72px, 72px 72px, auto;
+}
+
+.pack-network .site-header,
+.pack-network .site-footer {
+  background: transparent;
+}
+
+.pack-network .wordmark {
+  color: #152e70;
+}
+
+.pack-network .wordmark span {
+  color: var(--hot);
+}
+
+.pack-network .hero-index {
+  border-left-color: var(--hot);
+  background: linear-gradient(90deg, rgb(182 144 226 / 8%), transparent 78%);
+}
+
+.pack-network .hero-index::after {
+  display: block;
+  margin-top: 0.65rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--line);
+  content: "ROUTE TABLE / STALE";
+  color: var(--hot);
+  font-family: var(--label-font);
+  font-size: 0.58rem;
+}
+
+.pack-network .record-window {
+  border-style: solid;
+  border-width: 1px;
+  border-color: var(--line);
+  box-shadow: none;
+}
+
+.pack-network .window-bar {
+  background: rgb(255 255 255 / 2%);
+}
+
+.pack-network .window-footer {
+  background: rgb(255 255 255 / 2%);
+}
+
+.pack-network .guide-hero h1 {
+  font-family: "Hanken Grotesk", Arial, sans-serif;
+  font-weight: 500;
+  letter-spacing: -0.045em;
+}
+
+.pack-network .record-content h3 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-style: italic;
+  letter-spacing: -0.025em;
+}
+
+.pack-network .role-card:nth-child(odd) {
+  background: transparent;
+}
+
+.pack-material {
+  --paper: #11182c;
+  --panel: #121b31;
+  --ink: #edf1e8;
+  --muted: #aab8ca;
+  --accent: #b6ff5e;
+  --line: #51617b;
+  --hot: #ff5b9c;
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgb(77 105 170 / 18%), transparent 48%),
+    linear-gradient(90deg, rgb(182 255 94 / 3%) 1px, transparent 1px),
+    linear-gradient(0deg, rgb(182 255 94 / 3%) 1px, transparent 1px);
+  background-size: auto, 84px 84px, 84px 84px;
+}
+
+.pack-material .site-header,
+.pack-material .site-footer {
+  background: #10172a;
+}
+
+.pack-material .window-bar {
+  background: rgb(255 255 255 / 2%);
+}
+
+.pack-material .window-footer {
+  background: rgb(255 255 255 / 2%);
+}
+
+.pack-material .record-content {
+  background:
+    linear-gradient(90deg, transparent calc(50% - 0.5px), rgb(182 255 94 / 12%) 50%, transparent calc(50% + 0.5px)),
+    linear-gradient(0deg, transparent calc(50% - 0.5px), rgb(182 255 94 / 10%) 50%, transparent calc(50% + 0.5px)),
+    linear-gradient(27deg, transparent 49.85%, rgb(255 91 156 / 26%) 50%, transparent 50.15%),
+    repeating-linear-gradient(90deg, transparent 0 47px, rgb(162 192 221 / 5%) 47px 48px),
+    repeating-linear-gradient(0deg, transparent 0 47px, rgb(162 192 221 / 5%) 47px 48px),
+    #10172a;
+}
+
+.pack-material .record-kicker,
+.pack-material .role-label {
+  color: var(--accent);
+}
+
+.pack-material .role-card {
+  border-top-color: var(--hot);
+  background: #151d33;
+}
+
+.pack-material .ornament-panel {
+  background:
+    repeating-linear-gradient(90deg, transparent 0 48px, rgb(182 255 94 / 7%) 48px 49px),
+    repeating-linear-gradient(0deg, transparent 0 48px, rgb(255 91 156 / 6%) 48px 49px),
+    #10172a;
+}
+
+.pack-material .button-primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #11182c;
+}
+
+.pack-living {
+  --paper: #181a20;
+  --panel: #22252d;
+  --ink: #ece7d9;
+  --muted: #b1aa9a;
+  --accent: #b6d681;
+  --line: #46484a;
+  --hot: #d584a2;
+  background-image:
+    radial-gradient(ellipse at 15% 28%, rgb(213 132 162 / 8%), transparent 33%),
+    linear-gradient(145deg, #171a21, #202128);
+  background-size: auto, auto;
+  background-repeat: no-repeat;
+}
+
+.pack-living .site-header,
+.pack-living .site-footer {
+  background: transparent;
+}
+
+.pack-living .record-window {
+  border-color: #605d55;
+}
+
+.pack-living .guide-hero h1 {
+  font-family: "Times New Bastard", Georgia, serif;
+  letter-spacing: -0.035em;
+}
+
+.pack-living .record-content h3 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.05;
+}
+
+.pack-living .record-content {
+  border-left: 2px solid var(--hot);
+  background: linear-gradient(90deg, rgb(213 132 162 / 7%), transparent 32%), var(--panel);
+}
+
+.pack-living .role-card:nth-child(2) {
+  border-top-color: var(--hot);
+}
+
+.pack-living .role-card:nth-child(3) {
+  border-color: var(--hot);
+}
+
+.pack-living .ornament-panel {
+  background: linear-gradient(105deg, rgb(213 132 162 / 8%), transparent 55%);
+}
+
+.pack-solar {
+  --paper: #0a1119;
+  --panel: #111c25;
+  --ink: #e0eee8;
+  --muted: #9aafa8;
+  --accent: #98e3b4;
+  --line: #344b52;
+  --hot: #eb668d;
+  background-image:
+    radial-gradient(ellipse at 86% 12%, rgb(152 227 180 / 9%), transparent 34%),
+    linear-gradient(90deg, rgb(152 227 180 / 3%) 1px, transparent 1px),
+    linear-gradient(0deg, rgb(152 227 180 / 3%) 1px, transparent 1px);
+  background-size: auto, 88px 88px, 88px 88px;
+}
+
+.pack-solar .site-header,
+.pack-solar .site-footer {
+  background: #071321;
+}
+
+.pack-solar .hero-index {
+  border-left-color: var(--hot);
+  background: linear-gradient(90deg, rgb(235 102 141 / 8%), transparent 78%);
+}
+
+.pack-solar .guide-hero h1 {
+  font-family: "Hanken Grotesk", Arial, sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: -0.05em;
+  text-transform: none;
+}
+
+.pack-solar .record-window {
+  border-color: var(--hot);
+  box-shadow: none;
+}
+
+.pack-solar .window-bar {
+  background: rgb(152 227 180 / 3%);
+}
+
+.pack-solar .record-content {
+  background:
+    linear-gradient(90deg, transparent 49.8%, rgb(152 227 180 / 13%) 50%, transparent 50.2%),
+    repeating-linear-gradient(0deg, transparent 0 55px, rgb(152 227 180 / 5%) 56px 57px),
+    repeating-linear-gradient(90deg, transparent 0 55px, rgb(152 227 180 / 5%) 56px 57px),
+    #0b1828;
+}
+
+.pack-solar .role-card {
+  border-top-color: var(--line);
+  background: #0c2032;
+}
+
+.pack-solar .button-primary {
+  border-color: #d5ff9b;
+  background: var(--accent);
+  color: #071321;
+}
+
+.pack-solar .ornament-panel {
+  border-left-color: var(--hot);
+  background: linear-gradient(100deg, rgb(255 79 163 / 7%), transparent 50%);
+}
+
+@media (max-width: 760px) {
+  .guide-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .site-header,
+  .site-footer {
+    align-items: flex-start;
+  }
+
+  .guide-card {
+    min-height: 0;
+  }
+
+  .pack-living .role-card:nth-child(2) {
+    transform: none;
+  }
+}
+
+.pack-variant {
+  color-scheme: dark;
+}
+
+.pack-variant .site-header,
+.pack-variant .site-footer {
+  background: transparent;
+}
+
+.pack-variant .hero-index {
+  border-left-color: var(--hot);
+}
+
+.pack-variant .record-window {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  box-shadow: none;
+}
+
+.pack-variant .window-bar,
+.pack-variant .window-footer {
+  background: rgb(255 255 255 / 2%);
+}
+
+.pack-variant .role-card {
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: transparent;
+}
+
+.pack-variant .ornament-panel {
+  border: 0;
+  border-left: 1px solid var(--hot);
+  background: linear-gradient(90deg, rgb(255 255 255 / 3%), transparent 72%);
+}
+
+.pack-variant .button-primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--paper);
+}
+
+.pack-stingray {
+  --paper: #0c1513;
+  --panel: #131e1b;
+  --ink: #e5eee6;
+  --muted: #a4b2aa;
+  --accent: #d3ef67;
+  --line: #40524a;
+  --hot: #df7897;
+  --body-font: "Hanken Grotesk", Arial, sans-serif;
+  --display-font: "Plantasia Stingray Light", serif;
+  --label-font: "Michroma", sans-serif;
+  --accent-font: "Redaction 35", serif;
+  background-image:
+    radial-gradient(ellipse at 70% 8%, rgb(211 239 103 / 9%), transparent 32%),
+    linear-gradient(90deg, rgb(211 239 103 / 4%) 1px, transparent 1px),
+    linear-gradient(0deg, rgb(211 239 103 / 4%) 1px, transparent 1px);
+  background-size: auto, 84px 84px, 84px 84px;
+}
+
+.pack-stingray .guide-hero h1,
+.pack-stingray .record-content h3,
+.pack-stingray .role-display {
+  font-family: "Plantasia Stingray Light", serif;
+  font-weight: 300;
+}
+
+.pack-stingray .guide-hero h1 {
+  font-size: clamp(3.2rem, 7vw, 6.4rem);
+  letter-spacing: -0.035em;
+}
+
+.pack-stingray .record-content {
+  background:
+    linear-gradient(90deg, transparent 65%, rgb(211 239 103 / 7%) 65.1%, transparent 65.3%),
+    radial-gradient(ellipse at 94% 10%, rgb(223 120 151 / 9%), transparent 28%),
+    var(--panel);
+}
+
+.pack-stingray .role-index {
+  color: var(--hot);
+  font-family: "Michroma", sans-serif;
+  font-size: 0.72rem;
+}
+
+.pack-dematerialized {
+  --paper: #0b0c14;
+  --panel: #151522;
+  --ink: #e6e1ef;
+  --muted: #aaa5b7;
+  --accent: #b6a2ff;
+  --line: #464054;
+  --hot: #f36964;
+  --body-font: "Hanken Grotesk", Arial, sans-serif;
+  --display-font: "Dematerialized", sans-serif;
+  --label-font: "DotGothic16", monospace;
+  --accent-font: "Times New Bastard", Georgia, serif;
+  background-image:
+    linear-gradient(118deg, transparent 0 52%, rgb(182 162 255 / 7%) 52.1%, transparent 52.3%),
+    linear-gradient(90deg, rgb(182 162 255 / 4%) 1px, transparent 1px),
+    linear-gradient(0deg, rgb(182 162 255 / 4%) 1px, transparent 1px);
+  background-size: auto, 96px 96px, 96px 96px;
+}
+
+.pack-dematerialized .guide-hero h1,
+.pack-dematerialized .record-content h3 {
+  font-family: "Dematerialized", sans-serif;
+  font-weight: 400;
+}
+
+.pack-dematerialized .guide-hero h1 {
+  max-width: 13ch;
+  font-size: clamp(2.5rem, 5vw, 4.7rem);
+  letter-spacing: 0.015em;
+}
+
+.pack-dematerialized .record-content {
+  background:
+    linear-gradient(90deg, transparent 0 79%, rgb(243 105 100 / 8%) 79.1%, transparent 79.3%),
+    linear-gradient(0deg, transparent 0 67%, rgb(182 162 255 / 8%) 67.1%, transparent 67.3%),
+    var(--panel);
+}
+
+.pack-dematerialized .role-index {
+  color: var(--hot);
+  font-family: "DotGothic16", monospace;
+}
+
+.pack-dematerialized .ornament-text {
+  font-family: "Times New Bastard", Georgia, serif;
+  font-style: italic;
+}
+
+.pack-goozette {
+  --paper: #11140f;
+  --panel: #1b2018;
+  --ink: #e9ebdc;
+  --muted: #aeb19d;
+  --accent: #c9ef36;
+  --line: #4a513a;
+  --hot: #ef7091;
+  --body-font: "Hanken Grotesk", Arial, sans-serif;
+  --display-font: "Goozette", sans-serif;
+  --label-font: "Michroma", sans-serif;
+  --accent-font: "Material Science Hollow", sans-serif;
+  background-image:
+    radial-gradient(ellipse at 88% 20%, rgb(201 239 54 / 10%), transparent 27%),
+    radial-gradient(ellipse at 8% 85%, rgb(239 112 145 / 7%), transparent 22%);
+  background-repeat: no-repeat;
+}
+
+.pack-goozette .guide-hero h1,
+.pack-goozette .record-content h3,
+.pack-goozette .role-display {
+  font-family: "Goozette", sans-serif;
+  font-weight: 400;
+}
+
+.pack-goozette .guide-hero h1 {
+  max-width: 16ch;
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+}
+
+.pack-goozette .record-content {
+  background:
+    radial-gradient(ellipse at 88% 78%, rgb(201 239 54 / 8%), transparent 28%),
+    linear-gradient(90deg, transparent 0 64%, rgb(239 112 145 / 8%) 64.1%, transparent 64.3%),
+    var(--panel);
+}
+
+.pack-goozette .role-index {
+  color: var(--accent);
+  font-family: "Material Science Hollow", sans-serif;
+}
+
+.pack-redaction {
+  --paper: #deddd8;
+  --panel: #eeede8;
+  --ink: #18191b;
+  --muted: #686a6b;
+  --accent: #a92f39;
+  --line: #777a7b;
+  --hot: #242629;
+  --body-font: "Hanken Grotesk", Arial, sans-serif;
+  --display-font: "Redaction 35", serif;
+  --label-font: "Michroma", sans-serif;
+  --accent-font: "Redaction 70", serif;
+  color-scheme: light;
+  background-image:
+    linear-gradient(90deg, rgb(24 25 27 / 4%) 1px, transparent 1px),
+    linear-gradient(0deg, rgb(24 25 27 / 3%) 1px, transparent 1px);
+  background-size: 96px 96px;
+}
+
+.pack-redaction .guide-hero h1 {
+  font-family: "Redaction 35", serif;
+  font-size: clamp(2.8rem, 5.5vw, 5.4rem);
+}
+
+.pack-redaction .record-content {
+  position: relative;
+}
+
+.pack-redaction .record-content::after {
+  position: absolute;
+  top: 1.6rem;
+  right: 1.6rem;
+  width: clamp(48px, 9vw, 120px);
+  height: 7px;
+  content: "";
+  background: var(--ink);
+}
+
+.pack-redaction .record-content h3,
+.pack-redaction .ornament-text {
+  font-family: "Redaction 70", serif;
+}
+
+.pack-redaction .role-card {
+  border-top-color: var(--accent);
+}
+
+.pack-redaction .button-primary {
+  color: #fff;
+}
+
+.pack-nymeria {
+  --paper: #11101a;
+  --panel: #191824;
+  --ink: #eee8f1;
+  --muted: #b1a9bd;
+  --accent: #d1a3ef;
+  --line: #514660;
+  --hot: #87ded2;
+  --body-font: "Hanken Grotesk", Arial, sans-serif;
+  --display-font: "Ethereal Nymeria Personal Use", Georgia, serif;
+  --label-font: "Michroma", sans-serif;
+  --accent-font: "Redaction 35", serif;
+  background-image:
+    radial-gradient(ellipse at 52% 0%, rgb(209 163 239 / 10%), transparent 38%),
+    linear-gradient(135deg, transparent 49.9%, rgb(135 222 210 / 7%) 50%, transparent 50.1%);
+  background-repeat: no-repeat;
+}
+
+.pack-nymeria .guide-hero h1,
+.pack-nymeria .record-content h3,
+.pack-nymeria .role-display {
+  font-family: "Ethereal Nymeria Personal Use", Georgia, serif;
+  font-weight: 400;
+}
+
+.pack-nymeria .guide-hero h1 {
+  font-size: clamp(3rem, 6vw, 5.7rem);
+}
+
+.pack-nymeria .hero-index {
+  border-left-color: var(--hot);
+}
+
+.pack-nymeria .record-content {
+  background:
+    linear-gradient(90deg, transparent 0 51%, rgb(135 222 210 / 9%) 51.1%, transparent 51.3%),
+    radial-gradient(ellipse at 90% 15%, rgb(209 163 239 / 10%), transparent 25%),
+    var(--panel);
+}
+
+.pack-nymeria .role-index {
+  color: var(--hot);
+  font-family: "Michroma", sans-serif;
+  font-size: 0.7rem;
+}
+
+.pack-nymeria .ornament-text {
+  font-family: "Redaction 35", serif;
+}
+
+.pack-bastard {
+  --paper: #d6d0c3;
+  --panel: #e8e1d3;
+  --ink: #211f1d;
+  --muted: #68635b;
+  --accent: #a84235;
+  --line: #81786c;
+  --hot: #65714c;
+  --body-font: "Hanken Grotesk", Arial, sans-serif;
+  --display-font: "Times New Bastard", Georgia, serif;
+  --label-font: "Michroma", sans-serif;
+  --accent-font: "Redaction 70", serif;
+  color-scheme: light;
+  background-image:
+    radial-gradient(circle, rgb(33 31 29 / 7%) 0.55px, transparent 0.8px),
+    linear-gradient(90deg, rgb(168 66 53 / 5%) 1px, transparent 1px);
+  background-size: 5px 5px, 104px 104px;
+}
+
+.pack-bastard .guide-hero h1,
+.pack-bastard .record-content h3 {
+  font-family: "Times New Bastard", Georgia, serif;
+  font-weight: 400;
+}
+
+.pack-bastard .guide-hero h1 {
+  font-size: clamp(3rem, 6.3vw, 6rem);
+  font-style: italic;
+}
+
+.pack-bastard .hero-index {
+  border-left-color: var(--accent);
+}
+
+.pack-bastard .record-content {
+  border-left: 2px solid var(--accent);
+  background:
+    linear-gradient(90deg, rgb(168 66 53 / 5%), transparent 38%),
+    var(--panel);
+}
+
+.pack-bastard .role-reading {
+  font-family: "Times New Bastard", Georgia, serif;
+  font-size: 1.25rem;
+  font-style: italic;
+}
+
+.pack-bastard .role-index {
+  color: var(--hot);
+  font-family: "Michroma", sans-serif;
+}
+
+.pack-bastard .ornament-text {
+  font-family: "Redaction 70", serif;
+}
+
+.pack-mythical {
+  --paper: #101512;
+  --panel: #19211c;
+  --ink: #e7e8dc;
+  --muted: #a9b0a3;
+  --accent: #c2d77a;
+  --line: #46534b;
+  --hot: #d17c62;
+  --body-font: "Hanken Grotesk", Arial, sans-serif;
+  --display-font: "Mythical Creatures Demo", serif;
+  --label-font: "DotGothic16", monospace;
+  --accent-font: "Material Science", sans-serif;
+  background-image:
+    radial-gradient(ellipse at 80% 5%, rgb(209 124 98 / 9%), transparent 30%),
+    linear-gradient(90deg, rgb(194 215 122 / 4%) 1px, transparent 1px),
+    linear-gradient(0deg, rgb(194 215 122 / 4%) 1px, transparent 1px);
+  background-size: auto, 88px 88px, 88px 88px;
+}
+
+.pack-mythical .guide-hero h1,
+.pack-mythical .record-content h3,
+.pack-mythical .role-display {
+  font-family: "Mythical Creatures Demo", serif;
+  font-weight: 400;
+}
+
+.pack-mythical .guide-hero h1 {
+  font-size: clamp(2.6rem, 5.8vw, 5.3rem);
+}
+
+.pack-mythical .record-content {
+  background:
+    linear-gradient(90deg, transparent 72%, rgb(209 124 98 / 8%) 72.1%, transparent 72.3%),
+    var(--panel);
+}
+
+.pack-mythical .role-index {
+  color: var(--hot);
+  font-family: "DotGothic16", monospace;
+}
+
+.pack-mythical .ornament-text {
+  font-family: "Material Science", sans-serif;
+}
+
+@media (max-width: 760px) {
+  .pack-redaction .record-content::after {
+    display: none;
+  }
+}
+
+.variant-section {
+  margin-top: 3rem;
+}
+
+.variant-intro {
+  max-width: 760px;
+  margin: 0 0 1.5rem;
+  color: var(--muted);
+}
+
+.guide-grid--variants .guide-card {
+  min-height: 170px;
+  padding-left: 1rem;
+  border-left: 1px solid var(--accent);
+}
