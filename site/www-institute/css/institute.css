@@ -18,11 +18,20 @@
 }
 
 /* Technical Display */
+
 @font-face {
-  font-family: "Michroma", BankGothic, "Arial Black", sans-serif;
+  font-family: "Bank Gothic Regular", "Arial Black", sans-serif;
+  src: url("assets/font/Bank-Gothic-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Michroma";
   src: url("assets/font/Michroma-Regular.ttf") format("truetype");
   font-display: swap;
 }
+
+
 
 /* ------------------------------------------------------------------------ */
 /* Pixel / Wayfinding */
@@ -136,7 +145,7 @@
 :root {
     /* FONTS */
 	--body-font: Hanken Grotesk, Verdana, sans-serif;
-    --wordmark-font: Michroma, BankGothic, "Arial Black", sans-serif;
+    --wordmark-font: Michroma,  "Bank Gothic Regular";
     --tagline-font: ;
     --portal-font: ;
     --navbar-font: ;
@@ -144,6 +153,11 @@
     --page-header-font: ;
     
     /* Color Palette */
+    --white: #ffffff;
+    --black: #000000;
+    --hot-link: #5f638f;
+    --cold-link: #4e4d59;
+    --paper: #f2f2f2;
 
 }
 /* Header Styling */
@@ -158,10 +172,17 @@ body {
 	text-align: left;
 }
 
-#wordmark {
-    font-family: var(--wordmark-font);
-    font-size: 2rem;
-    font-weight: bold;
-    color: #4e4d59;
+a {
+    text-decoration: none;
+    color: var(--cold-link);
 }
+
+a:hover {
+    color: var(--hot-link);
+}
+
+.wordmark {
+    font-family: var(--wordmark-font);
+}
+
 
