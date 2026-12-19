@@ -1,15 +1,11 @@
 
 /* Footer Styles */
 :root {
-	--footer-bg-color: rgb(98, 114, 137);
+	--footer-bg-color: rgb(98, 110, 137);
 	--footer-text-color: white;
 	--footer-text-shadow:
 			-1px 1px 1.5px rgba(0, 0, 0, 0.6),
         	1px -1px 1.5px rgba(255, 255, 255, 0.6);
-}
-
-body {
-	background-color: rgb(193, 173, 151);
 }
 
 .footer {
@@ -39,16 +35,17 @@ body {
 /* Background */
 .footer .footer-content {
 	background-color: var(--footer-bg-color);
-	background-image: linear-gradient(to top, var(--footer-bg-color),white);
+	/* background-image: linear-gradient(to top, var(--footer-bg-color),white); */
 	color: var(--footer-bg-color);
 	text-shadow: var(--footer-text-shadow);
+	box-shadow: 0px -1px 20px rgba(0, 0, 0, 1);
 
 }
 
 .footer .footer-content p, 
 .footer .footer-content h2, 
 .footer .footer-content h3 {
-	opacity: 0.5;
+	opacity: 0.;
 }
 
 /* Font Styling */
@@ -66,6 +63,11 @@ body {
 	font-size: 1rem;
 }
 
+.footer .footer-content #copyright {
+	margin-top: 24px;
+}
+
+/* ------------------ */
 /* Back to Top Button */
 .footer .footer-button {
 	position: relative;
@@ -89,7 +91,7 @@ body {
 	padding: 5px 30px;
 }
 
-.retro_button:active {
+.footer .footer-button:active {
   box-shadow: inset -1px -1px #fff, inset 1px 1px #292929, inset -2px -2px #ffffff, inset 2px 2px rgb(158, 158, 158);
 }
 
