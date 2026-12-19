@@ -1,12 +1,23 @@
 
 /* Footer Styles */
+:root {
+	--footer-bg-color: rgb(98, 114, 137);
+	--footer-text-color: white;
+	--footer-text-shadow:
+			-1px 1px 1.5px rgba(0, 0, 0, 0.6),
+        	1px -1px 1.5px rgba(255, 255, 255, 0.6);
+}
+
+body {
+	background-color: rgb(193, 173, 151);
+}
+
 .footer {
 	position: fixed;
 	left: 0;
 	bottom: 0;
 	width: 100%;
 
-	color: white;
 	padding: 0px;
 
 	font-family: inherit;
@@ -27,11 +38,17 @@
 
 /* Background */
 .footer .footer-content {
-	background-color: rgb(98, 114, 137);
-	color: rgb(98, 114, 137);
-	text-shadow:
-		-1px 1px 1.5px rgba(0, 0, 0, 0.5),
-        1px -1px 1.5px rgba(255, 255, 255, 0.5);
+	background-color: var(--footer-bg-color);
+	background-image: linear-gradient(to top, var(--footer-bg-color),white);
+	color: var(--footer-bg-color);
+	text-shadow: var(--footer-text-shadow);
+
+}
+
+.footer .footer-content p, 
+.footer .footer-content h2, 
+.footer .footer-content h3 {
+	opacity: 0.5;
 }
 
 /* Font Styling */
