@@ -166,9 +166,17 @@
     /* Color Palette */
     --white: #ffffff;
     --black: #000000;
-    --hot-link: #5f638f;
-    --cold-link: #4e4d59;
     --paper: #f2f2f2;
+    --panel: #fcfafa;
+    --ink: #4e4d59;
+    --muted: #6c6373;
+    --accent: #4e4d59;
+    --line: #bfa5a3;
+    --hot: #5f638f;
+    --accent-rgb: 78 77 89;
+    --button-cold: 78 77 89;
+    --button-hot: 95 99 143;
+    --button-ink: #f2f2f2;
 
 }
 /* Header Styling */
@@ -176,6 +184,7 @@
 body {
 	margin: 20px;
 	padding: 0;
+    background-color: var(--line);
 	font-family: var(--body-font);
 	font-style: normal;
 	font-weight: normal;
@@ -195,7 +204,6 @@ a:hover {
 /* BRANDING */
 
 .site-header {
-    position: fixed;
     width: 100%;
     font-family: var(--wordmark-font);
     text-transform: uppercase;
@@ -209,8 +217,9 @@ a:hover {
     position:fixed;
     right: 0;
     top:0;
+    margin: 20px;
     font-family: var(--portal-font);
-    font-size: 1rem;
+    font-size: 0.5rem;
     font-weight: bold;
     text-transform: uppercase;
     border: 1px solid var(--cold-link);
