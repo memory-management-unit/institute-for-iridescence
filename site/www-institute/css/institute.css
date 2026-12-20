@@ -2,16 +2,16 @@
 /* ------------------------------------------------------------------------ */
 /* Reading + UI */
 @font-face {
-  font-family: "Hanken Grotesk", Verdana, sans-serif;
-  src: url("assets/font/Hanken_Grotesk/HankenGrotesk-VariableFont_wght.ttf") format("truetype");
+  font-family: "Hanken Grotesk";
+  src: url("../assets/font/_sansserif/Hanken_Grotesk/HankenGrotesk-VariableFont_wght.ttf") format("truetype");
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Hanken Grotesk", Verdana, sans-serif;
-  src: url("../assets/font/_sans%20serif/Hanken_Grotesk/HankenGrotesk-Italic-VariableFont_wght.ttf") format("truetype");
+  font-family: "Hanken Grotesk";
+  src: url("../assets/font/_sansserif/Hanken_Grotesk/HankenGrotesk-Italic-VariableFont_wght.ttf") format("truetype");
   font-style: italic;
   font-weight: 100 900;
   font-display: swap;
@@ -20,7 +20,7 @@
 /* Technical Display */
 
 @font-face {
-  font-family: "Bank Gothic Regular", "Arial Black", sans-serif;
+  font-family: "Bank Gothic Regular", "Arial Black";
   src: url("../assets/font/Bank-Gothic-Regular.ttf") format("truetype");
   font-display: swap;
 }
@@ -42,7 +42,7 @@
 /* Pixel / Wayfinding */
 @font-face {
   font-family: "DotGothic16", Fixedsys, "Courier New", monospace;
-  src: url("../assets/font/_pixellated/DotGothic16/DotGothic16-Regular.ttf") format("truetype");
+  src: url("../assets/font/_pixellated/DotGothic16-Regular.ttf") format("truetype");
   font-display: swap;
 }
 
@@ -155,11 +155,11 @@
 
 :root {
     /* FONTS */
-	--body-font: "Hanken Grotesk", Verdana, sans-serif;
+	--body-font: "Hanken Grotesk";
     --wordmark-font: Michroma,  "Bank Gothic Regular";
     --tagline-font: ;
     --portal-font: "OCR A Extended", "Material Science", monospace;
-    --navbar-font: ;
+    --navbar-font: "DotGothic16";
     --page-main-font: ;
     --page-header-font: ;
     
@@ -212,7 +212,7 @@ a:hover {
 
 .site-header {
     width: 100%;
-    font-family: var(--wordmark-font);
+    font-family: var(--body-font);
     text-transform: uppercase;
     border-bottom: 1px solid var(--line);
 }
@@ -244,14 +244,19 @@ a:hover {
 .navbar ul {
     list-style: none;
     padding-inline-start: 0;
-    font-family: var(--wordmark-font);
+    font-family: var(--navbar-font);
     text-transform: uppercase;
 }
 
 .page-title{
+    margin:0;
+    padding: 0;
     font-family: var(--wordmark-font);
-    font-size: 4rem;
-    width: 30%;
+    font-size: 3.2rem;
+    font-weight: 50;
+    letter-spacing:-0.05em;
+    width: 40%;
+    line-height: 5rem;
 }
 
 
