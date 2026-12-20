@@ -89,6 +89,7 @@
 
 @font-face {
   font-family: "Times New Bastard", "Times New Roman", serif;
+  font-style: normal;
   src: url("../assets/font/_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-RegularWeb.woff2") format("woff2");
   font-display: swap;
 }
@@ -157,9 +158,8 @@
     /* FONTS */
 	--body-font: "Hanken Grotesk";
     --wordmark-font: Michroma,  "Bank Gothic Regular";
-    --tagline-font: ;
+    --subtitle-font: "Times New Bastard";
     --portal-font: "DotGothic16";
-    --navbar-font: ;
     --page-main-font: ;
     --page-header-font: ;
     
@@ -212,14 +212,15 @@ a:hover {
     justify-content: space-between;
     width: 100%;
     font-family: var(--body-font);
-    font-size: 0.9rem;
+    font-size: 0.8rem;
     text-transform: uppercase;
     border-bottom: 1px solid var(--line);
-    padding-bottom: 1%;
+    letter-spacing: 0.1rem;
+    padding-bottom: 1.5%;
     padding-top: 1.5%;
 }
 .wordmark {
-    font-weight: 500;
+    font-weight: 700;
     margin:0;
 
 }
@@ -235,6 +236,10 @@ a:hover {
 
 .navbar ul li {
     margin: 0 10px 0 0;
+}
+.navbar ul li:hover {
+    margin: 0 10px 0 0;
+    color: #4e4d59;
 }
 
 .portal {
@@ -252,7 +257,11 @@ a:hover {
 }
 
 .page-main {
-    margin-top: 10%;
+    margin-top: 80px;
+}
+
+.page-header {
+    border-bottom:2px solid var(--line);
 }
 
 .page-path{
@@ -273,5 +282,9 @@ a:hover {
     line-height: 5rem;
 }
 
-
+.page-subtitle{
+    font-family: var(--subtitle-font);
+    font-size: 2rem;
+    font-style: normal;
+}
 
