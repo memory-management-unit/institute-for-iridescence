@@ -41,7 +41,7 @@
 /* ------------------------------------------------------------------------ */
 /* Pixel / Wayfinding */
 @font-face {
-  font-family: "DotGothic16", Fixedsys, "Courier New", monospace;
+  font-family: "DotGothic16";
   src: url("../assets/font/_pixellated/DotGothic16-Regular.ttf") format("truetype");
   font-display: swap;
 }
@@ -166,21 +166,21 @@
     /* Color Palette */
     --white: #ffffff;
     --black: #000000;
-  --paper: #f2f2f2;
-  --panel: #fcfafa;
-  --ink: #4e4d59;
-  --muted: #6c6373;
-  --accent: #4e4d59;
-  --line: #bfa5a3;
-  --hot: #5f638f;
-  --accent-rgb: 78 77 89;
-  --ink-rgb: 78 77 89;
-  --hot-rgb: 95 99 143;
-  --button-ink: #f2f2f2;
-  background-image:
-    linear-gradient(112deg, transparent 0 62%, rgb(var(--hot-rgb) / 5%) 62.1%, transparent 62.3%),
-    linear-gradient(0deg, rgb(var(--ink-rgb) / 2%) 1px, transparent 1px);
-  background-size: auto, 100% 48px;
+    --paper: #f2f2f2;
+    --panel: #fcfafa;
+    --ink: #4e4d59;
+    --muted: #6c6373;
+    --accent: #4e4d59;
+    --line: #bfa5a3;
+    --hot: #5f638f;
+    --accent-rgb: 78 77 89;
+    --ink-rgb: 78 77 89;
+    --hot-rgb: 95 99 143;
+    --button-ink: #f2f2f2;
+    background-image:
+      linear-gradient(112deg, transparent 0 62%, rgb(var(--hot-rgb) / 5%) 62.1%, transparent 62.3%),
+      linear-gradient(0deg, rgb(var(--ink-rgb) / 2%) 1px, transparent 1px);
+    background-size: auto, 100% 48px;
 
 }
 /* Header Styling */
@@ -188,9 +188,6 @@
 body {
 	margin: 20px;
 	padding: 0;
-    background-image:  
-        linear-gradient(112deg, transparent 0 62%, rgb(var(--hot-rgb) / 5%) 62.1%, transparent 62.3%),
-        linear-gradient(0deg, rgb(var(--ink-rgb) / 2%) 1px, transparent 1px);
     color: var(--ink);
 	font-family: var(--body-font);
 	font-style: normal;
@@ -218,14 +215,12 @@ a:hover {
 }
 .wordmark {
     font-weight: 500;
-    font-size: 1.5rem;
-}
-.tagline {
-    font-size: 1rem;
+    font-size: 1.2rem;
+    padding-bottom: 1rem;
 }
 
 .portal {
-    position:fixed;
+    position:absolute;
     right: 0;
     top:0;
     margin: 20px;
@@ -241,11 +236,17 @@ a:hover {
     background-color: var(--button-hot);
 }
 
+
 .navbar ul {
+    display: flex;
     list-style: none;
     padding-inline-start: 0;
     font-family: var(--navbar-font);
     text-transform: uppercase;
+}
+
+.navbar ul li {
+    margin: 0 10px 0 0;
 }
 
 .page-title{
