@@ -183,7 +183,7 @@
 /* Header Styling */
 
 body {
-	margin: 20px;
+	margin: 0;
 	padding: 0;
     color: var(--ink);
 	font-family: var(--body-font);
@@ -207,7 +207,9 @@ a:hover {
 .site-header {
     display: flex;
     justify-content: space-between;
-    width: 100%;
+    width: auto;
+    padding-left: 20px;
+    padding-right: 20px;
     font-family: var(--body-font);
     font-size: 0.8rem;
     text-transform: uppercase;
@@ -218,7 +220,7 @@ a:hover {
 }
 .wordmark {
     font-weight: 700;
-    margin:0;
+    margin: 0;
 
 }
 
@@ -254,7 +256,8 @@ a:hover {
 }
 
 .page-main {
-    margin-top: 50px;
+
+    
 }
 
 .page-header {
@@ -262,10 +265,18 @@ a:hover {
     justify-content: space-evenly;
     border-bottom:2px solid var(--line);
     padding: 10px 0 30px 0;
+    background-image: url(../assets/img/custom_camera4.png) ;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding-top: 50px;
+
 }
 
 .page-info{
     width: 60%;
+    padding-left: 20px;
+    padding-right: 20px;
 }
 
 .page-path{
@@ -273,6 +284,8 @@ a:hover {
     padding: 0;
     font-family: var(--portal-font);
     font-size: 0.9rem;
+    padding-left: 20px;
+
     
 }
 .page-title{
@@ -284,6 +297,7 @@ a:hover {
     letter-spacing:-0.05em;
     /* width: 40%; */
     line-height: 3.4rem;
+    padding-left: 20px;
 
 }
 
@@ -292,6 +306,7 @@ a:hover {
     font-family: var(--subtitle-font);
     font-size: 1.5rem;
     font-style: normal;
+    padding-left: 20px;
 }
 
 .page-sidebar{
@@ -299,10 +314,5 @@ a:hover {
     width: 50%;
     padding: 20px;
     margin-left: 60px;
-}
-
-.background-img {
-    background-image: url(../assets/img/custom_camera4.png);
-    position: relative;
-    size: 100%;
+    margin-right: 20px;
 }
