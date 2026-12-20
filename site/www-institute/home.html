@@ -1,14 +1,28 @@
 <!DOCTYPE html>
-<html>
+<html data-theme="clinical">
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Home ~ The Institute for Iridescence</title>
 <link rel="stylesheet" href="css/institute.css">
 <link rel="stylesheet" href="css/components.css">
-<script src="footer.js"></script>
+<script src="js/institute.js" defer></script>
 </head>
+
 <body class="institute">
 
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute">
+  <filter id="grain">
+    <feTurbulence
+      type="fractalNoise"
+      baseFrequency="0.65"
+      numOctaves="3"
+      stitchTiles="stitch"
+    >
+	</feTurbulence>
+    <feColorMatrix type="saturate" values="0" />
+    <feBlend in="SourceGraphic" mode="overlay" />
+  </filter>
+</svg>
 
 
 <header class="site-header">
@@ -20,6 +34,11 @@
           <li><a href="research.html">Research</a></li>
           <li><a href="technology.html">Technology</a></li>
           <li><a href="contact.html">Contact</a></li>
+		  <li><a href="https://portal.iridescence.institute">Portal</a></li>
+		  <li><button class="theme-switch" type="button" id="clinical" data-action="clinical">A</button></li>
+		  <li><button class="theme-switch" type="button" id="ethereal" data-action="ethereal">B</button></li>
+		  <li><button class="theme-switch" type="button" id="archive" data-action="archive">C</button></li>
+		  <li><button class="theme-switch" type="button" id="skin" data-action="skin">D</button></li>
         </ul>
     </div>
 </header>
@@ -27,22 +46,20 @@
 <!-- <a class="portal" href="https://portal.iridescence.institute">Access the Portal</a> -->
 <div class="background-img"></div>
 
-<main class="page-main">
+<main class="page-main ">
 
     
 
     <header class="page-header">
-        <div class=""page-info>
+        <div class="page-info">
             <p class="page-path">Root / Page </p>
             <h1 class="page-title">The Institute for Iridescence</h1>
-            <p class="page-subtitle">A research institute dedicated to diffractive potenialities since the start of the Solar Maximum. </p>
+            <p class="page-subtitle">Dedicated to diffractive potenialities since the start of the Solar Maximum. </p>
         </div>
         <aside class="page-sidebar">
             <span class="page-sidebar-label">On This Page</span>
             <ul class="page-sidebar-links">
-                <li><a href="#section1">Section 1</a></li>
-                <li><a href="#section2">Section 2</a></li>
-                <li><a href="#section3">Section 3</a></li>
+				<!-- leave empty - js query for page content -->
             </ul>
         </aside>
     </header>
@@ -71,11 +88,11 @@
 	<button class="footer-button" type="button" data-action="footer-button">Back to Top</button>
 
 	<div class="footer-content">
-		<div class="column left">
+		<div class="footer-left">
 			<h2>the Institute for Iridescence</h2>
 			<h3>Light. Materials. Life.</h3>
 		</div>
-		<div class="column right">
+		<div class="footer-right">
 
 			<h3>Contact</h3>
 			<p>Email: <a href="mailto:info@iridescence.institute">info@iridescence.institute</a></p>
@@ -84,6 +101,7 @@
 	</div>
 	
 </footer>
+
 
 </body>
 </html> 

@@ -143,6 +143,7 @@
   font-display: swap;
 }
 
+/* ------------------------------------------------------------------------ */
 /* Barcode Font */
 @font-face {
   font-family: "Libre Barcode 128 Text";
@@ -152,34 +153,178 @@
   src: url(https://fonts.gstatic.com/s/librebarcode128text/v9/HI_KiYsKILxRpg3hIP6s9w.woff2) format("woff2");
 }
 
+/* ------------------------------------------------------------------------ */
 
+@property --white {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #ffffff;
+}
+
+@property --black {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #000000;
+}
+
+@property --paper {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #f2f2f2;
+}
+
+@property --panel {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #fcfafa;
+}
+
+@property --ink {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #4e4d59;
+}
+
+@property --muted {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #6c6373;
+}
+
+@property --accent {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #4e4d59;
+}
+
+@property --line {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #bfa5a3;
+}
+
+@property --hot {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #5f638f;
+}
+
+@property --button-ink {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #f2f2f2;
+}
+
+@property --button-panel {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #4e4d59;
+}
+
+@property --button-border {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #4e4d59;
+}
 
 :root {
-    /* FONTS */
+	--site-padding: 50px;
+
 	--body-font: "Hanken Grotesk";
     --wordmark-font: Michroma,  "Bank Gothic Regular";
-    --subtitle-font: "Times New Bastard";
+    --subtitle-font: "Redaction 35";
     --portal-font: "DotGothic16";
     --page-main-font: ;
     --page-header-font: ;
-    
-    /* Color Palette */
+
+    transition:
+        --white 3s linear,
+        --black 3s linear,
+        --paper 3s linear,
+        --panel 3s linear,
+        --ink 3s linear,
+        --muted 3s linear,
+        --accent 3s linear,
+        --line 3s linear,
+        --hot 3s linear,
+        --button-ink 3s linear,
+        --button-panel 3s linear,
+        --button-border 3s linear;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    :root {
+        transition: none;
+    }
+}
+
+[data-theme="clinical"] {
     --white: #ffffff;
     --black: #000000;
     --paper: #f2f2f2;
     --panel: #fcfafa;
-    --ink: #34333e;
+    --ink: #4e4d59;
     --muted: #6c6373;
     --accent: #4e4d59;
     --line: #bfa5a3;
     --hot: #5f638f;
-    --accent-rgb: 78 77 89;
-    --ink-rgb: 78 77 89;
-    --hot-rgb: 95 99 143;
     --button-ink: #f2f2f2;
-
-
+    --button-panel: #4e4d59;
+    --button-border: #4e4d59;
+		--footer-text-shadow:
+			-1px 1px 1.5px var(--muted),
+        	1px -1px 1.5px var(--paper);
 }
+
+[data-theme="ethereal"] {
+    --white: #ffffff;
+    --black: #000000;
+    --paper: #fffdfa;
+    --panel: #eedbbd;
+    --ink: #352d3d;
+    --muted: #64566a;
+    --accent: #825461;
+    --line: #d8b7af;
+    --hot: #536a82;
+    --button-ink: #ffffff;
+    --button-panel: #825461;
+    --button-border: #825461;
+    color-scheme: light;
+}
+
+[data-theme="archive"] {
+    --white: #ffffff;
+    --black: #000000;
+    --paper: #f2ece7;
+    --panel: #fbf7f1;
+    --ink: #3f3935;
+    --muted: #6c6373;
+    --accent: #5e7312;
+    --line: #bfa5a3;
+    --hot: #82515e;
+    --button-ink: #ffffff;
+    --button-panel: #5e7312;
+    --button-border: #5e7312;
+}
+
+[data-theme="skin"] {
+    --white: #ffffff;
+    --black: #000000;
+    --paper: #e6ccb1;
+    --panel: #f5e9df;
+    --ink: #3f302b;
+    --muted: #6b554c;
+    --accent: #66503e;
+    --line: #d8b7a7;
+    --hot: #58567f;
+    --button-ink: #ffffff;
+    --button-panel: #66503e;
+    --button-border: #66503e;
+    color-scheme: light;
+}
+
+
+
 /* Header Styling */
 
 body {
@@ -191,17 +336,35 @@ body {
 	font-weight: normal;
 	font-size: 1rem;
 	text-align: left;
-    background-image: url(../assets/gif/noise.gif) ;
-    background-size: 100%;
+    background-image: 
+		linear-gradient(to top, var(--paper),var(--line),var(--paper)),
+		url(../assets/img/carlos-vega-CuOLJFf-gfs-unsplash.jpg);
+    background-size: 150%;
+	background-blend-mode:hard-light;
+
+}
+
+
+.site-header,
+main,
+footer {
+	padding: var(--site-padding);
+	width: auto;
+	height: auto;
+	/* border-top:10px 5px var(--panel);
+    border-bottom:10px solid var(--muted);
+    border-left:10px solid var(--panel);
+    border-right:10px solid var(--muted);
+	border-radius: 20px; */
 }
 
 a {
     text-decoration: none;
-    color: var(--cold-link);
+    color: var(--accent);
 }
 
 a:hover {
-    color: var(--hot-link);
+    color: var(--hot);
 }
 
 /* BRANDING */
@@ -209,38 +372,43 @@ a:hover {
 .site-header {
     display: flex;
     justify-content: space-between;
-    width: auto;
-    padding-left: 20px;
-    padding-right: 20px;
+	gap: 150px;
     font-family: var(--body-font);
     font-size: 0.8rem;
     text-transform: uppercase;
     border-bottom: 1px solid var(--line);
     letter-spacing: 0.1rem;
-    padding-bottom: 1.5%;
-    padding-top: 1.5%;
+    padding-bottom: var(--site-padding);
 }
 .wordmark {
     font-weight: 700;
     margin: 0;
-
+	flex-basis: 50%;
 }
 
 .navbar ul {
     margin: 0;
     display: flex;
+	flex-wrap: wrap;
+	justify-content: flex-end;
+	gap: 10px;
     list-style: none;
     padding-inline-start: 0;
-    text-transform: uppercase;
-    
+    text-transform: uppercase; 
 }
 
 .navbar ul li {
-    margin: 0 10px 0 0;
+
 }
 .navbar ul li:hover {
-    margin: 0 10px 0 0;
-    color: #4e4d59;
+    color: var(--hot);
+}
+
+.theme-switch {
+    color: var(--button-ink);
+    background-color: var(--button-panel);
+    border: 1px solid var(--button-border);
+    cursor: pointer;
 }
 
 .portal {
@@ -254,63 +422,166 @@ a:hover {
     margin: 0;
 }
 .portal:hover {
-    background-color: var(--button-hot);
+    background-color: var(--hot);
 }
 
+/* flex container */
 .page-header {
     display: flex;
-    justify-content: space-evenly;
-    /* border-bottom:20px solid var(--line); */
-    padding: 10px 0 30px 0;
-    background-image: url(../assets/img/alter_lab_window.png) ;
+    flex-wrap: wrap;
+	justify-content: space-between;
+	align-content: flex-start;
+    border-bottom: 1px solid var(--line);
+	row-gap: 20%;
+    /* padding: 10px 0 30px 0; */
+    /* background-image: url(../assets/img/alter_lab_window.png) ;
     background-size: 100%;
-    background-repeat: no-repeat;
-    margin: 0;
-    padding-top: 50px;
-    height:100%;
-
+    background-repeat: no-repeat; */
+    padding-top: var(--site-padding);
+	padding-bottom: var(--site-padding);
 }
 
+/* flexbox 1 */
 .page-info{
-    width: 60%;
-    padding-left: 20px;
-    padding-right: 20px;
+	flex-basis: 50%;
+}
+
+/* flexbox 2 */
+.page-sidebar{
+	border-left: 1px solid var(--ink);
+    /* background-color: var(--panel); */
+	background-image: linear-gradient(to right, var(--paper),transparent);
+    padding: var(--site-padding);
+	flex: 1 1 auto;
+    margin-left: 10%;
+	/* border-radius: 20px; */
+}
+
+.page-sidebar-links {
+
+	font-family: var(--subtitle-font);
+    list-style: none;
+    padding-inline-start: 0;
+    /* text-transform: uppercase;  */
+	
 }
 
 .page-path{
-    margin: 0;
-    padding: 0;
     font-family: var(--portal-font);
-    font-size: 0.9rem;
-    padding-left: 20px;
-
-    
+    font-size: 0.9rem;  
 }
 .page-title{
-
-    padding: 0;
     font-family: var(--wordmark-font);
     font-size: 3.2rem;
     font-weight: 50;
     letter-spacing:-0.05em;
-    /* width: 40%; */
     line-height: 3.4rem;
-    padding-left: 20px;
 
 }
 
 .page-subtitle{
-    margin: 0;
     font-family: var(--subtitle-font);
-    font-size: 1.5rem;
+    font-size: 2.5rem;
     font-style: normal;
-    padding-left: 20px;
 }
 
-.page-sidebar{
-    background-color: #bfa5a3;
-    width: 50%;
-    padding: 20px;
-    margin-left: 60px;
-    margin-right: 20px;
+
+.grainy {
+  filter: url(#grain);
+  /* Or as a pseudo-element overlay */
 }
+
+.grainy-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: 
+  	url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg+xml");
+  pointer-events: none;
+  opacity: 0.06;
+  mix-blend-mode: multiply;
+}
+
+
+
+/* /* Footer Styling */
+
+/* Background */
+.site-footer {
+	/* background-color: var(--paper); */
+
+	color: var(--ink);
+	/* text-shadow: var(--footer-text-shadow); */
+	/* box-shadow: 0px -1px 20px rgba(0, 0, 0, 1); */
+
+
+}
+
+
+/* Font Styling */
+.footer-content h2 {
+	margin-bottom: 6px;
+	font-weight: normal;
+	font-size: 0.8em;
+	text-transform: uppercase;
+		display: flex;
+    justify-content: space-between;
+	gap: 150px;
+    font-family: var(--body-font);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    border-top: 1px solid var(--line);
+    letter-spacing: 0.1rem;
+    padding-bottom: var(--site-padding);
+	padding-top: var(--site-padding);
+
+}
+.footer-left{
+	flex-basis: 50%;
+}
+
+.footer-right{
+	flex-basis: 50%;
+}
+
+.footer-content h3 {
+	margin-bottom: 6px;
+	font-style:normal;
+	font-weight: normal;
+	font-size: 1rem;
+}
+
+.footer-content #copyright {
+	margin-top: 24px;
+}
+
+/* ------------------ */
+/* Back to Top Button */
+.footer-button {
+	position: relative;
+	left: 50%;
+	bottom: 50px;
+	transform: translateX(-50%);
+	cursor: pointer;
+	font-family: inherit;
+	border: none;
+	outline: 1px dotted rgb(37, 37, 37);
+	outline-offset: -4px;
+	background: grey;
+	box-shadow: 
+		inset -1px -1px #292929, 
+		inset 1px 1px #fff, 
+		inset -2px -2px rgb(158, 158, 158), 
+		inset 2px 2px #ffffff;
+	font-size: 14px;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+	padding: 5px 30px;
+}
+
+.footer-button:active {
+  box-shadow: inset -1px -1px #fff, inset 1px 1px #292929, inset -2px -2px #ffffff, inset 2px 2px rgb(158, 158, 158);
+}
+
+
+/* 2-col Layout */
