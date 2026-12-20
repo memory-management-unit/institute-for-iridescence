@@ -195,20 +195,20 @@ a:hover {
 /* BRANDING */
 
 .site-header {
+    position: fixed;
+    width: 100%;
     font-family: var(--wordmark-font);
     text-transform: uppercase;
-}
-.wordmark {
-    letter-spacing: 0.2rem;
-
+    border-bottom: 1px solid var(--black);
 }
 .tagline {
     font-size: 0.6rem;
-    letter-spacing: 0.2rem;
-    
 }
 
 .portal {
+    position:fixed;
+    right: 0;
+    top:0;
     font-family: var(--portal-font);
     font-size: 1rem;
     font-weight: bold;
@@ -221,7 +221,7 @@ a:hover {
 .navbar ul {
     list-style: none;
     padding-inline-start: 0;
-
+    font-size: 0.6rem;
 }
 
 
