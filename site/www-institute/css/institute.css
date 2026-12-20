@@ -166,12 +166,12 @@
     /* Color Palette */
     --white: #ffffff;
     --black: #000000;
-    --paper: #f2f2f2;
+    --paper: #e6c5b1;
     --panel: #fcfafa;
     --ink: #4e4d59;
     --muted: #6c6373;
     --accent: #4e4d59;
-    --line: #bfa5a3;
+    --line:#bfa5a3;
     --hot: #5f638f;
     --accent-rgb: 78 77 89;
     --button-cold: 78 77 89;
@@ -184,7 +184,8 @@
 body {
 	margin: 20px;
 	padding: 0;
-    background-color: var(--line);
+    background-color:  var(--paper);
+    color: var(--ink);
 	font-family: var(--body-font);
 	font-style: normal;
 	font-weight: normal;
@@ -207,7 +208,10 @@ a:hover {
     width: 100%;
     font-family: var(--wordmark-font);
     text-transform: uppercase;
-    border-bottom: 1px solid var(--black);
+    border-bottom: 1px solid var(--line);
+}
+.wordmark {
+    font-weight: 500;
 }
 .tagline {
     font-size: 0.6rem;
@@ -223,8 +227,11 @@ a:hover {
     font-weight: bold;
     text-transform: uppercase;
     border: 1px solid var(--cold-link);
-    background-color: var(--paper);
+    background-color: var(--button-cold);
     padding: 0.2rem 0.4rem;
+}
+.portal:hover {
+    background-color: var(--button-hot);
 }
 
 .navbar ul {
