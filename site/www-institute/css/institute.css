@@ -158,8 +158,8 @@
 	--body-font: "Hanken Grotesk";
     --wordmark-font: Michroma,  "Bank Gothic Regular";
     --tagline-font: ;
-    --portal-font: "OCR A Extended", "Material Science", monospace;
-    --navbar-font: "DotGothic16";
+    --portal-font: "DotGothic16";
+    --navbar-font: ;
     --page-main-font: ;
     --page-header-font: ;
     
@@ -208,22 +208,36 @@ a:hover {
 /* BRANDING */
 
 .site-header {
+    display: flex;
+    justify-content: space-between;
     width: 100%;
     font-family: var(--body-font);
+    font-size: 0.9rem;
     text-transform: uppercase;
     border-bottom: 1px solid var(--line);
+    padding-bottom: 1%;
+    padding-top: 1.5%;
 }
 .wordmark {
     font-weight: 500;
-    font-size: 1.2rem;
-    padding-bottom: 1rem;
+    margin:0;
+
+}
+
+.navbar ul {
+    margin: 0;
+    display: flex;
+    list-style: none;
+    padding-inline-start: 0;
+    text-transform: uppercase;
+    
+}
+
+.navbar ul li {
+    margin: 0 10px 0 0;
 }
 
 .portal {
-    position:absolute;
-    right: 0;
-    top:0;
-    margin: 20px;
     font-family: var(--portal-font);
     font-size: 1.2rem;
     font-weight: bold;
@@ -231,24 +245,23 @@ a:hover {
     border: 1px solid var(--line);
     background-color: var(--panel);
     padding: 0.2rem 0.4rem;
+    margin: 0;
 }
 .portal:hover {
     background-color: var(--button-hot);
 }
 
-
-.navbar ul {
-    display: flex;
-    list-style: none;
-    padding-inline-start: 0;
-    font-family: var(--navbar-font);
-    text-transform: uppercase;
+.page-main {
+    margin-top: 10%;
 }
 
-.navbar ul li {
-    margin: 0 10px 0 0;
+.page-path{
+    margin: 0;
+    padding: 0;
+    font-family: var(--portal-font);
+    font-size: 0.9rem;
+    
 }
-
 .page-title{
     margin:0;
     padding: 0;
