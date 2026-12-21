@@ -125,3 +125,24 @@ if (sidebarLinks) {
 // MOUSE GRADIENT
 
 
+// SOUND ON START
+
+const sound = document.querySelector("#arrival-sound");
+
+if (sound) {
+    async function playSound() {
+        try {
+            await sound.play();
+            document.removeEventListener("pointerdown", playSound);
+            document.removeEventListener("keydown", playSound);
+        } catch (error) {
+            if (error.name !== "NotAllowedError") {
+                console.error("Could not play the arrival sound:", error);
+            }
+        }
+    }
+
+    document.addEventListener("pointerdown", playSound);
+    document.addEventListener("keydown", playSound);
+    void playSound();
+}
