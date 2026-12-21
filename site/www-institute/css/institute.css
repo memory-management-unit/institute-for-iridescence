@@ -591,8 +591,19 @@ a:hover {
 }
 
 .footer-button:hover {
-  box-shadow: inset -1px -1px #fff, inset 1px 1px #292929, inset -2px -2px #ffffff, inset 2px 2px rgb(158, 158, 158);
+  box-shadow: 
+  	inset -3px -3px 5px #fff, 
+	inset 3px 3px 5px var(--line), 
+	inset -3px -3px 5px #ffffff, 
+	inset 3px 3px 5px var(--accent);
 }
 
 
 /* 2-col Layout */
+
+
+.page-sidebar{
+	background-image: url(../assets/img/custom_camera4.png);
+	background-size: cover;
+	opacity: 50%;
+}
