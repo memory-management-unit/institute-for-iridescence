@@ -602,7 +602,7 @@ a:hover {
 /* 2-col Layout */
 
 
-.page-sidebar::after{
+/* .page-sidebar::after{
 	content: '';
   	position: absolute;
   	inset: 0;
@@ -616,31 +616,5 @@ a:hover {
 	border-radius: 30px;
 	border-bottom-left-radius: 100px;
 	border-top-right-radius: 100px;
-}
+} */
 
-.marquee-container {
-
-}
-
-.marquee {
-  overflow: hidden;
-  width: 100%;
-  display: flex;
-  width: max-content;
-  animation: marquee-scroll 25s linear infinite;
-}
-
-.marquee-track {
-  display: flex;
-  gap: 24px;
-  padding: 0 12px;
-}
-
-@keyframes marquee-scroll {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
