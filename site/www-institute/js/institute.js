@@ -164,3 +164,23 @@ if (arrivalSound) {
         }
     });
 }
+
+// Marquee popup on loaded
+window.addEventListener("load", () => {
+    document.documentElement.classList.add("site-loaded");
+}, { once: true });
+
+const marquee = document.querySelector(".site-marquee");
+const marqueeSound = document.querySelector("#marquee-sound");
+
+marquee?.addEventListener("transitionstart", (event) => {
+    if (event.target !== marquee || event.propertyName !== "opacity") {
+        return;
+    }
+
+    marqueeSound?.play().catch((error) => {
+        if (error.name !== "NotAllowedError") {
+            console.error("Could not play the marquee sound:", error);
+        }
+    });
+}, { once: true });
