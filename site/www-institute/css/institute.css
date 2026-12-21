@@ -602,8 +602,18 @@ a:hover {
 /* 2-col Layout */
 
 
-.page-sidebar{
-	background-image: url(../assets/img/custom_camera4.png);
+.page-sidebar::after{
+	content: '';
+  	position: absolute;
+  	inset: 0;
+	z-index: -1;
+	background-color: var(--paper);
+	background-image: 
+		url(../assets/img/cells.jpeg);
 	background-size: cover;
-	opacity: 50%;
+	background-position: center;
+	opacity: 70%;
+	border-radius: 30px;
+	border-bottom-left-radius: 100px;
+	border-top-right-radius: 100px;
 }
