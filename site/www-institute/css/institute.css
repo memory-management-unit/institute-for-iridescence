@@ -572,7 +572,6 @@ a:hover {
 	bottom: 50px; */
 	/* transform: translateX(-50%); */
 	cursor: pointer;
-	font-family: inherit;
 	border: none;
 	border-radius: 30px;
 	border-bottom-left-radius: 100px;
@@ -581,17 +580,17 @@ a:hover {
 	outline-offset: -15px;
 	background: transparent;
 	box-shadow: 
-		inset -3px -3px 5px var(--line), 
+		inset -3px -3px 5px var(--accent), 
 		inset 3px 3px 5px #fff, 
 		inset -3px -3px 5px var(--line), 
 		inset 3px 3px 5px #ffffff;
 	font-size: 14px;
-	text-transform: uppercase;
+	/* text-transform: uppercase; */
 	letter-spacing: 2px;
 	padding: 30px;
 }
 
-.footer-button:active {
+.footer-button:hover {
   box-shadow: inset -1px -1px #fff, inset 1px 1px #292929, inset -2px -2px #ffffff, inset 2px 2px rgb(158, 158, 158);
 }
 
