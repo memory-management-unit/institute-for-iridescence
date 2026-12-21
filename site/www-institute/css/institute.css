@@ -344,6 +344,11 @@ body {
 
 }
 
+body::before {
+	background-image: url(../assets/svg/skin2.svg);
+	background-blend-mode:normal;
+}
+
 
 .site-header,
 main,
