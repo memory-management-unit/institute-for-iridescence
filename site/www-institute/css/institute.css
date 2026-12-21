@@ -341,13 +341,23 @@ body {
 		url(../assets/img/carlos-vega-CuOLJFf-gfs-unsplash.jpg);
     background-size: 150%;
 	background-blend-mode:hard-light;
-		background-attachment: fixed;
+	background-attachment: fixed;
 
 
 }
 
-body::after {
-	background-image: url(../assets/svg/skin2.svg);
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+    pointer-events: none;
+	background-image: url(../assets/img/Asset1.png);
+	background-repeat: none;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
 }
 
 
@@ -389,6 +399,7 @@ a:hover {
     text-transform: uppercase;
     border-bottom: 1px solid var(--line);
     letter-spacing: 0.1rem;
+	padding-top: var(--site-padding);
     padding-bottom: var(--site-padding);
 }
 .wordmark {
