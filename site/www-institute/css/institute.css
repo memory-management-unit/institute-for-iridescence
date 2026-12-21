@@ -588,6 +588,21 @@ button:hover {
   font-weight: 300;
 }
 
+.image-panel {
+	height: clamp(20rem, 40vw, 36rem);
+	/* margin-bottom: calc(var(--panel-padding) * 0.5); */
+	padding: 0;
+	cursor: default;
+	border-radius: 30px;
+	border-top-left-radius: 100px;
+	border-bottom-right-radius: 100px;
+	background-color: var(--panel);
+	background-image: url("../assets/img/cells.jpeg");
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
 /*--- PAGE HEADER ------------------------------------------------------------ */
 
 .page-header {
