@@ -574,15 +574,17 @@ a:hover {
 	cursor: pointer;
 	font-family: inherit;
 	border: none;
-	border-radius: 10px;
-	outline: 1px dotted rgb(37, 37, 37);
-	outline-offset: -10px;
-	background: rgb(176, 176, 176);
+	border-radius: 30px;
+	border-bottom-left-radius: 100px;
+	border-top-right-radius: 100px;
+	outline: 1px dotted var(--line);
+	outline-offset: -15px;
+	background: transparent;
 	box-shadow: 
-		inset -3px -3px #292929, 
-		inset 3px 3px #fff, 
-		inset -3px -3px rgb(158, 158, 158), 
-		inset 3px 3px #ffffff;
+		inset -3px -3px 5px var(--line), 
+		inset 3px 3px 5px #fff, 
+		inset -3px -3px 5px var(--line), 
+		inset 3px 3px 5px #ffffff;
 	font-size: 14px;
 	text-transform: uppercase;
 	letter-spacing: 2px;
