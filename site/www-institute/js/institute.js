@@ -125,62 +125,65 @@ if (sidebarLinks) {
 // MOUSE GRADIENT
 
 
-// SOUND ON START
-
-const sound = document.querySelector("#arrival-sound");
-
-if (sound) {
-    async function playSound() {
-        try {
-            await sound.play();
-            document.removeEventListener("pointerdown", playSound);
-            document.removeEventListener("keydown", playSound);
-        } catch (error) {
-            if (error.name !== "NotAllowedError") {
-                console.error("Could not play the arrival sound:", error);
-            }
-        }
-    }
-
-    document.addEventListener("pointerdown", playSound);
-    document.addEventListener("keydown", playSound);
-    void playSound();
-}
-
+// SOUND + FADE IN ON START + MARQUEE POP UP
 const arrivalSound = document.querySelector("#arrival-sound");
-
-if (arrivalSound) {
-    const revealPage = () => {
-        document.documentElement.classList.remove("audio-pending");
-    };
-
-    arrivalSound.addEventListener("playing", revealPage, { once: true });
-
-    arrivalSound.play().catch((error) => {
-        revealPage();
-
-        if (error.name !== "NotAllowedError") {
-            console.error("Could not play the arrival sound:", error);
-        }
-    });
-}
-
-// Marquee popup on loaded
-window.addEventListener("load", () => {
-    document.documentElement.classList.add("site-loaded");
-}, { once: true });
-
-const marquee = document.querySelector(".site-marquee");
+const marquee = document.querySelector(".marquee-block");
 const marqueeSound = document.querySelector("#marquee-sound");
+const root = document.documentElement;
+let siteLoaded = false;
+let arrivalFinished = !arrivalSound;
 
-marquee?.addEventListener("transitionstart", (event) => {
-    if (event.target !== marquee || event.propertyName !== "opacity") {
+function revealMarquee() {
+    if (!siteLoaded || !arrivalFinished || !marquee || marquee.classList.contains("is-ready")) {
         return;
     }
 
+    marquee.classList.add("is-ready");
     marqueeSound?.play().catch((error) => {
         if (error.name !== "NotAllowedError") {
             console.error("Could not play the marquee sound:", error);
         }
     });
+}
+
+window.addEventListener("load", () => {
+    siteLoaded = true;
+    root.classList.add("site-loaded");
+    revealMarquee();
 }, { once: true });
+
+if (arrivalSound) {
+    const revealPage = () => root.classList.remove("audio-pending");
+    const stopPlaybackRetries = () => {
+        document.removeEventListener("pointerdown", startArrivalSound);
+        document.removeEventListener("keydown", startArrivalSound);
+    };
+
+    arrivalSound.addEventListener("playing", () => {
+        revealPage();
+        stopPlaybackRetries();
+    }, { once: true });
+    arrivalSound.addEventListener("ended", () => {
+        arrivalFinished = true;
+        revealMarquee();
+    }, { once: true });
+
+    function startArrivalSound() {
+        arrivalSound.play().catch((error) => {
+            revealPage();
+
+            if (error.name !== "NotAllowedError") {
+                console.error("Could not play the arrival sound:", error);
+                arrivalFinished = true;
+                stopPlaybackRetries();
+                revealMarquee();
+            }
+        });
+    }
+
+    document.addEventListener("pointerdown", startArrivalSound);
+    document.addEventListener("keydown", startArrivalSound);
+    startArrivalSound();
+} else {
+    root.classList.remove("audio-pending");
+}

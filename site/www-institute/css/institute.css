@@ -618,20 +618,43 @@ a:hover {
 	border-top-right-radius: 100px;
 } */
 
-.site-marquee {
+
+/* Site Marquee */
+
+.marquee-block {
+  display: grid;
+  grid-template-rows: 0fr;
+  overflow: hidden;
   opacity: 0;
   visibility: hidden;
-  transition: opacity 600ms ease;
+  transition:
+    grid-template-rows 700ms ease,
+    opacity 600ms ease,
+    visibility 0s linear 700ms;
 }
 
-html.site-loaded:not(.audio-pending) .site-marquee {
+.marquee-block.is-ready {
+  grid-template-rows: 1fr;
   opacity: 1;
   visibility: visible;
-  transition-delay: 1.5s; /* matches the page fade */
+  transition-delay: 0s;
+}
+
+.site-marquee {
+  min-height: 0;
+  overflow: hidden;
+  margin: 0;
+  font-family: "Michroma", sans-serif;
+  font-size: 8rem;
+}
+
+.site-marquee-accent {
+  font-family: "Plantasia Stingray Light", serif;
+  font-weight: 300;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .site-marquee {
+  .marquee-block {
     transition: none;
   }
 }
