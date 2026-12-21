@@ -1,3 +1,23 @@
+/*          ,            __ \/ __
+     /\^/`\          /o \{}/ o\   https://iridescence.institute
+    | \/   |         \   ()   /     Hailey Guzik
+    | |    |          `> /\ <`   ,,,     2026-ongoing
+    \ \    /  @@@@    (o/\/\o)  {{{}}                 _ _
+     '\\//'  @@()@@  _ )    (    ~Y~       @@@@     _{ ' }_
+       ||     @@@@ _(_)_   wWWWw .oOOo.   @@()@@   { `.!.` }
+       ||     ,/  (_)@(_)  (___) OO()OO    @@@@  _ ',_/Y\_,'
+       ||  ,\ | /)  (_)\     Y   'OOOO',,,(\|/ _(_)_ {_,_}
+   |\  ||  |\\|// vVVVv`|/@@@@    _ \/{{}}}\| (_)@(_)  |  ,,,
+   | | ||  | |;,,,(___) |@@()@@ _(_)_| ~Y~ wWWWw(_)\ (\| {{{}}
+   | | || / / {{}}} Y  \| @@@@ (_)#(_) \|  (___)   |  \| /~Y~
+    \ \||/ /\\|~Y~ \|/  | \ \/  /(_) |/ |/   Y    \|/  |//\|/
+jgs\ `\\//`,.\|/|//.|/\\|/\\|,\|/ //\|/\|.\\\| // \|\\ |/,\|/
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ */
+// 
+// To Dos:
+// 		- move items into discrete functions instead of everything remaining top level
+
+
 // THEME SWITCHER -------------------------------------------------------------------------
 
 const themes = new Set(["clinical", "ethereal", "archive", "skin"]);
@@ -8,6 +28,7 @@ const themeCycleInterval = 35 * 1000;
 let themeIndex = Math.max(0, themeOrder.indexOf(themeRoot.dataset.theme));
 let themeTimer;
 
+// Set the theme
 function setTheme(theme) {
     if (!themes.has(theme)) {
         return;
@@ -17,6 +38,7 @@ function setTheme(theme) {
     themeIndex = themeOrder.indexOf(theme);
 }
 
+// Theme auto-cycle
 function scheduleThemeChange() {
     window.clearTimeout(themeTimer);
     if (motionPreference.matches) {
@@ -121,9 +143,6 @@ if (sidebarLinks) {
 
     sidebarLinks.replaceChildren(links);
 }
-
-// MOUSE GRADIENT
-
 
 // SOUND + FADE IN ON START + MARQUEE POP UP
 const arrivalSound = document.querySelector("#arrival-sound");

@@ -1,6 +1,41 @@
-/* ------ FONTS ----- */
-/* ------------------------------------------------------------------------ */
-/* Reading + UI */
+/*----------------------------------------------------------------------------------------------- */
+/*---         ,            __ \/ __
+/*---     /\^/`\          /o \{}/ o\   https://iridescence.institute
+/*---    | \/   |         \   ()   /     Hailey Guzik
+/*---    | |    |          `> /\ <`   ,,,     2026-ongoing
+/*---    \ \    /  @@@@    (o/\/\o)  {{{}}                 _ _
+/*---     '\\//'  @@()@@  _ )    (    ~Y~       @@@@     _{ ' }_
+/*---       ||     @@@@ _(_)_   wWWWw .oOOo.   @@()@@   { `.!.` }
+/*---       ||     ,/  (_)@(_)  (___) OO()OO    @@@@  _ ',_/Y\_,'
+/*---       ||  ,\ | /)  (_)\     Y   'OOOO',,,(\|/ _(_)_ {_,_}
+/*---   |\  ||  |\\|// vVVVv`|/@@@@    _ \/{{}}}\| (_)@(_)  |  ,,,
+/*---   | | ||  | |;,,,(___) |@@()@@ _(_)_| ~Y~ wWWWw(_)\ (\| {{{}}
+/*---   | | || / / {{}}} Y  \| @@@@ (_)#(_) \|  (___)   |  \| /~Y~
+/*---    \ \||/ /\\|~Y~ \|/  | \ \/  /(_) |/ |/   Y    \|/  |//\|/
+/*---jgs\ `\\//`,.\|/|//.|/\\|/\\|,\|/ //\|/\|.\\\| // \|\\ |/,\|/
+/*---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ */
+/*----------------------------------------------------------------------------------------------- */
+
+
+/*------------------------------------------------------------------------------------------------*/
+/*--- ▀   ▀▀▀▄    ▄▀▀▀▀   ▀▀▀▀▀  ▀   ▀▀▀▀▀  ▀   ▀   ▀▀▀▀▀  ▀▀▀▀▀        ▀▀▀▀▀   ▄▀▀▀▀   ▄▀▀▀▀     */
+/*--- █ ▄ █   █ ▄  ▀▀▀▄ ▄   █  ▄ █ ▄   █  ▄ █   █ ▄   █  ▄ █ ▀   ▄      █     ▄  ▀▀▀▄ ▄  ▀▀▀▄ ▄   */
+/*--- ▄   ▄   ▄   ▄▄▄▄▀     ▄    ▄     ▄    ▄▄▄▄▀     ▄     ▀▄▄▄         ▀▄▄▄   ▄▄▄▄▀   ▄▄▄▄▀     */
+/*------------------------------------------------------------------------------------------------*/
+/* - Fonts - Themes - Layout - Components */
+
+
+/*------------------------------------------------------------------------------------------------*/
+/*---    ,d8888b                                   -----------------------------------------------*/
+/*---    88P'                        d8P           -----------------------------------------------*/
+/*--- d888888P                    d888888P         -----------------------------------------------*/
+/*---   ?88'     d8888b   88bd88b   ?88'   .d888b, -----------------------------------------------*/
+/*---   88P     d8P' ?88  88P' ?8b  88P    ?8b,    -----------------------------------------------*/
+/*---  d88      88b  d88 d88   88P  88b      `?8b  -----------------------------------------------*/
+/*--- d88'      `?8888P'd88'   88b  `?8b  `?888P'  -----------------------------------------------*/
+/*------------------------------------------------------------------------------------------------*/
+
+/*--- Reading + UI ------------------------------------------------------------------------*/
 @font-face {
   font-family: "Hanken Grotesk";
   src: url("../assets/font/_sansserif/Hanken_Grotesk/HankenGrotesk-VariableFont_wght.ttf") format("truetype");
@@ -20,7 +55,7 @@
 /* Technical Display */
 
 @font-face {
-  font-family: "Bank Gothic Regular", "Arial Black";
+  font-family: "Bank Gothic Regular";
   src: url("../assets/font/Bank-Gothic-Regular.ttf") format("truetype");
   font-display: swap;
 }
@@ -37,9 +72,7 @@
   font-display: swap;
 }
 
-
-/* ------------------------------------------------------------------------ */
-/* Pixel / Wayfinding */
+/*--- Pixel / Wayfinding ------------------------------------------------------------------------*/
 @font-face {
   font-family: "DotGothic16";
   src: url("../assets/font/_pixellated/DotGothic16-Regular.ttf") format("truetype");
@@ -58,8 +91,7 @@
     font-display: swap;
 }
 
-/* ------------------------------------------------------------------------ */
-/* Censor + Signal Loss */
+/*--- Censor + Signal Loss ------------------------------------------------------------------------*/
 @font-face {
   font-family: "Redaction";
   src: url("../assets/font/_pixellated/redaction/webfonts/Redaction-Regular.woff2") format("woff2");
@@ -84,8 +116,7 @@
   font-display: swap;
 }
 
-/* ------------------------------------------------------------------------ */
-/* Editorial + Typography */
+/*--- Editorial + Typography ------------------------------------------------------------------------*/
 
 @font-face {
   font-family: "Times New Bastard";
@@ -117,18 +148,16 @@
   font-display: swap;
 }
 
-/* ------------------------------------------------------------------------ */
-/* Instrument / Display */
+/*--- Instrument / Display ------------------------------------------------------------------------*/
 
 @font-face {
-  font-family: "Material Science", "OCR A Extended", "Impact", monospace;
+  font-family: "Material Science";
   src: url("../assets/font/_bold/material_science/MATERIAL%20SCIENCE-Bold.otf") format("opentype");
   font-weight: 700;
   font-display: swap;
 }
 
-/* ------------------------------------------------------------------------ */
-/* Mythic / Spiritual / Esoteric / Experimental */
+/*--- Mythic / Spiritual / Esoteric / Experimental ------------------------------------------------------------------------*/
 
 @font-face {
   font-family: "Plantasia Stingray Light";
@@ -143,8 +172,7 @@
   font-display: swap;
 }
 
-/* ------------------------------------------------------------------------ */
-/* Barcode Font */
+/*--- Barcode Font ------------------------------------------------------------------------*/
 @font-face {
   font-family: "Libre Barcode 128 Text";
   font-style: normal;
@@ -153,7 +181,18 @@
   src: url(https://fonts.gstatic.com/s/librebarcode128text/v9/HI_KiYsKILxRpg3hIP6s9w.woff2) format("woff2");
 }
 
-/* ------------------------------------------------------------------------ */
+
+/*------------------------------------------------------------------------------------------*/
+/*---          d8b                                           -------------------------------*/
+/*---    d8P   ?88                                           -------------------------------*/
+/*--- d888888P  88b                                          -------------------------------*/
+/*---   ?88'    888888b  d8888b  88bd8b,d88b  d8888b .d888b, -------------------------------*/
+/*---   88P     88P `?8bd8b_,dP  88P'`?8P'?8bd8b_,dP ?8b,    -------------------------------*/
+/*---   88b    d88   88P88b     d88  d88  88P88b       `?8b  -------------------------------*/
+/*---   `?8b  d88'   88b`?888P'd88' d88'  88b`?888P'`?888P'  -------------------------------*/
+/*------------------------------------------------------------------------------------------*/
+
+/*--- COLOUR PROPERTIES ------------------------------------------------------------------- */
 
 @property --white {
     syntax: "<color>";
@@ -227,8 +266,11 @@
     initial-value: #4e4d59;
 }
 
+/*--- ROOT ------------------------------------------------------------------- */
+
 :root {
-	--site-padding: 50px;
+	--site-padding: 40px;
+	--panel-padding: 60px;
 
 	--body-font: "Hanken Grotesk";
     --wordmark-font: Michroma,  "Bank Gothic Regular";
@@ -252,11 +294,7 @@
         --button-border 3s linear;
 }
 
-@media (prefers-reduced-motion: reduce) {
-    :root {
-        transition: none;
-    }
-}
+/*--- DATA THEMES ------------------------------------------------------------------- */
 
 [data-theme="clinical"] {
     --white: #ffffff;
@@ -323,9 +361,21 @@
     color-scheme: light;
 }
 
+/*------------------------------------------------------------------------------------------*/
+/*---  d8b                                               -----------------------------------*/
+/*---  88P                                         d8P   -----------------------------------*/
+/*--- d88                                       d888888P -----------------------------------*/
+/*--- 888   d888b8b  ?88   d8P  d8888b ?88   d8P  ?88'   -----------------------------------*/
+/*--- ?88  d8P' ?88  d88   88  d8P' ?88d88   88   88P    -----------------------------------*/
+/*---  88b 88b  ,88b ?8(  d88  88b  d88?8(  d88   88b    -----------------------------------*/
+/*---   88b`?88P'`88b`?88P'?8b `?8888P'`?88P'?8b  `?8b   -----------------------------------*/
+/*---                       )88                          -----------------------------------*/
+/*---                      ,d8P                          -----------------------------------*/
+/*---                   `?888P'                          -----------------------------------*/
+/*------------------------------------------------------------------------------------------*/
 
 
-/* Header Styling */
+/*--- BASE PAGE + BACKGROUND ---------------------------------------------------------- */
 
 body {
 	margin: 0;
@@ -341,27 +391,42 @@ body {
 		url(../assets/img/carlos-vega-CuOLJFf-gfs-unsplash.jpg);
     background-size: 150%;
 	background-blend-mode:hard-light;
-	/* background-attachment: fixed; */
+    opacity: 1;
+    transform: scale(1);
+    transform-origin: center top;
+    transition: opacity 5s ease, transform 5s ease;
+}
 
+body::after{
+	content: "";
+	position: fixed;
+	inset: 0;
+	z-index: -1;
+	pointer-events: none;
+	background-image: url(../assets/svg/LIGHT.svg);
+	background-size: 110%;
+	background-position-x: -185px;
+	background-position-y: 18px;
+	background-repeat: repeat;
 
 }
 
-.site-header,
+html.audio-pending body {
+    opacity: 0;
+    transform: scale(0.5);
+}
+
+header,
 main,
 footer {
 	padding: var(--site-padding);
 	width: auto;
 	height: auto;
-	/* border-top:10px 5px var(--panel);
-    border-bottom:10px solid var(--muted);
-    border-left:10px solid var(--panel);
-    border-right:10px solid var(--muted);
-	border-radius: 20px; */
-
 }
 
 main {
 	padding-top: 0;
+	padding-bottom: 0;
 }
 
 a {
@@ -373,204 +438,11 @@ a:hover {
     color: var(--hot);
 }
 
-/* BRANDING */
+/*--- PANELS + BUTTONs ------------------------------------------------------ */
 
-.site-header {
-    display: flex;
-    justify-content: space-between;
-	gap: 150px;
-    font-family: var(--body-font);
-    font-size: 0.8rem;
-    text-transform: uppercase;
-    border-bottom: 1px solid var(--line);
-    letter-spacing: 0.1rem;
-	padding-top: var(--site-padding);
-    padding-bottom: var(--site-padding);
-}
-.wordmark {
-    font-weight: 700;
-    margin: 0;
-	flex-basis: 50%;
-}
-
-.navbar ul {
-    margin: 0;
-    display: flex;
-	flex-wrap: wrap;
-	justify-content: flex-end;
-	gap: 10px;
-    list-style: none;
-    padding-inline-start: 0;
-    text-transform: uppercase; 
-}
-
-.navbar ul li {
-
-}
-.navbar ul li:hover {
-    color: var(--hot);
-}
-
-.theme-switch {
-    color: var(--button-ink);
-    background-color: var(--button-panel);
-    border: 1px solid var(--button-border);
-    cursor: pointer;
-}
-
-/* flex container */
-.page-header {
-    position: relative;
-    isolation: isolate;
-    display: flex;
-    flex-wrap: wrap;
-	justify-content: space-between;
-	align-content: flex-start;
-    border-bottom: 1px solid var(--line);
-	row-gap: 20%;
-    /* padding: 10px 0 30px 0; */
-    /* background-image: url(../assets/img/alter_lab_window.png) ;
-    background-size: 100%;
-    background-repeat: no-repeat; */
-    padding-top: var(--site-padding);
-	padding-bottom: var(--site-padding);
-	
-}
-
-/* .page-header::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    background-image: url(../assets/svg/lines.svg);
-    background-size: 100% 100%;
-	background-position: 0 -50px;
-	background-attachment: fixed; 
-    background-repeat: no-repeat;
-} */
-
-/* flexbox 1 */
-.page-info{
-	flex-basis: 50%;
-}
-
-/* flexbox 2 */
-.page-sidebar{
-	border-left: 1px solid var(--ink);
-    /* background-color: var(--panel); */
-	background-image: linear-gradient(to right, var(--paper),transparent);
-    padding: var(--site-padding);
-	flex: 1 1 auto;
-    margin-left: 10%;
-	/* border-radius: 20px; */
-}
-
-.page-sidebar-links {
-
-	font-family: var(--subtitle-font);
-    list-style: none;
-    padding-inline-start: 0;
-    /* text-transform: uppercase;  */
-	
-}
-
-.page-path{
-    font-family: var(--portal-font);
-    font-size: 0.9rem;  
-}
-.page-title{
-    font-family: var(--wordmark-font);
-    font-size: 3.2rem;
-    font-weight: 50;
-    letter-spacing:-0.05em;
-    line-height: 3.4rem;
-
-}
-
-.page-subtitle{
-    font-family: var(--subtitle-font);
-    font-size: 2.5rem;
-    font-style: normal;
-}
-
-
-.grainy {
-  filter: url(#grain);
-  /* Or as a pseudo-element overlay */
-}
-
-.grainy-overlay::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-image: 
-  	url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg+xml");
-  pointer-events: none;
-  opacity: 0.06;
-  mix-blend-mode: multiply;
-}
-
-
-
-/* /* Footer Styling */
-
-/* Background */
-.site-footer {
-	/* background-color: var(--paper); */
-
-	color: var(--ink);
-	/* text-shadow: var(--footer-text-shadow); */
-	/* box-shadow: 0px -1px 20px rgba(0, 0, 0, 1); */
-
-
-}
-
-
-/* Font Styling */
-.footer-content h2 {
-	margin-bottom: 6px;
-	font-weight: normal;
-	font-size: 0.8em;
-	text-transform: uppercase;
-		display: flex;
-    justify-content: space-between;
-	gap: 150px;
-    font-family: var(--body-font);
-    font-size: 0.8rem;
-    text-transform: uppercase;
-    border-top: 1px solid var(--line);
-    letter-spacing: 0.1rem;
-    padding-bottom: var(--site-padding);
-	padding-top: var(--site-padding);
-
-}
-.footer-left{
-	flex-basis: 50%;
-}
-
-.footer-right{
-	flex-basis: 50%;
-}
-
-.footer-content h3 {
-	margin-bottom: 6px;
-	font-style:normal;
-	font-weight: normal;
-	font-size: 1rem;
-}
-
-.footer-content #copyright {
-	margin-top: 24px;
-}
-
-/* ------------------ */
-/* Back to Top Button */
-.footer-button {
+.panel,
+button {
 	position: relative;
-	/* left: 50%;
-	bottom: 50px; */
-	/* transform: translateX(-50%); */
 	cursor: pointer;
 	border: none;
 	border-radius: 30px;
@@ -584,42 +456,104 @@ a:hover {
 		inset 3px 3px 5px #fff, 
 		inset -3px -3px 5px var(--line), 
 		inset 3px 3px 5px #ffffff;
-	font-size: 14px;
-	/* text-transform: uppercase; */
+	/* font-size: 14px; */
 	letter-spacing: 2px;
-	padding: 30px;
+	padding: calc(var(--panel-padding) * 0.5) var(--panel-padding);
+	background-image: linear-gradient(to right, var(--paper),transparent, transparent, transparent);
+
 }
 
-.footer-button:hover {
+/* .panel:hover,
+button:hover {
   box-shadow: 
   	inset -3px -3px 5px #fff, 
 	inset 3px 3px 5px var(--line), 
 	inset -3px -3px 5px #ffffff, 
 	inset 3px 3px 5px var(--accent);
-}
-
-
-/* 2-col Layout */
-
-
-/* .page-sidebar::after{
-	content: '';
-  	position: absolute;
-  	inset: 0;
-	z-index: -1;
-	background-color: var(--paper);
-	background-image: 
-		url(../assets/img/cells.jpeg);
-	background-size: cover;
-	background-position: center;
-	opacity: 70%;
-	border-radius: 30px;
-	border-bottom-left-radius: 100px;
-	border-top-right-radius: 100px;
 } */
 
 
-/* Site Marquee */
+
+/*------------------------------------------------------------------------------------------*/
+/*---                                                 --------------------------------------*/
+/*---  d8888b d8888b   88bd8b,d88b ?88,.d88b, .d888b, --------------------------------------*/
+/*--- d8P' `Pd8P' ?88  88P'`?8P'?8b`?88'  ?88 ?8b,    --------------------------------------*/
+/*--- 88b    88b  d88 d88  d88  88P  88b  d8P   `?8b  --------------------------------------*/
+/*--- `?888P'`?8888P'd88' d88'  88b  888888P'`?888P' --------------------------------------*/
+/*---                                88P'             --------------------------------------*/
+/*---                               d88               --------------------------------------*/
+/*---                               ?8P               --------------------------------------*/
+/*------------------------------------------------------------------------------------------*/
+
+/*--- SITE HEADER ------------------------------------------------------------------------- */
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+	align-items: flex-start;
+	gap: 150px;
+    font-family: var(--body-font);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--line);
+    letter-spacing: 0.1rem;
+	margin-inline: var(--site-padding);
+    padding: calc(var(--panel-padding) * 0.5) var(--panel-padding);
+    background-image: linear-gradient(110deg, var(--panel), transparent 78%);
+}
+.wordmark {
+    font-family: "Michroma", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    line-height: 1.6;
+    margin: 0;
+	flex-basis: 50%;
+}
+
+.navbar ul {
+    margin: 0;
+    display: flex;
+	flex-wrap: wrap;
+	justify-content: flex-end;
+	align-items: center;
+	gap: 10px;
+    list-style: none;
+    padding-inline-start: 0;
+    text-transform: uppercase;
+}
+
+.navbar ul li {
+
+}
+.navbar ul li:hover {
+    color: var(--hot);
+}
+
+.navbar a {
+	display: inline-block;
+	padding: 0.4rem 0;
+	border-bottom: 1px solid transparent;
+	transition: color 180ms ease, border-color 180ms ease;
+}
+
+.navbar a:hover {
+	border-color: var(--hot);
+}
+
+.navbar a:focus-visible,
+.theme-switch:focus-visible {
+	outline: 2px solid var(--hot);
+	outline-offset: 4px;
+}
+
+.theme-switch {
+    color: var(--button-ink);
+    background-color: var(--button-panel);
+    border: 1px solid var(--button-border);
+    cursor: pointer;
+}
+
+/*--- MARQUEE ------------------------------------------------------------------- */
 
 .marquee-block {
   display: grid;
@@ -653,28 +587,348 @@ a:hover {
   font-weight: 300;
 }
 
+/*--- PAGE HEADER ------------------------------------------------------------ */
+
+.page-header {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-wrap: wrap;
+	justify-content: space-between;
+	align-content: flex-start;
+    border-bottom: 1px solid var(--line);
+	row-gap: 20%;
+    /* padding: 10px 0 30px 0; */
+    /* background-image: url(../assets/img/alter_lab_window.png) ;
+    background-size: 100%;
+    background-repeat: no-repeat; */
+    padding-top: calc(var(--panel-padding) * 0.5);
+	padding-bottom: calc(var(--panel-padding) * 0.5);
+	
+}
+
+/* .page-header::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image: url(../assets/svg/lines.svg);
+    background-size: 100% 100%;
+	background-position: 0 -50px;
+	background-attachment: fixed; 
+    background-repeat: no-repeat;
+} */
+
+/* flexbox 1 */
+.page-info{
+	flex-basis: 50%;
+}
+
+.page-path{
+    font-family: var(--portal-font);
+    font-size: 0.7rem;
+    color: var(--muted);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+.page-path::before {
+	content: "LOCATION / ";
+	color: var(--accent);
+}
+.page-title{
+    font-family: var(--wordmark-font);
+    font-size: 3.2rem;
+    font-weight: 400;
+    letter-spacing: -0.05em;
+    line-height: 1.15;
+}
+.page-title::after {
+	content: "";
+	display: block;
+	width: 4rem;
+	margin-top: 1rem;
+	border-top: 2px solid var(--accent);
+}
+
+.page-subtitle{
+    font-family: var(--subtitle-font);
+    font-size: 2.5rem;
+    font-style: normal;
+	max-width: 42ch;
+	color: var(--muted);
+}
+
+/* flexbox 2 */
+.page-sidebar{
+	/* border-left: 1px solid var(--ink); */
+	background-image: linear-gradient(to right, var(--paper),transparent, transparent, transparent);
+    padding: calc(var(--panel-padding) * 0.5) var(--panel-padding);
+	flex: 1 1 auto;
+    margin-left: 10%;
+}
+
+.page-sidebar-label {
+	display: block;
+	padding-bottom: 0.75rem;
+	border-bottom: 1px solid var(--line);
+	color: var(--muted);
+	font-family: var(--portal-font);
+	font-size: 0.7rem;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}
+
+.page-sidebar-label::before {
+	content: "INDEX / ";
+	color: var(--accent);
+}
+
+.page-sidebar-links {
+	margin: 0;
+	font-family: var(--body-font);
+	font-size: 0.9rem;
+    list-style: none;
+	padding: 0;
+	counter-reset: sidebar-entry;
+}
+
+.page-sidebar-links li {
+	counter-increment: sidebar-entry;
+	border-bottom: 1px solid var(--line);
+}
+
+.page-sidebar-links a {
+	display: flex;
+	align-items: baseline;
+	gap: 0.75rem;
+	padding: 0.7rem 0;
+	transition: color 180ms ease, padding-left 180ms ease;
+}
+
+.page-sidebar-links a::before {
+	content: counter(sidebar-entry, decimal-leading-zero);
+	color: var(--accent);
+	font-family: var(--portal-font);
+	font-size: 0.65rem;
+}
+
+.page-sidebar-links a:hover {
+	padding-left: 0.35rem;
+}
+
+.page-sidebar-links a:focus-visible {
+	outline: 2px solid var(--hot);
+	outline-offset: 2px;
+}
+
+/*--- PAGE CONTENT ------------------------------------------------------------ */
+
+
+.page-content {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content:flex-start;
+	align-items: flex-start;
+	flex-direction: row;
+	/* gap: clamp(1rem, 2vw, 2rem); */
+	counter-reset: page-section;
+}
+
+.page-section {
+	position: relative;
+	flex: 1 1 0;
+	min-width: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 1.25rem;
+	padding: calc(var(--panel-padding) * 0.5) var(--panel-padding);
+	padding-bottom: calc(var(--panel-padding) * 1.5) ;
+	border: 1px solid var(--line);
+	background: linear-gradient(145deg, var(--panel), transparent 82%);
+	counter-increment: page-section;
+}
+
+.page-section::before {
+	content: "FIELD NOTE / " counter(page-section, decimal-leading-zero);
+	padding-bottom: 0.65rem;
+	border-bottom: 1px solid var(--line);
+	color: var(--muted);
+	font-family: var(--portal-font);
+	font-size: 0.7rem;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}
+
+.page-section h2 {
+	display: flex;
+	align-items: baseline;
+	margin: 0;
+	font-family: "Michroma", sans-serif;
+	font-size: 1.2rem;
+	font-weight: 400;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+.page-section p {
+	margin: 0;
+	/* max-width: 38ch; */
+	color: var(--ink);
+	font-family: "Hanken Grotesk", sans-serif;
+	font-size: 1.05rem;
+	font-weight: 400;
+	line-height: 1.8;
+	letter-spacing: normal;
+}
+
+.image-wrapper {
+	position: relative;
+	width: 100%;
+	aspect-ratio: 1 / 1;
+	overflow: hidden;
+	border-radius: 30px;
+	border-bottom-right-radius: 100px;
+	border-top-left-radius: 100px;
+}
+
+/*--- IMG WRAPPER ------------------------------------------------------------ */
+
+
+.image-wrapper img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center;
+}
+
+.image-wrapper::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	pointer-events: none;
+	border-radius: inherit;
+	outline: 1px dotted var(--line);
+	outline-offset: -15px;
+	box-shadow:
+		inset -3px -3px 5px var(--accent),
+		inset 3px 3px 5px #fff,
+		inset -3px -3px 5px var(--line),
+		inset 3px 3px 5px #ffffff;
+}
+
+
+/*--- FOOTER --------------------------------------------------------------------------- */
+.site-footer {
+	color: var(--ink);
+	margin: 0;
+	padding: 0 var(--site-padding);
+	margin-top: 200px;
+}
+
+.footer-content {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	gap: 150px;
+	font-family: var(--body-font);
+	font-size: 0.8rem;
+	font-weight: 400;
+	text-transform: uppercase;
+	letter-spacing: 0.1rem;
+}
+
+.footer-left,
+.footer-right {
+	flex: 1 1 50%;
+	min-width: 0;
+
+}
+
+.footer-left::before,
+.footer-right::before {
+	display: block;
+	margin-bottom: 1.25rem;
+	padding-bottom: 0.65rem;
+	border-bottom: 1px solid var(--line);
+	color: var(--muted);
+	font-family: var(--portal-font);
+	font-size: 0.65rem;
+	letter-spacing: 0.1em;
+}
+
+.footer-left::before {
+	content: "INSTITUTE / 01";
+}
+
+.footer-right::before {
+	content: "COMMUNICATION / 02";
+}
+
+.footer-left {
+	text-align: left;
+}
+
+.footer-right {
+	text-align: right;
+}
+
+.footer-content h3 {
+	margin: 0;
+	color: inherit;
+	font: inherit;
+}
+
+.footer-content a {
+	border-bottom: 1px solid var(--line);
+	transition: border-color 180ms ease, color 180ms ease;
+}
+
+.footer-content a:hover {
+	border-color: var(--hot);
+}
+
+.footer-content a:focus-visible {
+	outline: 2px solid var(--hot);
+	outline-offset: 3px;
+}
+
+
+/*------------------------------------------------------------------------------------------*/
+/*---            d8P               d8P                  ------------------------------------*/
+/*---         d888888P          d888888P                ------------------------------------*/
+/*---  .d888b,  ?88'   d888b8b    ?88'   d8888b .d888b, ------------------------------------*/
+/*---  ?8b,     88P   d8P' ?88    88P   d8b_,dP ?8b,    ------------------------------------*/
+/*---    `?8b   88b   88b  ,88b   88b   88b       `?8b  ------------------------------------*/
+/*--- `?888P'   `?8b  `?88P'`88b  `?8b  `?888P'`?888P'  ------------------------------------*/
+/*--- RESPONSITIVTY + VISUAL EFFECTS + INTERACTIVITY -------------------------------------- */
+/*------------------------------------------------------------------------------------------*/
+
+.grainy {
+  filter: url(#grain);
+}
+
+.grainy-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg+xml");
+  pointer-events: none;
+  opacity: 0.06;
+  mix-blend-mode: multiply;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .marquee-block {
-    transition: none;
-  }
-}
-
-
-body {
-  opacity: 1;
-  transform: scale(1);
-  transform-origin: center top;
-  transition: opacity 5s ease, transform 5s ease;
-}
-
-html.audio-pending body {
-  opacity: 0;
-  transform: scale(0.5);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  body {
-    transition: none;
+  :root,
+  body,
+  .marquee-block,
+  .navbar a,
+  .page-sidebar-links a,
+  .footer-content a {
+      transition: none;
   }
 }
 
