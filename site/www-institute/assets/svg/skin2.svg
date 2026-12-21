@@ -14,7 +14,6 @@
 
       .cls-3 {
         clip-path: url(#clippath);
-		fill: white;
       }
     </style>
     <clipPath id="clippath">
