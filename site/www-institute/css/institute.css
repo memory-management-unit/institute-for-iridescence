@@ -618,3 +618,19 @@ a:hover {
 	border-top-right-radius: 100px;
 } */
 
+
+
+body {
+  opacity: 1;
+  transition: opacity 10s ease;
+}
+
+html.audio-pending body {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body {
+    transition: none;
+  }
+}

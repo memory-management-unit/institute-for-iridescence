@@ -146,3 +146,21 @@ if (sound) {
     document.addEventListener("keydown", playSound);
     void playSound();
 }
+
+const arrivalSound = document.querySelector("#arrival-sound");
+
+if (arrivalSound) {
+    const revealPage = () => {
+        document.documentElement.classList.remove("audio-pending");
+    };
+
+    arrivalSound.addEventListener("playing", revealPage, { once: true });
+
+    arrivalSound.play().catch((error) => {
+        revealPage();
+
+        if (error.name !== "NotAllowedError") {
+            console.error("Could not play the arrival sound:", error);
+        }
+    });
+}
