@@ -1015,3 +1015,39 @@ button:hover {
   }
 }
 
+
+/*--- Full-page Magnifying Lens -------------------------------------------------*/
+
+.page-magnifier {
+	position: fixed;
+	inset: 0;
+	z-index: 10000;
+	overflow: hidden;
+	pointer-events: none;
+}
+
+.page-magnifier-lens {
+	position: absolute;
+	width: 180px;
+	height: 180px;
+	overflow: hidden;
+	visibility: hidden;
+	border: 2px solid color-mix(in srgb, var(--white) 90%, transparent);
+	border-radius: 50%;
+	background: var(--paper);
+	box-shadow:
+		0 0 0 5px color-mix(in srgb, var(--accent) 45%, transparent),
+		inset 0 0 12px color-mix(in srgb, var(--white) 70%, transparent);
+}
+
+.page-magnifier.is-active .page-magnifier-lens {
+	visibility: visible;
+}
+
+.page-magnifier-copy {
+	position: absolute;
+	top: 0;
+	left: 0;
+	overflow: visible;
+	pointer-events: none;
+}

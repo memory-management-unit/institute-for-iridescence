@@ -209,65 +209,82 @@ if (arrivalSound) {
 
 // MAGNIFYING LENS
 
-function magnify(imgID, zoom) {
-  var img, glass, w, h, bw;
-  img = document.getElementById(imgID);
+const magnifier = document.querySelector(".page-magnifier");
 
-  /* Create magnifier glass: */
-  glass = document.createElement("DIV");
-  glass.setAttribute("class", "img-magnifier-glass");
+if (magnifier) {
+    const lens = document.createElement("div");
+    const zoom = 2;
+    let pointerX = 0;
+    let pointerY = 0;
+    let isVisible = false;
 
-  /* Insert magnifier glass: */
-  img.parentElement.insertBefore(glass, img);
+    lens.className = "page-magnifier-lens";
+    magnifier.appendChild(lens);
 
-  /* Set background properties for the magnifier glass: */
-  glass.style.backgroundImage = "url('" + img.src + "')";
-  glass.style.backgroundRepeat = "no-repeat";
-  glass.style.backgroundSize = (img.width * zoom) + "px " + (img.height * zoom) + "px";
-  bw = 3;
-  w = glass.offsetWidth / 2;
-  h = glass.offsetHeight / 2;
+    function buildPageCopy() {
+        const pageCopy = document.createElement("div");
+        const bodyStyle = getComputedStyle(document.body);
 
-  /* Execute a function when someone moves the magnifier glass over the image: */
-  glass.addEventListener("mousemove", moveMagnifier);
-  img.addEventListener("mousemove", moveMagnifier);
+        pageCopy.className = "page-magnifier-copy";
+        pageCopy.style.width = `${document.documentElement.clientWidth}px`;
+        pageCopy.style.minHeight = `${document.documentElement.scrollHeight}px`;
+        pageCopy.style.background = bodyStyle.background;
+        pageCopy.style.color = bodyStyle.color;
+        pageCopy.style.font = bodyStyle.font;
+        pageCopy.style.textAlign = bodyStyle.textAlign;
+        pageCopy.style.opacity = bodyStyle.opacity;
+        pageCopy.style.margin = "0";
+        pageCopy.style.transformOrigin = "top left";
 
-  /*and also for touch screens:*/
-  glass.addEventListener("touchmove", moveMagnifier);
-  img.addEventListener("touchmove", moveMagnifier);
-  function moveMagnifier(e) {
-    var pos, x, y;
-    /* Prevent any other actions that may occur when moving over the image */
-    e.preventDefault();
-    /* Get the cursor's x and y positions: */
-    pos = getCursorPos(e);
-    x = pos.x;
-    y = pos.y;
-    /* Prevent the magnifier glass from being positioned outside the image: */
-    if (x > img.width - (w / zoom)) {x = img.width - (w / zoom);}
-    if (x < w / zoom) {x = w / zoom;}
-    if (y > img.height - (h / zoom)) {y = img.height - (h / zoom);}
-    if (y < h / zoom) {y = h / zoom;}
-    /* Set the position of the magnifier glass: */
-    glass.style.left = (x - w) + "px";
-    glass.style.top = (y - h) + "px";
-    /* Display what the magnifier glass "sees": */
-    glass.style.backgroundPosition = "-" + ((x * zoom) - w + bw) + "px -" + ((y * zoom) - h + bw) + "px";
-  }
+        Array.from(document.body.children).forEach((child) => {
+            if (child === magnifier || child.matches("script, audio")) {
+                return;
+            }
 
-  function getCursorPos(e) {
-    var a, x = 0, y = 0;
-    e = e || window.event;
-    /* Get the x and y positions of the image: */
-    a = img.getBoundingClientRect();
-    /* Calculate the cursor's x and y coordinates, relative to the image: */
-    x = e.pageX - a.left;
-    y = e.pageY - a.top;
-    /* Consider any page scrolling: */
-    x = x - window.pageXOffset;
-    y = y - window.pageYOffset;
-    return {x : x, y : y};
-  }
+            pageCopy.appendChild(child.cloneNode(true));
+        });
+
+        lens.replaceChildren(pageCopy);
+    }
+
+    function updateLens() {
+        if (!isVisible) {
+            return;
+        }
+
+        const radius = lens.offsetWidth / 2;
+        const pageX = pointerX + window.scrollX;
+        const pageY = pointerY + window.scrollY;
+        const bodyRect = document.body.getBoundingClientRect();
+        const bodyPageX = bodyRect.left + window.scrollX;
+        const bodyPageY = bodyRect.top + window.scrollY;
+
+        lens.style.left = `${pageX - bodyPageX - radius}px`;
+        lens.style.top = `${pageY - bodyPageY - radius}px`;
+        lens.firstElementChild.style.transform =
+            `translate(${radius - pageX * zoom}px, ${radius - pageY * zoom}px) scale(${zoom})`;
+        magnifier.classList.add("is-active");
+    }
+
+    function showLens(event) {
+        pointerX = event.clientX;
+        pointerY = event.clientY;
+        isVisible = true;
+        updateLens();
+    }
+
+    function hideLens() {
+        isVisible = false;
+        magnifier.classList.remove("is-active");
+    }
+
+    buildPageCopy();
+    document.addEventListener("pointermove", showLens);
+    document.addEventListener("pointerleave", hideLens);
+    window.addEventListener("blur", hideLens);
+    window.addEventListener("scroll", updateLens, { passive: true });
+    window.addEventListener("resize", () => {
+        buildPageCopy();
+        updateLens();
+    });
 }
-
-magnify("myimage", 3);
