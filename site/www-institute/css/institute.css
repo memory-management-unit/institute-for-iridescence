@@ -806,7 +806,7 @@ button:hover {
 .page-section-light-relief {
 	position: relative;
 	isolation: isolate;
-	/* min-height:; */
+	min-height: fit-content;
 	overflow: hidden;
 }
 
