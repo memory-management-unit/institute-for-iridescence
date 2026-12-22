@@ -601,13 +601,18 @@ button:hover {
 	align-items: center;
 	justify-content: flex-end;
 	padding-inline: var(--panel-padding);
-	background-image:
-		linear-gradient(
-			90deg,
-			transparent 10%,
-			color-mix(in srgb, var(--paper) 78%, transparent) 100%
-		),
-		url("../assets/img/cells.jpeg");
+  background-image:
+    radial-gradient(
+      ellipse at 80% 18%,
+      color-mix(in srgb, var(--white) 35%, transparent),
+      transparent 80%
+    ),
+    linear-gradient(
+      110deg,
+      transparent 10%,
+      color-mix(in srgb, var(--paper) 32%, transparent) 100%
+    ),
+    url("../assets/img/carlos-vega-CuOLJFf-gfs-unsplash.jpg");
 }
 
 .image-panel--info .page-info {
