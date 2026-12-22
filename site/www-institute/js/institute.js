@@ -212,6 +212,8 @@ if (arrivalSound) {
 const magnifier = document.querySelector(".page-magnifier");
 
 if (magnifier) {
+    document.documentElement.appendChild(magnifier);
+
     const lens = document.createElement("div");
     const zoom = 2;
     let pointerX = 0;
@@ -232,12 +234,11 @@ if (magnifier) {
         pageCopy.style.color = bodyStyle.color;
         pageCopy.style.font = bodyStyle.font;
         pageCopy.style.textAlign = bodyStyle.textAlign;
-        pageCopy.style.opacity = bodyStyle.opacity;
         pageCopy.style.margin = "0";
         pageCopy.style.transformOrigin = "top left";
 
         Array.from(document.body.children).forEach((child) => {
-            if (child === magnifier || child.matches("script, audio")) {
+            if (child.matches("script, audio")) {
                 return;
             }
 
@@ -255,12 +256,9 @@ if (magnifier) {
         const radius = lens.offsetWidth / 2;
         const pageX = pointerX + window.scrollX;
         const pageY = pointerY + window.scrollY;
-        const bodyRect = document.body.getBoundingClientRect();
-        const bodyPageX = bodyRect.left + window.scrollX;
-        const bodyPageY = bodyRect.top + window.scrollY;
 
-        lens.style.left = `${pageX - bodyPageX - radius}px`;
-        lens.style.top = `${pageY - bodyPageY - radius}px`;
+        lens.style.left = `${pointerX - radius}px`;
+        lens.style.top = `${pointerY - radius}px`;
         lens.firstElementChild.style.transform =
             `translate(${radius - pageX * zoom}px, ${radius - pageY * zoom}px) scale(${zoom})`;
         magnifier.classList.add("is-active");
@@ -279,6 +277,19 @@ if (magnifier) {
     }
 
     buildPageCopy();
+    const pageCopyObserver = new MutationObserver(() => {
+        buildPageCopy();
+        updateLens();
+    });
+
+    pageCopyObserver.observe(document.body, {
+        attributes: true,
+        attributeFilter: ["class", "hidden", "src", "style"],
+        characterData: true,
+        childList: true,
+        subtree: true
+    });
+
     document.addEventListener("pointermove", showLens);
     document.addEventListener("pointerleave", hideLens);
     window.addEventListener("blur", hideLens);
