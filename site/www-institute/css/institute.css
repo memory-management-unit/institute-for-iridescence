@@ -382,10 +382,10 @@ body {
 	padding: 0;
     color: var(--ink);
 	font-family: var(--body-font);
-	font-style: normal;
-	font-weight: normal;
+	/* font-style: normal; */
+	/* font-weight: normal; */
 	font-size: 1rem;
-	text-align: left;
+	/* text-align: left; */
     background-image: 
 		linear-gradient(to top, var(--paper),var(--line),var(--paper)),
 		url(../assets/img/carlos-vega-CuOLJFf-gfs-unsplash.jpg);
@@ -420,8 +420,8 @@ header,
 main,
 footer {
 	padding: var(--site-padding);
-	width: auto;
-	height: auto;
+	/* width: auto; */
+	/* height: auto; */
 }
 
 main {
@@ -443,7 +443,7 @@ a:hover {
 .panel,
 button {
 	position: relative;
-	cursor: pointer;
+	/* cursor: pointer; */
 	border: none;
 	border-radius: 30px;
 	border-bottom-left-radius: 100px;
@@ -456,7 +456,7 @@ button {
 		inset 3px 3px 5px #fff, 
 		inset -3px -3px 5px var(--line), 
 		inset 3px 3px 5px #ffffff;
-	letter-spacing: 2px;
+	/* letter-spacing: 2px; */
 	padding: calc(var(--panel-padding) * 0.5) var(--panel-padding);
 	background-image: linear-gradient(to right, var(--paper),transparent, transparent, transparent);
 
@@ -524,10 +524,6 @@ button:hover {
     text-transform: uppercase;
 }
 
-.navbar ul li:hover {
-    color: var(--hot);
-}
-
 .navbar a {
 	display: inline-block;
 	padding: 0.4rem 0;
@@ -588,7 +584,6 @@ button:hover {
 
 .image-panel {
 	height: clamp(20rem, 40vw, 36rem);
-	/* margin-bottom: calc(var(--panel-padding) * 0.5); */
 	padding: 0;
 	cursor: default;
 	border-radius: 30px;
@@ -632,7 +627,6 @@ button:hover {
 /*--- PAGE HEADER ------------------------------------------------------------ */
 
 .page-header {
-    position: relative;
     isolation: isolate;
     display: flex;
     flex-wrap: wrap;
@@ -640,29 +634,11 @@ button:hover {
 	align-content: flex-start;
     border-bottom: 1px solid var(--line);
 	row-gap: 20%;
-    /* padding: 10px 0 30px 0; */
-    /* background-image: url(../assets/img/alter_lab_window.png) ;
-    background-size: 100%;
-    background-repeat: no-repeat; */
     padding-top: calc(var(--panel-padding) * 0.5);
 	padding-bottom: calc(var(--panel-padding) * 0.5);
 	
 }
 
-/* .page-header::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    background-image: url(../assets/svg/lines.svg);
-    background-size: 100% 100%;
-	background-position: 0 -50px;
-	background-attachment: fixed; 
-    background-repeat: no-repeat;
-} */
-
-/* flexbox 1 */
 .page-info{
 	flex-basis: 50%;
 }
@@ -703,7 +679,6 @@ button:hover {
 
 /* flexbox 2 */
 .page-sidebar{
-	/* border-left: 1px solid var(--ink); */
 	background-image: linear-gradient(to right, var(--paper),transparent, transparent, transparent);
     padding: calc(var(--panel-padding) * 0.5) var(--panel-padding);
 	flex: 1 1 auto;
@@ -773,12 +748,10 @@ button:hover {
 	justify-content:flex-start;
 	align-items: flex-start;
 	flex-direction: row;
-	/* gap: clamp(1rem, 2vw, 2rem); */
 	counter-reset: page-section;
 }
 
 .page-section {
-	position: relative;
 	box-sizing: border-box;
 	flex: 1 1 0;
 	min-width: 0;
@@ -853,11 +826,8 @@ button:hover {
 
 .page-section p {
 	margin: 0;
-	/* max-width: 38ch; */
 	color: var(--ink);
-	font-family: "Hanken Grotesk", sans-serif;
 	font-size: 1.05rem;
-	font-weight: 400;
 	line-height: 1.8;
 	letter-spacing: normal;
 }
@@ -902,7 +872,6 @@ button:hover {
 
 /*--- FOOTER --------------------------------------------------------------------------- */
 .site-footer {
-	color: var(--ink);
 	margin: 0;
 	padding: 0 var(--site-padding);
 	margin-bottom: var(--site-padding);
@@ -945,10 +914,6 @@ button:hover {
 
 .footer-right::before {
 	content: "COMMUNICATION / 02";
-}
-
-.footer-left {
-	text-align: left;
 }
 
 .footer-right {
