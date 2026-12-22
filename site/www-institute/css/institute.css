@@ -456,7 +456,6 @@ button {
 		inset 3px 3px 5px #fff, 
 		inset -3px -3px 5px var(--line), 
 		inset 3px 3px 5px #ffffff;
-	/* font-size: 14px; */
 	letter-spacing: 2px;
 	padding: calc(var(--panel-padding) * 0.5) var(--panel-padding);
 	background-image: linear-gradient(to right, var(--paper),transparent, transparent, transparent);
@@ -511,6 +510,8 @@ button:hover {
 	flex-basis: 50%;
 }
 
+/* --- NAVIGATION BAR  -------------------------------------------------------------------------*/
+
 .navbar ul {
     margin: 0;
     display: flex;
@@ -523,9 +524,6 @@ button:hover {
     text-transform: uppercase;
 }
 
-.navbar ul li {
-
-}
 .navbar ul li:hover {
     color: var(--hot);
 }
@@ -547,12 +545,12 @@ button:hover {
 	outline-offset: 4px;
 }
 
-.theme-switch {
+/* .theme-switch {
     color: var(--button-ink);
     background-color: var(--button-panel);
     border: 1px solid var(--button-border);
     cursor: pointer;
-}
+} */
 
 /*--- MARQUEE ------------------------------------------------------------------- */
 
