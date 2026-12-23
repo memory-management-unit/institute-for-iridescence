@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en" data-theme="clinical">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Base theme styling | Institute for Iridescence</title>
+	<link rel="stylesheet" href="css/themes.css">
+    <script src="js/theme.js" defer></script>
+	<style>
+		.showcase-header {
+			border-bottom: 1px solid var(--line);
+		}
+
+		.showcase-header-inner {
+			display: flex;
+			flex-wrap: wrap;
+			align-items: center;
+			justify-content: space-between;
+			gap: 1rem;
+		} 
+		.showcase-header h1,
+		.showcase-footer h2 {
+			margin: 0;
+		}
+
+		.theme-options,
+		.token-list,
+		.font-list {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 0.75rem;
+			margin: 0;
+			padding: 0;
+			list-style: none;
+		}
+
+		.showcase-main > section,
+		.showcase-main > aside {
+			margin-block: 2rem;
+			padding: clamp(1rem, 3vw, 2rem);
+			border: 1px solid var(--line);
+			background: var(--panel);
+		}
+
+		.theme-options button,
+		.theme-action {
+			padding: 0.65rem 0.9rem;
+			border: 1px solid var(--button-border);
+			background: var(--button-panel);
+			color: var(--button-ink);
+			cursor: pointer;
+		}
+
+		.theme-options button.is-active {
+			outline: 2px solid var(--hot);
+			outline-offset: 3px;
+		}
+
+		.theme-palette {
+			margin-top: 2rem;
+			padding-top: 1.5rem;
+			border-top: 1px solid var(--line);
+		}
+
+        /* COLOR PALETTE */
+		.token-list {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+		}
+
+		.token-list li {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			gap: 1rem;
+			padding: 0.65rem;
+			border: 1px solid var(--line);
+            font-size: 0.8rem;
+		}
+
+		.color-value {
+			display: flex;
+			align-items: center;
+			gap: 0.6rem;
+		}
+
+		.color-chip {
+			width: 2.25rem;
+			height: 2.25rem;
+			flex: 0 0 auto;
+			border: 1px solid var(--line);
+		}
+
+		.font-list {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+		}
+
+		.font-list li {
+			min-width: 0;
+			padding: 1rem;
+			border: 1px solid var(--line);
+			overflow-wrap: anywhere;
+            list-style: none;
+		}
+
+		.font-list code {
+			display: block;
+			margin-bottom: 0.75rem;
+		}
+
+		.sample-columns {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+			gap: 1.5rem;
+		}
+
+        /* style sheet specific figure swatch */
+		.specimen-figure-swatch {
+			display: grid;
+			min-height: 6rem;
+			place-items: center;
+			border: 1px solid var(--line);
+			background: color-mix(in srgb, var(--accent) 12%, var(--panel));
+			color: var(--accent);
+			font-family: var(--wordmark-font);
+		}
+
+		.specimen-marquee {
+			border-block: 1px solid var(--line);
+		}
+
+		@media (max-width: 600px) {
+			.showcase-header,
+			.showcase-main,
+			.showcase-footer {
+				padding-inline: 1rem;
+			}
+		}
+	</style>
+</head>
+<body>
+	<header class="showcase-header">
+		<div class="showcase-header-inner">
+			<h1>Institute for Iridescence</h1>
+			<nav>
+				<ul>
+					<li><a href="#themes">Themes</a></li>
+					<li><a href="#type">Type</a></li>
+					<li><a href="#fonts">Fonts</a></li>
+					<li><a href="#colors">Colors</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main class="showcase-main ">
+		<section id="themes">
+			<small>BASE THEME / STYLE REFERENCE</small>
+			<h2>Theme styling showcase</h2>
+			<p>Switch palettes to compare the four data themes. Font specimens and semantic examples below use the styles defined in <code>themes.css</code>.</p>
+			<div class="theme-options">
+				<button class="is-active" type="button" data-theme-option="clinical">Clinical</button>
+				<button type="button" data-theme-option="ethereal">Ethereal</button>
+				<button type="button" data-theme-option="archive">Archive</button>
+				<button type="button" data-theme-option="skin">Skin</button>
+			</div>
+			<p id="theme-status">Current theme: clinical</p>
+			<div id="colors" class="theme-palette">
+				<h5>THEME TOKENS / COLOR PROPERTIES</h5>
+				<h3>Color palette</h3>
+				<ul class="token-list">
+					<li><code>--white</code><span class="color-value"><code data-color-value="--white">#ffffff</code><span class="color-chip" style="background:var(--white)"></span></span></li>
+					<li><code>--black</code><span class="color-value"><code data-color-value="--black">#000000</code><span class="color-chip" style="background:var(--black)"></span></span></li>
+					<li><code>--paper</code><span class="color-value"><code data-color-value="--paper">#f2f2f2</code><span class="color-chip" style="background:var(--paper)"></span></span></li>
+					<li><code>--panel</code><span class="color-value"><code data-color-value="--panel">#fcfafa</code><span class="color-chip" style="background:var(--panel)"></span></span></li>
+					<li><code>--ink</code><span class="color-value"><code data-color-value="--ink">#4e4d59</code><span class="color-chip" style="background:var(--ink)"></span></span></li>
+					<li><code>--muted</code><span class="color-value"><code data-color-value="--muted">#6c6373</code><span class="color-chip" style="background:var(--muted)"></span></span></li>
+					<li><code>--accent</code><span class="color-value"><code data-color-value="--accent">#4e4d59</code><span class="color-chip" style="background:var(--accent)"></span></li>
+					<li><code>--line</code><span class="color-value"><code data-color-value="--line">#bfa5a3</code><span class="color-chip" style="background:var(--line)"></span></li>
+					<li><code>--hot</code><span class="color-value"><code data-color-value="--hot">#5f638f</code><span class="color-chip" style="background:var(--hot)"></span></li>
+					<li><code>--button-ink</code><span class="color-value"><code data-color-value="--button-ink">#f2f2f2</code><span class="color-chip" style="background:var(--button-ink)"></span></span></li>
+					<li><code>--button-panel</code><span class="color-value"><code data-color-value="--button-panel">#4e4d59</code><span class="color-chip" style="background:var(--button-panel)"></span></span></li>
+					<li><code>--button-border</code><span class="color-value"><code data-color-value="--button-border">#4e4d59</code><span class="color-chip" style="background:var(--button-border)"></span></span></li>
+				</ul>
+			</div>
+		</section>
+
+		<section id="type">
+			<small>Semantic Role Types / H1—H6</small>
+            <h1>H1 / Site title</h1>
+			<h2>H2 / Page title</h2>
+			<p>A page subtitle uses the paragraph immediately following a page heading.</p>
+			<h3>H3 / Section heading</h3>
+			<h4>H4 / Subsection</h4>
+			<h5>H5 / Minor heading</h5> <!--make this into section type -->
+			<h6>H6 / Metadata</h6>
+
+			<div class="sample-columns">
+				<div>
+					<h3>Navigation and actions</h3>
+					<nav>
+						<ul>
+							<li><a href="#colors">Research</a></li>
+							<li><a href="#fonts">Technology</a></li>
+							<li><a href="#themes">Contact</a></li>
+						</ul>
+					</nav>
+                    <aside>
+						<h5>INDEX / ON THIS PAGE</h5>
+						<ul>
+							<li><a href="#colors">Research</a></li>
+							<li><a href="#fonts">Technology</a></li>
+							<li><a href="#themes">Contact</a></li>
+						</ul>
+					</aside>
+					<p><button class="theme-action" type="button">Theme button</button></p>
+					<p><button class="glowing-button" type="button">GLOW BUTTON</button></p>
+				</div>
+				<div>
+					<h3>Reading elements</h3>
+                    <p>Body copy uses Hanken Grotesk with a generous line height.</p>
+			        <p><strong>Strong text</strong> / <b>bold text</b> / <em>emphasized text</em> / <i>italic text</i></p>
+			        <p><mark>Highlighted text</mark> / <del>struck-through text</del> / <span class="redacted" tabindex="0">REDACTED TEXT — HOVER OR FOCUS TO REVEAL</span></p>
+			        <p><a href="#fonts">A text link</a> / <abbr title="Cascading Style Sheets">CSS</abbr> / <cite>a citation</cite> / <q>a short quotation</q></p>
+
+					<blockquote>
+						<p><span class="terminal-prompt" tabindex="0">&gt;</span> <span class="terminal-output">Light, material, and life meet at the edge of a shifting surface.</span></p>
+					</blockquote>
+					<aside class="callout">
+						<h4>Callout</h4>
+						<p>Supporting information sits in a tinted panel with an accent edge.</p>
+					</aside>
+					<ul class="directory-tree">
+						<li>RESEARCH/
+							<ul>
+								<li>FIELD NOTES/
+									<ul>
+										<li>specimen-001.txt</li>
+										<li>specimen-002.txt</li>
+									</ul>
+								</li>
+								<li>TECHNOLOGY/
+									<ul>
+										<li>light-map.md</li>
+									</ul>
+								</li>
+							</ul>
+						</li>
+					</ul>
+					<ol>
+						<li>Ordered list item</li>
+						<li>Another list item</li>
+					</ol>
+					<dl>
+						<dt>Definition term</dt>
+						<dd>A readable, decorative definition description.</dd>
+					</dl>
+					<p>Inline code: <code>--accent</code>. Keyboard: <kbd>CTRL</kbd> + <kbd>K</kbd>. Output: <samp>READY</samp>.</p>
+					<pre><code>body {
+                                    color: var(--ink);
+                                    }
+                        </code>
+                    </pre>
+					<figure>
+						<div class="specimen-figure-swatch">LIGHT / MATERIAL</div>
+						<figcaption>FIGURE CAPTION / SPECIMEN 01</figcaption>
+					</figure>
+				</div>
+			</div>
+
+			<h3>Display treatments</h3>
+			<div class="specimen-marquee">
+				<marquee direction="left" scrollamount="8">INSTITUTE SIGNAL // <span>SOLARSKIN</span> //</marquee>
+			</div>
+		</section>
+
+		<section id="fonts">
+			<small>REGISTERED FONT FAMILIES / @FONT-FACE</small>
+			<h2>Fonts</h2>
+			<ul class="font-list">
+				<li><code>Hanken Grotesk / variable</code><span style="font-family:'Hanken Grotesk',sans-serif;font-weight:300">Light Aa 0123</span><br><span style="font-family:'Hanken Grotesk',sans-serif;font-weight:400">Regular Aa 0123</span><br><span style="font-family:'Hanken Grotesk',sans-serif;font-weight:900">Heavy Aa 0123</span><br><span style="font-family:'Hanken Grotesk',sans-serif;font-style:italic">Italic specimen</span></li>
+				<li><code>Bank Gothic Regular</code><span style="font-family:'Bank Gothic Regular',sans-serif">INSTITUTE 0123</span></li>
+				<li><code>Michroma</code><span style="font-family:'Michroma',sans-serif">LIGHT / MATTER</span></li>
+				<li><code>OCR A Extended</code><span style="font-family:'OCR A Extended',monospace">SIGNAL 012345</span></li>
+				<li><code>DotGothic16</code><span style="font-family:'DotGothic16',sans-serif">FIELD NOTE 01</span></li>
+				<li><code>Goozette</code><span style="font-family:'Goozette',serif">Iridescence</span></li>
+				<li><code>Fixedsys</code><span style="font-family:'Fixedsys',monospace">ARCHIVE_01</span></li>
+				<li><code>Redaction</code><span style="font-family:'Redaction',serif">WITHHELD TEXT</span></li>
+				<li><code>Redaction 10</code><span style="font-family:'Redaction 10',serif">PARTIAL SIGNAL</span></li>
+				<li><code>Redaction 35</code><span style="font-family:'Redaction 35',serif">SOLARSKIN</span></li>
+				<li><code>Redaction 70</code><span style="font-family:'Redaction 70',serif">DISCLOSURE</span></li>
+				<li><code>Times New Bastard / regular</code><span style="font-family:'Times New Bastard',serif">Material record</span></li>
+				<li><code>Times New Bastard / italic</code><span style="font-family:'Times New Bastard',serif;font-style:italic">Material record</span></li>
+				<li><code>Cormorant Garamond / variable</code><span style="font-family:'Cormorant Garamond',serif;font-weight:300">Light living archive</span><br><span style="font-family:'Cormorant Garamond',serif;font-weight:700">Bold living archive</span></li>
+				<li><code>Cormorant Garamond / italic</code><span style="font-family:'Cormorant Garamond',serif;font-style:italic">Italic living archive</span></li>
+				<li><code>Material Science / bold</code><span style="font-family:'Material Science',sans-serif;font-weight:700">FIELD / FORCE</span></li>
+				<li><code>Plantasia Stingray Light</code><span style="font-family:'Plantasia Stingray Light',serif;font-weight:300">PERIPHERY</span></li>
+				<li><code>Dematerialized</code><span style="font-family:'Dematerialized',sans-serif">OBJECT / NULL</span></li>
+				<li><code>Libre Barcode 128 Text</code><span style="font-family:'Libre Barcode 128 Text',sans-serif">1234567890</span></li>
+			</ul>
+		</section>
+
+
+	</main>
+
+	<footer class="showcase-footer">
+		<div>
+			<small>THE INSTITUTE FOR IRIDESCENCE / THEME SPECIMEN</small>
+			<h2>End of showcase</h2>
+		</div>
+	</footer>
+
+</body>
+</html>

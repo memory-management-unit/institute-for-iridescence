@@ -22,344 +22,7 @@
 /*--- █ ▄ █   █ ▄  ▀▀▀▄ ▄   █  ▄ █ ▄   █  ▄ █   █ ▄   █  ▄ █ ▀   ▄      █     ▄  ▀▀▀▄ ▄  ▀▀▀▄ ▄   */
 /*--- ▄   ▄   ▄   ▄▄▄▄▀     ▄    ▄     ▄    ▄▄▄▄▀     ▄     ▀▄▄▄         ▀▄▄▄   ▄▄▄▄▀   ▄▄▄▄▀     */
 /*------------------------------------------------------------------------------------------------*/
-/* - Fonts - Themes - Layout - Components */
 
-
-/*------------------------------------------------------------------------------------------------*/
-/*---    ,d8888b                                   -----------------------------------------------*/
-/*---    88P'                        d8P           -----------------------------------------------*/
-/*--- d888888P                    d888888P         -----------------------------------------------*/
-/*---   ?88'     d8888b   88bd88b   ?88'   .d888b, -----------------------------------------------*/
-/*---   88P     d8P' ?88  88P' ?8b  88P    ?8b,    -----------------------------------------------*/
-/*---  d88      88b  d88 d88   88P  88b      `?8b  -----------------------------------------------*/
-/*--- d88'      `?8888P'd88'   88b  `?8b  `?888P'  -----------------------------------------------*/
-/*------------------------------------------------------------------------------------------------*/
-
-/*--- Reading + UI ------------------------------------------------------------------------*/
-@font-face {
-  font-family: "Hanken Grotesk";
-  src: url("../assets/font/_sansserif/Hanken_Grotesk/HankenGrotesk-VariableFont_wght.ttf") format("truetype");
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Hanken Grotesk";
-  src: url("../assets/font/_sansserif/Hanken_Grotesk/HankenGrotesk-Italic-VariableFont_wght.ttf") format("truetype");
-  font-style: italic;
-  font-weight: 100 900;
-  font-display: swap;
-}
-
-/* Technical Display */
-
-@font-face {
-  font-family: "Bank Gothic Regular";
-  src: url("../assets/font/Bank-Gothic-Regular.ttf") format("truetype");
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Michroma";
-  src: url("../assets/font/Michroma-Regular.ttf") format("truetype");
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "OCR A Extended";
-  src: url("../assets/font/OCRAEXT.TTF") format("truetype");
-  font-display: swap;
-}
-
-/*--- Pixel / Wayfinding ------------------------------------------------------------------------*/
-@font-face {
-  font-family: "DotGothic16";
-  src: url("../assets/font/_pixellated/DotGothic16-Regular.ttf") format("truetype");
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Goozette";
-  src: url("../assets/font/_pixellated/Goozette/Goozette.otf") format("opentype");
-  font-display: swap;
-}
-
-@font-face {
-    font-family: "Fixedsys";
-    src: url("../assets/font/Fixedsys.ttf") format("truetype");
-    font-display: swap;
-}
-
-/*--- Censor + Signal Loss ------------------------------------------------------------------------*/
-@font-face {
-  font-family: "Redaction";
-  src: url("../assets/font/_pixellated/redaction/webfonts/Redaction-Regular.woff2") format("woff2");
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Redaction 10";
-  src: url("../assets/font/_pixellated/redaction/webfonts/Redaction_10-Regular.woff2") format("woff2");
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Redaction 35";
-  src: url("../assets/font/_pixellated/redaction/webfonts/Redaction_35-Regular.woff2") format("woff2");
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Redaction 70";
-  src: url("../assets/font/_pixellated/redaction/webfonts/Redaction_70-Regular.woff2") format("woff2");
-  font-display: swap;
-}
-
-/*--- Editorial + Typography ------------------------------------------------------------------------*/
-
-@font-face {
-  font-family: "Times New Bastard";
-  font-style: normal;
-  src: url("../assets/font/_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-RegularWeb.woff2") format("woff2");
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Times New Bastard";
-  src: url("../assets/font/_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-ItalicWeb.woff2") format("woff2");
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Cormorant Garamond";
-  src: url("../assets/font/_serif/Cormorant_Garamond/CormorantGaramond-VariableFont_wght.ttf") format("truetype");
-  font-style: normal;
-  font-weight: 300 700;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Cormorant Garamond";
-  src: url("../assets/font/_serif/Cormorant_Garamond/CormorantGaramond-Italic-VariableFont_wght.ttf") format("truetype");
-  font-style: italic;
-  font-weight: 300 700;
-  font-display: swap;
-}
-
-/*--- Instrument / Display ------------------------------------------------------------------------*/
-
-@font-face {
-  font-family: "Material Science";
-  src: url("../assets/font/_bold/material_science/MATERIAL%20SCIENCE-Bold.otf") format("opentype");
-  font-weight: 700;
-  font-display: swap;
-}
-
-/*--- Mythic / Spiritual / Esoteric / Experimental ------------------------------------------------------------------------*/
-
-@font-face {
-  font-family: "Plantasia Stingray Light";
-  src: url("../assets/font/_experimental/PlantasiaStingray-Light.otf") format("opentype");
-  font-weight: 300;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Dematerialized";
-  src: url("../assets/font/_experimental/dematerialized.otf") format("opentype");
-  font-display: swap;
-}
-
-/*--- Barcode Font ------------------------------------------------------------------------*/
-@font-face {
-  font-family: "Libre Barcode 128 Text";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(https://fonts.gstatic.com/s/librebarcode128text/v9/HI_KiYsKILxRpg3hIP6s9w.woff2) format("woff2");
-}
-
-
-/*------------------------------------------------------------------------------------------*/
-/*---          d8b                                           -------------------------------*/
-/*---    d8P   ?88                                           -------------------------------*/
-/*--- d888888P  88b                                          -------------------------------*/
-/*---   ?88'    888888b  d8888b  88bd8b,d88b  d8888b .d888b, -------------------------------*/
-/*---   88P     88P `?8bd8b_,dP  88P'`?8P'?8bd8b_,dP ?8b,    -------------------------------*/
-/*---   88b    d88   88P88b     d88  d88  88P88b       `?8b  -------------------------------*/
-/*---   `?8b  d88'   88b`?888P'd88' d88'  88b`?888P'`?888P'  -------------------------------*/
-/*------------------------------------------------------------------------------------------*/
-
-/*--- COLOUR PROPERTIES ------------------------------------------------------------------- */
-
-@property --white {
-    syntax: "<color>";
-    inherits: true;
-    initial-value: #ffffff;
-}
-
-@property --black {
-    syntax: "<color>";
-    inherits: true;
-    initial-value: #000000;
-}
-
-@property --paper {
-    syntax: "<color>";
-    inherits: true;
-    initial-value: #f2f2f2;
-}
-
-@property --panel {
-    syntax: "<color>";
-    inherits: true;
-    initial-value: #fcfafa;
-}
-
-@property --ink {
-    syntax: "<color>";
-    inherits: true;
-    initial-value: #4e4d59;
-}
-
-@property --muted {
-    syntax: "<color>";
-    inherits: true;
-    initial-value: #6c6373;
-}
-
-@property --accent {
-    syntax: "<color>";
-    inherits: true;
-    initial-value: #4e4d59;
-}
-
-@property --line {
-    syntax: "<color>";
-    inherits: true;
-    initial-value: #bfa5a3;
-}
-
-@property --hot {
-    syntax: "<color>";
-    inherits: true;
-    initial-value: #5f638f;
-}
-
-@property --button-ink {
-    syntax: "<color>";
-    inherits: true;
-    initial-value: #f2f2f2;
-}
-
-@property --button-panel {
-    syntax: "<color>";
-    inherits: true;
-    initial-value: #4e4d59;
-}
-
-@property --button-border {
-    syntax: "<color>";
-    inherits: true;
-    initial-value: #4e4d59;
-}
-
-/*--- ROOT ------------------------------------------------------------------- */
-
-:root {
-	--site-padding: 40px;
-	--panel-padding: 60px;
-
-	--body-font: "Hanken Grotesk";
-    --wordmark-font: Michroma,  "Bank Gothic Regular";
-    --subtitle-font: "Redaction 35";
-    --portal-font: "DotGothic16";
-    --page-main-font: ;
-    --page-header-font: ;
-
-    transition:
-        --white 3s linear,
-        --black 3s linear,
-        --paper 3s linear,
-        --panel 3s linear,
-        --ink 3s linear,
-        --muted 3s linear,
-        --accent 3s linear,
-        --line 3s linear,
-        --hot 3s linear,
-        --button-ink 3s linear,
-        --button-panel 3s linear,
-        --button-border 3s linear;
-}
-
-/*--- DATA THEMES ------------------------------------------------------------------- */
-
-[data-theme="clinical"] {
-    --white: #ffffff;
-    --black: #000000;
-    --paper: #f2f2f2;
-    --panel: #fcfafa;
-    --ink: #4e4d59;
-    --muted: #6c6373;
-    --accent: #4e4d59;
-    --line: #bfa5a3;
-    --hot: #5f638f;
-    --button-ink: #f2f2f2;
-    --button-panel: #4e4d59;
-    --button-border: #4e4d59;
-		--footer-text-shadow:
-			-1px 1px 1.5px var(--muted),
-        	1px -1px 1.5px var(--paper);
-}
-
-[data-theme="ethereal"] {
-    --white: #ffffff;
-    --black: #000000;
-    --paper: #fffdfa;
-    --panel: #eedbbd;
-    --ink: #352d3d;
-    --muted: #64566a;
-    --accent: #825461;
-    --line: #d8b7af;
-    --hot: #536a82;
-    --button-ink: #ffffff;
-    --button-panel: #825461;
-    --button-border: #825461;
-    color-scheme: light;
-}
-
-[data-theme="archive"] {
-    --white: #ffffff;
-    --black: #000000;
-    --paper: #f2ece7;
-    --panel: #fbf7f1;
-    --ink: #3f3935;
-    --muted: #6c6373;
-    --accent: #5e7312;
-    --line: #bfa5a3;
-    --hot: #82515e;
-    --button-ink: #ffffff;
-    --button-panel: #5e7312;
-    --button-border: #5e7312;
-}
-
-[data-theme="skin"] {
-    --white: #ffffff;
-    --black: #000000;
-    --paper: #e6ccb1;
-    --panel: #f5e9df;
-    --ink: #3f302b;
-    --muted: #6b554c;
-    --accent: #66503e;
-    --line: #d8b7a7;
-    --hot: #58567f;
-    --button-ink: #ffffff;
-    --button-panel: #66503e;
-    --button-border: #66503e;
-    color-scheme: light;
-}
 
 /*------------------------------------------------------------------------------------------*/
 /*---  d8b                                               -----------------------------------*/
@@ -375,91 +38,40 @@
 /*------------------------------------------------------------------------------------------*/
 
 
-/*--- BASE PAGE + BACKGROUND ---------------------------------------------------------- */
-
-body {
-	margin: 0;
-	padding: 0;
-    color: var(--ink);
-	font-family: var(--body-font);
-	/* font-style: normal; */
-	/* font-weight: normal; */
-	font-size: 1rem;
-	/* text-align: left; */
-    background-image: 
-		linear-gradient(to top, var(--paper),var(--line),var(--paper)),
-		url(../assets/img/carlos-vega-CuOLJFf-gfs-unsplash.jpg);
-    background-size: 150%;
-	background-blend-mode:hard-light;
-    opacity: 1;
-    transform: scale(1);
-    transform-origin: center top;
-    transition: opacity 5s ease, transform 5s ease;
-}
-
-/* body::after{
-	content: "";
-	position: fixed;
-	inset: 0;
-	z-index: -1;
-	pointer-events: none;
-	background-image: url(../assets/svg/LIGHT.svg);
-	background-size: 110%;
-	background-position-x: -185px;
-	background-position-y: 18px;
-	background-repeat: repeat;
-
-} */
+/*--- ARRIVAL TRANSITION ---------------------------------------------------------- */
 
 html.audio-pending body {
     opacity: 0;
     transform: scale(0.5);
 }
 
-header,
-main,
-footer {
-	padding: var(--site-padding);
-	/* width: auto; */
-	/* height: auto; */
-}
-
-main {
-	padding-top: 0;
-	padding-bottom: 0;
-}
-
-a {
-    text-decoration: none;
-    color: var(--accent);
-}
-
-a:hover {
-    color: var(--hot);
-}
 
 /*--- PANELS + BUTTONs ------------------------------------------------------ */
 
-.panel,
-button {
+.panel {
 	position: relative;
-	/* cursor: pointer; */
-	border: none;
 	border-radius: 30px;
 	border-bottom-left-radius: 100px;
 	border-top-right-radius: 100px;
-	outline: 1px dotted var(--line);
-	outline-offset: -15px;
 	background: transparent;
-	box-shadow: 
-		inset -3px -3px 5px var(--accent), 
-		inset 3px 3px 5px #fff, 
-		inset -3px -3px 5px var(--line), 
-		inset 3px 3px 5px #ffffff;
-	/* letter-spacing: 2px; */
 	padding: calc(var(--panel-padding) * 0.5) var(--panel-padding);
 	background-image: linear-gradient(to right, var(--paper),transparent, transparent, transparent);
 
+}
+
+.panel::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+	border-radius: inherit;
+	outline: 1px dotted var(--line);
+	outline-offset: -15px;
+	box-shadow:
+		inset -3px -3px 5px var(--accent),
+		inset 3px 3px 5px #fff,
+		inset -3px -3px 5px var(--line),
+		inset 3px 3px 5px #ffffff;
 }
 
 /* .panel:hover,
@@ -486,67 +98,69 @@ button:hover {
 
 /*--- SITE HEADER ------------------------------------------------------------------------- */
 
-.site-header {
+header {
     display: flex;
     justify-content: space-between;
 	align-items: flex-start;
 	gap: 150px;
-    font-family: var(--body-font);
-    font-size: 0.8rem;
-    text-transform: uppercase;
     border-bottom: 1px solid var(--line);
-    letter-spacing: 0.1rem;
 	margin-inline: var(--site-padding);
 	margin-top: var(--site-padding);
     padding: calc(var(--panel-padding) * 0.5) var(--panel-padding);
-    background-image: linear-gradient(110deg, var(--panel), transparent 78%);
+    /* background-image: linear-gradient(110deg, var(--panel), transparent 78%); */
 }
-.wordmark {
-    font-family: "Michroma", sans-serif;
-    font-size: 0.85rem;
-    font-weight: 700;
-    line-height: 1.6;
-    margin: 0;
+
+header > h1 {
 	flex-basis: 50%;
 }
 
 /* --- NAVIGATION BAR  -------------------------------------------------------------------------*/
 
-.navbar ul {
-    margin: 0;
+header {
     display: flex;
-	flex-wrap: wrap;
-	justify-content: flex-end;
-	align-items: center;
-	gap: 10px;
-    list-style: none;
-    padding-inline-start: 0;
-    text-transform: uppercase;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
 }
 
-.navbar a {
-	display: inline-block;
-	padding: 0.4rem 0;
+header > h1 {
+    flex: 1 1 50%;
+    margin: 0;
+}
+
+header > nav {
+    flex: 1 1 50%;
+    min-width: 0;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+}
+
+nav a {
+	display: block;
 	border-bottom: 1px solid transparent;
+	line-height: 1.5;
 	transition: color 180ms ease, border-color 180ms ease;
 }
 
-.navbar a:hover {
+nav a:hover {
 	border-color: var(--hot);
 }
 
-.navbar a:focus-visible,
-.theme-switch:focus-visible {
+nav ul li a:focus-visible {
 	outline: 2px solid var(--hot);
 	outline-offset: 4px;
 }
 
-/* .theme-switch {
-    color: var(--button-ink);
-    background-color: var(--button-panel);
-    border: 1px solid var(--button-border);
-    cursor: pointer;
-} */
+
+nav ul > li::marker {
+	content: none;
+}
 
 /*--- MARQUEE ------------------------------------------------------------------- */
 
@@ -569,68 +183,77 @@ button:hover {
   transition-delay: 0s;
 }
 
-.site-marquee {
+marquee {
   min-height: 0;
   overflow: hidden;
   margin: 0;
-  font-family: "Michroma", sans-serif;
-  font-size: 8rem;
 }
 
-.site-marquee-accent {
-  font-family: "Plantasia Stingray Light", serif;
-  font-weight: 300;
+/*--- MAIN PAGE ------------------------------------------------------------------- */
+
+main {
+	padding-top: 0; /*keep!!!*/
 }
+
+/*--- IMAGE PANEL ------------------------------------------------------------------- */
 
 .image-panel {
-	height: clamp(20rem, 40vw, 36rem);
-	padding: 0;
-	cursor: default;
-	border-radius: 30px;
-	border-top-left-radius: 100px;
-	border-bottom-right-radius: 100px;
-	background-color: var(--panel);
-	background-image: url("../assets/img/cells.jpeg");
-	background-position: center;
-	background-repeat: no-repeat;
-	background-size: cover;
-}
+	position: relative;
+	isolation: isolate;
+	overflow: hidden;
 
-.image-panel--info {
+	min-height: clamp(20rem, 30vw, 30rem);
+	height: auto;
+
+	/* height: clamp(20rem, 40vw, 36rem); */
+	padding: var(--panel-padding);
 	display: flex;
-	align-items: center;
+	align-items:flex-start;
 	justify-content: flex-end;
-	padding-inline: var(--panel-padding);
-  background-image:
-    radial-gradient(
-      ellipse at 80% 18%,
-      color-mix(in srgb, var(--white) 35%, transparent),
-      transparent 80%
-    ),
-    linear-gradient(
-      110deg,
-      transparent 10%,
-      color-mix(in srgb, var(--paper) 32%, transparent) 100%
-    ),
-    url("../assets/img/carlos-vega-CuOLJFf-gfs-unsplash.jpg");
+	text-align: right;
+
 }
 
-.image-panel--info .page-info {
+.image-panel::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+	background: linear-gradient(
+		to right,
+		transparent 40%,
+		color-mix(in srgb, var(--panel) 50%, transparent) 100%
+	);
+	mix-blend-mode: screen;
+}
+
+.image-panel img {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	z-index: -1;
+	pointer-events: none;
+}
+
+.image-panel .page-info {
 	flex: 0 1 50%;
 	min-width: 0;
-	text-align: right;
+	z-index: 1;
 }
 
-.image-panel--info .page-title::after {
+.image-panel .page-info > h2::after {
 	margin-left: auto;
+	margin-bottom: 1rem;
 }
 
-.image-panel--info .page-subtitle {
+.image-panel .page-info > h2 + p {
 	margin-left: auto;
+	margin-bottom: 1rem;
 }
 
 /*--- PAGE HEADER ------------------------------------------------------------ */
-
 .page-header {
     isolation: isolate;
     display: flex;
@@ -641,6 +264,7 @@ button:hover {
 	row-gap: 20%;
     padding-top: calc(var(--panel-padding) * 0.5);
 	padding-bottom: calc(var(--panel-padding) * 0.5);
+	margin: 0;
 	
 }
 
@@ -648,25 +272,7 @@ button:hover {
 	flex-basis: 50%;
 }
 
-.page-path{
-    font-family: var(--portal-font);
-    font-size: 0.7rem;
-    color: var(--muted);
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-}
-.page-path::before {
-	content: "LOCATION / ";
-	color: var(--accent);
-}
-.page-title{
-    font-family: var(--wordmark-font);
-    font-size: 3.2rem;
-    font-weight: 400;
-    letter-spacing: -0.05em;
-    line-height: 1.15;
-}
-.page-title::after {
+main .page-info > h2::after {
 	content: "";
 	display: block;
 	width: 4rem;
@@ -674,12 +280,8 @@ button:hover {
 	border-top: 2px solid var(--accent);
 }
 
-.page-subtitle{
-    font-family: var(--subtitle-font);
-    font-size: 2.5rem;
-    font-style: normal;
+main .page-info > h2 + p {
 	max-width: 42ch;
-	color: var(--muted);
 }
 
 /* flexbox 2 */
@@ -690,33 +292,19 @@ button:hover {
     margin-left: 10%;
 }
 
-.page-sidebar-label {
+aside > small {
 	display: block;
 	padding-bottom: 0.75rem;
 	border-bottom: 1px solid var(--line);
-	color: var(--muted);
-	font-family: var(--portal-font);
-	font-size: 0.7rem;
-	letter-spacing: 0.1em;
-	text-transform: uppercase;
-}
-
-.page-sidebar-label::before {
-	content: "INDEX / ";
-	color: var(--accent);
 }
 
 .page-sidebar-links {
 	margin: 0;
-	font-family: var(--body-font);
-	font-size: 0.9rem;
     list-style: none;
 	padding: 0;
-	counter-reset: sidebar-entry;
 }
 
 .page-sidebar-links li {
-	counter-increment: sidebar-entry;
 	border-bottom: 1px solid var(--line);
 }
 
@@ -726,13 +314,6 @@ button:hover {
 	gap: 0.75rem;
 	padding: 0.7rem 0;
 	transition: color 180ms ease, padding-left 180ms ease;
-}
-
-.page-sidebar-links a::before {
-	content: counter(sidebar-entry, decimal-leading-zero);
-	color: var(--accent);
-	font-family: var(--portal-font);
-	font-size: 0.65rem;
 }
 
 .page-sidebar-links a:hover {
@@ -753,7 +334,6 @@ button:hover {
 	justify-content:flex-start;
 	align-items: flex-start;
 	flex-direction: row;
-	counter-reset: page-section;
 }
 
 .page-section {
@@ -767,7 +347,6 @@ button:hover {
 	padding-bottom: calc(var(--panel-padding) * 1.5) ;
 	border: 1px solid var(--line);
 	background: linear-gradient(145deg, var(--panel), transparent 82%);
-	counter-increment: page-section;
 	border-bottom-right-radius: 100px;
 }
 
@@ -788,12 +367,7 @@ button:hover {
 	aspect-ratio: 1 / 1;
 	padding: 0;
 	overflow: hidden;
-	counter-increment: none;
 	cursor: default;
-}
-
-.page-section.page-section-img::before {
-	content: none;
 }
 
 .page-section-img img {
@@ -840,34 +414,20 @@ button:hover {
 	max-width: 42ch;
 }
 
-.page-section::before {
-	content: "FIELD NOTE / " counter(page-section, decimal-leading-zero);
+.page-section small {
+	display: block;
 	padding-bottom: 0.65rem;
 	border-bottom: 1px solid var(--line);
-	color: var(--muted);
-	font-family: var(--portal-font);
-	font-size: 0.7rem;
-	letter-spacing: 0.1em;
-	text-transform: uppercase;
 }
 
-.page-section h2 {
+.page-section h3 {
 	display: flex;
 	align-items: baseline;
 	margin: 0;
-	font-family: "Michroma", sans-serif;
-	font-size: 1.2rem;
-	font-weight: 400;
-	letter-spacing: 0.04em;
-	text-transform: uppercase;
 }
 
 .page-section p {
 	margin: 0;
-	color: var(--ink);
-	font-size: 1.05rem;
-	line-height: 1.8;
-	letter-spacing: normal;
 }
 
 .image-wrapper {
@@ -920,11 +480,6 @@ button:hover {
 	justify-content: space-between;
 	align-items: flex-start;
 	gap: 150px;
-	font-family: var(--body-font);
-	font-size: 0.8rem;
-	font-weight: 400;
-	text-transform: uppercase;
-	letter-spacing: 0.1rem;
 }
 
 .footer-left,
@@ -934,34 +489,17 @@ button:hover {
 
 }
 
-.footer-left::before,
-.footer-right::before {
+.footer-left > small,
+.footer-right > small {
 	display: block;
 	margin-bottom: 1.25rem;
 	padding-bottom: 0.65rem;
 	border-bottom: 1px solid var(--line);
-	color: var(--muted);
-	font-family: var(--portal-font);
-	font-size: 0.65rem;
-	letter-spacing: 0.1em;
 }
 
-.footer-left::before {
-	content: "INSTITUTE / 01";
-}
-
-.footer-right::before {
-	content: "COMMUNICATION / 02";
-}
-
-.footer-right {
-	text-align: right;
-}
-
-.footer-content h3 {
+.footer-content h2,
+.footer-left > p {
 	margin: 0;
-	color: inherit;
-	font: inherit;
 }
 
 .footer-content a {

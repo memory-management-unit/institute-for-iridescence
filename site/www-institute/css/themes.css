@@ -1,0 +1,1062 @@
+/*----------------------------------------------------------------------------------------------- */
+/*---         ,            __ \/ __
+/*---     /\^/`\          /o \{}/ o\   https://iridescence.institute
+/*---    | \/   |         \   ()   /     Hailey Guzik
+/*---    | |    |          `> /\ <`   ,,,     2026-ongoing
+/*---    \ \    /  @@@@    (o/\/\o)  {{{}}                 _ _
+/*---     '\\//'  @@()@@  _ )    (    ~Y~       @@@@     _{ ' }_
+/*---       ||     @@@@ _(_)_   wWWWw .oOOo.   @@()@@   { `.!.` }
+/*---       ||     ,/  (_)@(_)  (___) OO()OO    @@@@  _ ',_/Y\_,'
+/*---       ||  ,\ | /)  (_)\     Y   'OOOO',,,(\|/ _(_)_ {_,_}
+/*---   |\  ||  |\\|// vVVVv`|/@@@@    _ \/{{}}}\| (_)@(_)  |  ,,,
+/*---   | | ||  | |;,,,(___) |@@()@@ _(_)_| ~Y~ wWWWw(_)\ (\| {{{}}
+/*---   | | || / / {{}}} Y  \| @@@@ (_)#(_) \|  (___)   |  \| /~Y~
+/*---    \ \||/ /\\|~Y~ \|/  | \ \/  /(_) |/ |/   Y    \|/  |//\|/
+/*---jgs\ `\\//`,.\|/|//.|/\\|/\\|,\|/ //\|/\|.\\\| // \|\\ |/,\|/
+/*---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ */
+/*----------------------------------------------------------------------------------------------- */
+
+
+/*------------------------------------------------------------------------------------------------*/
+/*--- ▀   ▀▀▀▄    ▄▀▀▀▀   ▀▀▀▀▀  ▀   ▀▀▀▀▀  ▀   ▀   ▀▀▀▀▀  ▀▀▀▀▀        ▀▀▀▀▀   ▄▀▀▀▀   ▄▀▀▀▀     */
+/*--- █ ▄ █   █ ▄  ▀▀▀▄ ▄   █  ▄ █ ▄   █  ▄ █   █ ▄   █  ▄ █ ▀   ▄      █     ▄  ▀▀▀▄ ▄  ▀▀▀▄ ▄   */
+/*--- ▄   ▄   ▄   ▄▄▄▄▀     ▄    ▄     ▄    ▄▄▄▄▀     ▄     ▀▄▄▄         ▀▄▄▄   ▄▄▄▄▀   ▄▄▄▄▀     */
+/*------------------------------------------------------------------------------------------------*/
+/* - Fonts - Themes - Layout - Components */
+
+
+/*------------------------------------------------------------------------------------------------*/
+/*---    ,d8888b                                   -----------------------------------------------*/
+/*---    88P'                        d8P           -----------------------------------------------*/
+/*--- d888888P                    d888888P         -----------------------------------------------*/
+/*---   ?88'     d8888b   88bd88b   ?88'   .d888b, -----------------------------------------------*/
+/*---   88P     d8P' ?88  88P' ?8b  88P    ?8b,    -----------------------------------------------*/
+/*---  d88      88b  d88 d88   88P  88b      `?8b  -----------------------------------------------*/
+/*--- d88'      `?8888P'd88'   88b  `?8b  `?888P'  -----------------------------------------------*/
+/*------------------------------------------------------------------------------------------------*/
+
+/*--- Reading + UI ------------------------------------------------------------------------*/
+@font-face {
+  font-family: "Hanken Grotesk";
+  src: url("../assets/font/_sansserif/Hanken_Grotesk/HankenGrotesk-VariableFont_wght.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Hanken Grotesk";
+  src: url("../assets/font/_sansserif/Hanken_Grotesk/HankenGrotesk-Italic-VariableFont_wght.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* Technical Display */
+
+@font-face {
+  font-family: "Bank Gothic Regular";
+  src: url("../assets/font/Bank-Gothic-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Michroma";
+  src: url("../assets/font/Michroma-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "OCR A Extended";
+  src: url("../assets/font/OCRAEXT.TTF") format("truetype");
+  font-display: swap;
+}
+
+/*--- Pixel / Wayfinding ------------------------------------------------------------------------*/
+@font-face {
+  font-family: "DotGothic16";
+  src: url("../assets/font/_pixellated/DotGothic16-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Goozette";
+  src: url("../assets/font/_pixellated/Goozette/Goozette.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+	font-family: "Fixedsys";
+	src: url("../assets/font/Fixedsys.ttf") format("truetype");
+	font-display: swap;
+}
+
+/*--- Censor + Signal Loss ------------------------------------------------------------------------*/
+@font-face {
+  font-family: "Redaction";
+  src: url("../assets/font/_pixellated/redaction/webfonts/Redaction-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Redaction 10";
+  src: url("../assets/font/_pixellated/redaction/webfonts/Redaction_10-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Redaction 35";
+  src: url("../assets/font/_pixellated/redaction/webfonts/Redaction_35-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Redaction 70";
+  src: url("../assets/font/_pixellated/redaction/webfonts/Redaction_70-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+/*--- Editorial + Typography ------------------------------------------------------------------------*/
+
+@font-face {
+  font-family: "Times New Bastard";
+  font-style: normal;
+  src: url("../assets/font/_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-RegularWeb.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Times New Bastard";
+  src: url("../assets/font/_serif/TimesNewBastardv1.0/Web/WOFF2/TimesNewBastard-ItalicWeb.woff2") format("woff2");
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../assets/font/_serif/Cormorant_Garamond/CormorantGaramond-VariableFont_wght.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../assets/font/_serif/Cormorant_Garamond/CormorantGaramond-Italic-VariableFont_wght.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+/*--- Instrument / Display ------------------------------------------------------------------------*/
+
+@font-face {
+  font-family: "Material Science";
+  src: url("../assets/font/_bold/material_science/MATERIAL%20SCIENCE-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/*--- Mythic / Spiritual / Esoteric / Experimental ------------------------------------------------------------------------*/
+
+@font-face {
+  font-family: "Plantasia Stingray Light";
+  src: url("../assets/font/_experimental/PlantasiaStingray-Light.otf") format("opentype");
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dematerialized";
+  src: url("../assets/font/_experimental/dematerialized.otf") format("opentype");
+  font-display: swap;
+}
+
+/*--- Barcode Font ------------------------------------------------------------------------*/
+@font-face {
+  font-family: "Libre Barcode 128 Text";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/librebarcode128text/v9/HI_KiYsKILxRpg3hIP6s9w.woff2) format("woff2");
+}
+
+
+/*------------------------------------------------------------------------------------------*/
+/*---          d8b                                           -------------------------------*/
+/*---    d8P   ?88                                           -------------------------------*/
+/*--- d888888P  88b                                          -------------------------------*/
+/*---   ?88'    888888b  d8888b  88bd8b,d88b  d8888b .d888b, -------------------------------*/
+/*---   88P     88P `?8bd8b_,dP  88P'`?8P'?8bd8b_,dP ?8b,    -------------------------------*/
+/*---   88b    d88   88P88b     d88  d88  88P88b       `?8b  -------------------------------*/
+/*---   `?8b  d88'   88b`?888P'd88' d88'  88b`?888P'`?888P'  -------------------------------*/
+/*------------------------------------------------------------------------------------------*/
+
+/*--- COLOUR PROPERTIES ------------------------------------------------------------------- */
+
+@property --white {
+	syntax: "<color>";
+	inherits: true;
+	initial-value: #ffffff;
+}
+
+@property --black {
+	syntax: "<color>";
+	inherits: true;
+	initial-value: #000000;
+}
+
+@property --paper {
+	syntax: "<color>";
+	inherits: true;
+	initial-value: #f2f2f2;
+}
+
+@property --panel {
+	syntax: "<color>";
+	inherits: true;
+	initial-value: #fcfafa;
+}
+
+@property --ink {
+	syntax: "<color>";
+	inherits: true;
+	initial-value: #4e4d59;
+}
+
+@property --muted {
+	syntax: "<color>";
+	inherits: true;
+	initial-value: #6c6373;
+}
+
+@property --accent {
+	syntax: "<color>";
+	inherits: true;
+	initial-value: #4e4d59;
+}
+
+@property --line {
+	syntax: "<color>";
+	inherits: true;
+	initial-value: #bfa5a3;
+}
+
+@property --hot {
+	syntax: "<color>";
+	inherits: true;
+	initial-value: #5f638f;
+}
+
+@property --button-ink {
+	syntax: "<color>";
+	inherits: true;
+	initial-value: #f2f2f2;
+}
+
+@property --button-panel {
+	syntax: "<color>";
+	inherits: true;
+	initial-value: #4e4d59;
+}
+
+@property --button-border {
+	syntax: "<color>";
+	inherits: true;
+	initial-value: #4e4d59;
+}
+
+/*--- ROOT ------------------------------------------------------------------- */
+
+:root {
+	--site-padding: 40px;
+	--panel-padding: 60px;
+	--body-font: "Hanken Grotesk";
+	--wordmark-font: Michroma,  "Bank Gothic Regular";
+	--subtitle-font: "Redaction 35";
+	--portal-font: "DotGothic16";
+
+	transition:
+		--paper 3s linear,
+		--panel 3s linear,
+		--ink 3s linear,
+		--muted 3s linear,
+		--accent 3s linear,
+		--line 3s linear,
+		--hot 3s linear,
+		--button-ink 3s linear,
+		--button-panel 3s linear,
+		--button-border 3s linear;
+}
+
+/*--- DATA THEMES ------------------------------------------------------------------- */
+
+[data-theme="clinical"] {
+	--paper: #f2f2f2;
+	--panel: #fcfafa;
+	--ink: #4e4d59;
+	--muted: #6c6373;
+	--accent: #4e4d59;
+	--line: #bfa5a3;
+	--hot: #5f638f;
+	--button-ink: #f2f2f2;
+	--button-panel: #4e4d59;
+	--button-border: #4e4d59;
+}
+
+[data-theme="ethereal"] {
+	--paper: #fffdfa;
+	--panel: #eedbbd;
+	--ink: #352d3d;
+	--muted: #64566a;
+	--accent: #825461;
+	--line: #d8b7af;
+	--hot: #536a82;
+	--button-ink: #ffffff;
+	--button-panel: #825461;
+	--button-border: #825461;
+	color-scheme: light;
+}
+
+[data-theme="archive"] {
+	--paper: #f2ece7;
+	--panel: #fbf7f1;
+	--ink: #3f3935;
+	--muted: #6c6373;
+	--accent: #5e7312;
+	--line: #bfa5a3;
+	--hot: #82515e;
+	--button-ink: #ffffff;
+	--button-panel: #5e7312;
+	--button-border: #5e7312;
+}
+
+[data-theme="skin"] {
+	--paper: #e6ccb1;
+	--panel: #f5e9df;
+	--ink: #3f302b;
+	--muted: #6b554c;
+	--accent: #66503e;
+	--line: #d8b7a7;
+	--hot: #58567f;
+	--button-ink: #ffffff;
+	--button-panel: #66503e;
+	--button-border: #66503e;
+	color-scheme: light;
+}
+
+/*------------------------------------------------------------------------------------------*/
+/*---  d8b                                               -----------------------------------*/
+/*---  88P                                         d8P   -----------------------------------*/
+/*--- d88                                       d888888P -----------------------------------*/
+/*--- 888   d888b8b  ?88   d8P  d8888b ?88   d8P  ?88'   -----------------------------------*/
+/*--- ?88  d8P' ?88  d88   88  d8P' ?88d88   88   88P    -----------------------------------*/
+/*---  88b 88b  ,88b ?8(  d88  88b  d88?8(  d88   88b    -----------------------------------*/
+/*---   88b`?88P'`88b`?88P'?8b `?8888P'`?88P'?8b  `?8b   -----------------------------------*/
+/*---                       )88                          -----------------------------------*/
+/*---                      ,d8P                          -----------------------------------*/
+/*---                   `?888P'                          -----------------------------------*/
+/*------------------------------------------------------------------------------------------*/
+
+
+/*--- BASE PAGE + BACKGROUND ---------------------------------------------------------- */
+
+body {
+	margin: 0;
+	padding: 0;
+	color: var(--ink);
+	font-family: var(--body-font);
+	font-size: 1rem;
+	background-image:
+		linear-gradient(to top, var(--paper),var(--line),var(--paper)),
+		url(../assets/img/carlos-vega-CuOLJFf-gfs-unsplash.jpg);
+	background-size: 150%;
+	background-blend-mode:hard-light;
+	opacity: 1;
+	transform: scale(1);
+	transform-origin: center top;
+	transition: opacity 5s ease, transform 5s ease;
+	/* cursor: crosshair; */
+}
+
+header,
+main,
+footer {
+	padding: var(--site-padding);
+}
+
+h1 {
+	font-family: var(--wordmark-font);
+	font-size: 1rem;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	line-height: 1.2;
+	text-transform: uppercase;
+}
+
+h2 {
+	font-family: var(--wordmark-font);
+	font-size: 3.2rem;
+	font-weight: 400;
+	letter-spacing: -0.05em;
+	line-height: 1.15;
+	margin-top: 1rem;
+}
+
+h3 {
+	font-family: "Michroma", sans-serif;
+	font-size: 1.2rem;
+	font-weight: 400;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+h4 {
+	/* subsection */
+	font-family: "Goozette";
+
+}
+
+h5 {
+	font-family: var(--portal-font);
+	font-size: 0.7rem;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: var(--muted);
+
+}
+
+h6 {
+	font-family: "Fixedsys";
+	font-weight: normal;
+	text-transform: lowercase;
+	font-size: 1rem;
+	border-top: 0.5px solid var(--line);
+	padding-top: 1rem;
+}
+
+ul,
+ol {
+	margin-block: 1em;
+	padding-inline-start: 1.5em;
+}
+
+li {
+	padding-inline-start: 0.25em;
+	line-height: 1.6;
+}
+
+li + li {
+	margin-block-start: 0.25em;
+}
+
+ul > li::marker {
+	content: "// ";
+	color: var(--accent);
+	font-family: "OCR A Extended", monospace;
+}
+
+.directory-tree,
+.directory-tree ul {
+	list-style: none;
+}
+
+.directory-tree li::marker {
+	content: "";
+}
+
+.directory-tree {
+	padding:15px;
+	/* padding-inline-start: 0; */
+	font-family: "OCR A Extended", monospace;
+	background-color: var(--white);
+}
+
+.directory-tree li {
+	padding-inline-start: 0;
+}
+
+.directory-tree > li::before {
+	content: ">";
+	margin-inline-end: 0.5em;
+	color: var(--accent);
+}
+
+.directory-tree ul {
+	margin-block: 0;
+	margin-inline-start: 0.35em;
+	padding-inline-start: 1rem;
+	border-inline-start: 1px solid var(--line);
+}
+
+.directory-tree ul > li {
+	position: relative;
+	padding-inline-start: 0.65rem;
+}
+
+.directory-tree ul > li::before {
+	content: "";
+	position: absolute;
+	inset-inline-start: -1rem;
+	inset-block-start: 0.8em;
+	width: 0.75rem;
+	border-block-start: 1px solid var(--accent);
+}
+
+ol {
+	counter-reset: themed-list;
+	list-style: none;
+	padding-inline-start: 0;
+}
+
+ol > li {
+	counter-increment: themed-list;
+}
+
+ol > li::before {
+	content: "[" counter(themed-list, decimal-leading-zero) "]";
+	margin-inline-end: 0.6em;
+	color: var(--accent);
+	font-family: "OCR A Extended", monospace;
+	font-size: 0.85em;
+}
+
+dl {
+	margin-block: 1em;
+}
+
+dt {
+	color: var(--accent);
+	font-family: "Goozette", serif;
+	font-size: 1.2rem;
+	font-weight: 400;
+}
+
+dd {
+	margin: 0 0 0.75em 1em;
+	color: var(--muted);
+	font-family: "Cormorant Garamond", serif;
+	font-size: 1.1rem;
+	font-style: italic;
+}
+
+a {
+	text-decoration: none;
+	color: var(--accent);
+}
+
+a:hover {
+	color: var(--hot);
+}
+
+button{
+	font: inherit;
+}
+
+body > header,
+footer {
+	font-family: var(--body-font);
+	font-size: 0.8rem;
+	text-transform: uppercase;
+	letter-spacing: 0.1rem;
+}
+
+footer h2 {
+	font: inherit;
+}
+
+nav ul {
+	text-transform: uppercase;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+nav ul > li::marker {
+	content: none;
+}
+
+marquee {
+	overflow: hidden;
+	font-family: "Michroma", sans-serif;
+	font-size: 8rem;
+	background-image: url(../assets/img/skin_transition.0.32.png);
+}
+
+marquee span {
+	font-family: "Plantasia Stingray Light", serif;
+	font-weight: 300;
+}
+
+.image-panel--info .page-info {
+	text-align: right;
+}
+
+main {
+	counter-reset: section-metadata;
+}
+
+small {
+	font-family: var(--portal-font);
+	font-size: 0.7rem;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: var(--muted);
+	border-bottom: 0.5px solid var(--muted);
+}
+
+section small {
+	counter-increment: section-metadata;
+}
+
+section small::after {
+	content: " " counter(section-metadata, decimal-leading-zero);
+}
+
+section p small {
+	counter-increment: none;
+}
+
+aside li::after,
+section p small::after {
+	content: none;
+}
+
+as{
+	counter-reset: sidebar-listing;
+}
+
+aside li {
+	counter-increment: sidebar-listing;
+}
+
+aside li::before {
+	content: counter(sidebar-listing, decimal-leading-zero);
+}
+
+/* Subtitle --- */
+main p {
+	font-family: var(--body-font);
+	font-size: 1.05rem;
+	line-height: 1.3;
+	letter-spacing: normal;
+}
+
+main h2 + p {
+	font-family: var(--subtitle-font);
+	font-size: 2.5rem;
+	font-style: normal;
+	color: var(--muted);
+	margin-top: 1rem;
+}
+
+
+/* --fin-- */
+
+.page-info > small span,
+aside > small span {
+	color: var(--accent);
+}
+
+aside {
+	padding: 1rem;
+	/* border: 1px solid var(--line); */
+	background: var(--panel);
+}
+
+
+aside ul {
+	font-size: 0.9rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+nav li,
+aside li {
+	padding-inline-start: 0;
+}
+
+aside li + li {
+	margin-block-start: 0;
+}
+
+aside ul > li::marker {
+	content: none;
+}
+
+aside h5,
+aside a {
+	font-size: 0.65rem;
+	color: var(--accent);
+	display: block;
+	padding-block: 0.65rem;
+	border-bottom: 1px solid var(--line);
+	text-transform: uppercase;
+	transition: color 180ms ease, border-color 180ms ease, padding-left 180ms ease;
+}
+
+aside a:hover {
+	padding-left: 0.35rem;
+	border-color: var(--hot); 
+}
+
+footer small {
+	font-size: 0.65rem;
+	letter-spacing: 0.1em;
+}
+
+.footer-right {
+	text-align: right;
+}
+
+b {
+	font-weight: 700;
+}
+
+strong {
+	font-weight: 700;
+	font-style: italic;
+}
+
+i,
+em,
+cite {
+	font-style: italic;
+}
+
+em {
+	text-decoration: underline;
+	text-decoration-color: var(--accent);
+	text-underline-offset: 0.15em;
+}
+
+/*--- BLOCKQUOTE TERMINAL ----------------------------------------- */
+
+blockquote {
+	margin:0;
+	position: relative;
+	width: auto;
+	min-height: 8rem;
+	/* margin-block: 1.5em; */
+	padding: 1em 1.25em;
+	/* border-top: 1px solid var(--accent);
+	border-bottom: 1px solid var(--accent); */
+	overflow: hidden;
+	background-color: var(--line);
+	background-image: radial-gradient(ellipse at center, var(--paper), var(--line) 160%);
+	color:  var(--hot);
+	font-family: "OCR A Extended", monospace;
+	font-size: 1.3rem;
+	font-style: normal;
+	line-height: 1.6;
+	text-shadow: 0 0 5px var(--line);
+}
+
+blockquote::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 0;
+	background: repeating-linear-gradient(
+		to bottom,
+		var(--line) 0,
+		var(--line) 1px,
+		transparent 1px,
+		transparent 3px 
+	);
+	pointer-events: none;
+}
+
+blockquote > * {
+	position: relative;
+	z-index: 1;
+}
+
+
+.terminal-prompt {
+	color: var(--accent);
+	cursor: pointer;
+	font-weight: 700;
+	user-select: none;
+}
+
+.terminal-prompt:hover,
+.terminal-prompt:focus-visible {
+	color: var(--hot);
+	outline: 1px solid currentColor;
+	outline-offset: 2px;
+}
+
+.terminal-output::after {
+	content: "_";
+	animation: terminal-cursor 700ms steps(2, start) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.terminal-output::after {
+		animation: none;
+	}
+}
+
+@keyframes terminal-cursor {
+	to {
+		visibility: hidden;
+	}
+}
+
+blockquote p {
+	font: inherit;
+	/* border-left: 5px solid color-mix(in oklab, var(--line) 30%, #fff0 70%);
+	padding-left: 1rem; */
+}
+
+blockquote > :first-child,
+.callout > :first-child {
+	margin-top: 0;
+}
+
+blockquote > :last-child,
+.callout > :last-child {
+	margin-bottom: 0;
+}
+
+.directory-tree,
+blockquote,
+.callout,
+.glowing-button,
+.sleek-border {
+	--boder-radius: 2px;
+	--corner-size: 10px;
+	--pad: 6px;
+	--transition: 0.25s;
+	--easing: ease;
+
+	position: relative;
+	border: 1px solid color-mix(in oklab, var(--accent) 30%, #fff0 70%);
+	border-radius: 2px;
+}
+
+.directory-tree::after,
+blockquote::after,
+.callout::after,
+.glowing-button::after,
+.sleek-border::after {
+	content: "";
+	position: absolute;
+	pointer-events: none;
+	inset: -1px;
+	border: 1px solid var(--accent);
+	border-radius: inherit;
+	mask-image: linear-gradient(
+			to right,
+			#fff var(--corner-size),
+			#fff0 var(--corner-size),
+			#fff0 calc(100% - var(--corner-size)),
+			#fff calc(100% - var(--corner-size))
+		),
+		linear-gradient(
+			to bottom,
+			#fff var(--corner-size),
+			#fff0 var(--corner-size),
+			#fff0 calc(100% - var(--corner-size)),
+			#fff calc(100% - var(--corner-size))
+		);
+	mask-composite: intersect;
+	transition:
+		inset var(--transition) var(--easing),
+		border-radius var(--transition) var(--easing);
+	will-change: inset;
+}
+
+.callout {
+	margin-block: 1.5em;
+	padding: 1em 1.25em;
+	background-color: var(--paper);
+	background-image:
+		linear-gradient(color-mix(in oklab, var(--line) 30%, #fff0 70%) 1px, transparent 1px),
+		linear-gradient(90deg, color-mix(in oklab, var(--line) 30%, #fff0 70%) 1px, transparent 1px);
+	background-size: 1.05rem 1.05rem;
+	background-position: center;
+	align-items: baseline;
+}
+
+.callout h4,
+.callout p {
+	font-family: "Goozette";
+}
+
+.redacted {
+	padding-inline: 0.12em;
+	color: var(--black);
+	background: var(--black);
+	cursor: help;
+	transition: color 180ms ease, background-color 180ms ease;
+}
+
+.redacted:hover,
+.redacted:focus-visible {
+	color: var(--ink);
+	background: transparent;
+	font-family: "Redaction 70", serif;
+}
+
+del,
+s {
+	text-decoration: line-through;
+	text-decoration-color: var(--hot);
+	text-decoration-thickness: 0.08em;
+}
+
+ins {
+	text-decoration: underline;
+	text-decoration-color: var(--accent);
+	text-underline-offset: 0.15em;
+}
+
+mark {
+	padding-inline: 0.12em;
+	color: var(--ink);
+	background: color-mix(in srgb, var(--hot) 28%, var(--paper));
+}
+
+abbr[title] {
+	text-decoration: underline dotted var(--accent);
+	text-underline-offset: 0.15em;
+	cursor: help;
+}
+
+
+
+code,
+kbd,
+samp,
+pre {
+	font-family: "OCR A Extended", monospace;
+}
+
+code,
+kbd,
+samp {
+	font-size: 0.9em;
+}
+
+kbd {
+	padding: 0.1em 0.35em;
+	border: 1px solid var(--line);
+	background: var(--panel);
+}
+
+pre {
+	overflow: auto;
+	margin-block: 1em;
+	padding: 1em;
+	border: 1px solid var(--line);
+	background: var(--panel);
+	font-size: 0.9rem;
+	line-height: 1.5;
+}
+
+pre code {
+	font-size: inherit;
+}
+
+figcaption {
+	color: var(--muted);
+	font-family: var(--portal-font);
+	font-size: 0.7rem;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}
+
+input,
+select,
+textarea {
+	font: inherit;
+}
+
+hr {
+	border: 0;
+	border-top: 1px solid var(--line);
+}
+
+::selection {
+	color: var(--paper);
+	background: var(--accent);
+}
+
+
+
+.glowing-button {
+	padding: 0.75rem 2rem;
+	cursor: pointer;
+	display: inline-flex;
+	gap: 0;
+
+	background-color: #00000008;
+	box-shadow:
+		0 0 0 color-mix(in oklab, var(--accent) 20%, #fff 80%),
+		0 0 0 color-mix(in oklab, var(--accent) 20%, #fff 80%),
+		0 0 0 color-mix(in oklab, var(--accent) 20%, #fff 80%),
+		0 0 0 color-mix(in oklab, var(--accent) 20%, #fff9 80%);
+
+	font-family: var(--subtitle-font);
+	font-style: italic;
+	font-size: 1.5rem;
+	color: color-mix(in oklab, var(--accent) 50%, var(--white) 50%);
+	will-change: text-shadow, box-shadow;
+	transition:
+		text-shadow var(--transition) var(--easing),
+		box-shadow var(--transition) var(--easing);
+}
+
+.glowing-button .letter {
+	animation: letter-anim 2s ease infinite;
+	animation-delay: calc(var(--i) * 0.1s);
+	transition: color var(--transition) var(--easing);
+}
+
+.glowing-button:hover {
+	box-shadow:
+		0 0 2px 1px color-mix(in oklab, var(--accent) 10%, #fff 90%),
+		0 0 4px 1px color-mix(in oklab, var(--accent) 20%, #fff 80%),
+		0 0 12px 0px color-mix(in oklab, var(--accent) 40%, #fff 60%),
+		0 0 48px 0px color-mix(in oklab, var(--accent) 40%, #fff9 60%);
+	text-shadow: 0 0 2px var(--white);
+}
+
+.glowing-button:hover::after {
+	inset: calc(-1 * var(--pad) - 2px);
+	border-radius: calc(var(--boder-radius) + var(--pad));
+}
+
+.glowing-button:hover .letter {
+	animation: none;
+}
+
+.glowing-button:active {
+	box-shadow:
+		0 0 2px 0px color-mix(in oklab, var(--accent) 30%, #fff0 70%),
+		0 0 4px 0px color-mix(in oklab, var(--accent) 30%, #fff0 70%),
+		0 0 12px 0px color-mix(in oklab, var(--accent) 30%, #fff0 70%),
+		0 0 48px 0px color-mix(in oklab, var(--accent) 30%, #fff0 70%);
+	text-shadow: 0 0 1px var(--white);
+}
+
+.glowing-button:active::after {
+	inset: -1px;
+	border-radius: inherit;
+}
+
+.glowing-button:active .letter {
+	animation: none;
+	color: var(--accent);
+}
+
+@keyframes letter-anim {
+	50% {
+		color: var(--accent);
+	}
+}
+
+

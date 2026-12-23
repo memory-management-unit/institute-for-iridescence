@@ -71,7 +71,7 @@ scheduleThemeChange();
 
 // CONSTRUCT PAGE PATH --------------------------------------------------------------------
 
-const pagePath = document.querySelector(".page-path");
+const pagePath = document.querySelector("main .page-info > small");
 
 if (pagePath) {
     const pathSegments = window.location.pathname
@@ -103,7 +103,7 @@ const sidebarLinks = document.querySelector(".page-sidebar-links");
 
 if (sidebarLinks) {
     const headings = document.querySelectorAll(
-        ".page-main h2, .page-main h3, .page-main h4, .page-main h5, .page-main h6"
+        ".page-content h3, .page-content h4, .page-content h5, .page-content h6"
     );
     const usedIds = new Set(
         Array.from(document.querySelectorAll("[id]"), (element) => element.id)
@@ -136,7 +136,10 @@ if (sidebarLinks) {
         const item = document.createElement("li");
         const link = document.createElement("a");
         link.href = `#${heading.id}`;
-        link.textContent = label;
+        const number = document.createElement("small");
+        const text = document.createElement("span");
+        text.textContent = label;
+        link.append(number, text);
         item.appendChild(link);
         links.appendChild(item);
     });
@@ -207,95 +210,95 @@ if (arrivalSound) {
     root.classList.remove("audio-pending");
 }
 
-// MAGNIFYING LENS
+// // MAGNIFYING LENS
 
-const magnifier = document.querySelector(".page-magnifier");
+// const magnifier = document.querySelector(".page-magnifier");
 
-if (magnifier) {
-    document.documentElement.appendChild(magnifier);
+// if (magnifier) {
+//     document.documentElement.appendChild(magnifier);
 
-    const lens = document.createElement("div");
-    const zoom = 2;
-    let pointerX = 0;
-    let pointerY = 0;
-    let isVisible = false;
+//     const lens = document.createElement("div");
+//     const zoom = 2;
+//     let pointerX = 0;
+//     let pointerY = 0;
+//     let isVisible = false;
 
-    lens.className = "page-magnifier-lens";
-    magnifier.appendChild(lens);
+//     lens.className = "page-magnifier-lens";
+//     magnifier.appendChild(lens);
 
-    function buildPageCopy() {
-        const pageCopy = document.createElement("div");
-        const bodyStyle = getComputedStyle(document.body);
+//     function buildPageCopy() {
+//         const pageCopy = document.createElement("div");
+//         const bodyStyle = getComputedStyle(document.body);
 
-        pageCopy.className = "page-magnifier-copy";
-        pageCopy.style.width = `${document.documentElement.clientWidth}px`;
-        pageCopy.style.minHeight = `${document.documentElement.scrollHeight}px`;
-        pageCopy.style.background = bodyStyle.background;
-        pageCopy.style.color = bodyStyle.color;
-        pageCopy.style.font = bodyStyle.font;
-        pageCopy.style.textAlign = bodyStyle.textAlign;
-        pageCopy.style.margin = "0";
-        pageCopy.style.transformOrigin = "top left";
+//         pageCopy.className = "page-magnifier-copy";
+//         pageCopy.style.width = `${document.documentElement.clientWidth}px`;
+//         pageCopy.style.minHeight = `${document.documentElement.scrollHeight}px`;
+//         pageCopy.style.background = bodyStyle.background;
+//         pageCopy.style.color = bodyStyle.color;
+//         pageCopy.style.font = bodyStyle.font;
+//         pageCopy.style.textAlign = bodyStyle.textAlign;
+//         pageCopy.style.margin = "0";
+//         pageCopy.style.transformOrigin = "top left";
 
-        Array.from(document.body.children).forEach((child) => {
-            if (child.matches("script, audio")) {
-                return;
-            }
+//         Array.from(document.body.children).forEach((child) => {
+//             if (child.matches("script, audio")) {
+//                 return;
+//             }
 
-            pageCopy.appendChild(child.cloneNode(true));
-        });
+//             pageCopy.appendChild(child.cloneNode(true));
+//         });
 
-        lens.replaceChildren(pageCopy);
-    }
+//         lens.replaceChildren(pageCopy);
+//     }
 
-    function updateLens() {
-        if (!isVisible) {
-            return;
-        }
+//     function updateLens() {
+//         if (!isVisible) {
+//             return;
+//         }
 
-        const radius = lens.offsetWidth / 2;
-        const pageX = pointerX + window.scrollX;
-        const pageY = pointerY + window.scrollY;
+//         const radius = lens.offsetWidth / 2;
+//         const pageX = pointerX + window.scrollX;
+//         const pageY = pointerY + window.scrollY;
 
-        lens.style.left = `${pointerX - radius}px`;
-        lens.style.top = `${pointerY - radius}px`;
-        lens.firstElementChild.style.transform =
-            `translate(${radius - pageX * zoom}px, ${radius - pageY * zoom}px) scale(${zoom})`;
-        magnifier.classList.add("is-active");
-    }
+//         lens.style.left = `${pointerX - radius}px`;
+//         lens.style.top = `${pointerY - radius}px`;
+//         lens.firstElementChild.style.transform =
+//             `translate(${radius - pageX * zoom}px, ${radius - pageY * zoom}px) scale(${zoom})`;
+//         magnifier.classList.add("is-active");
+//     }
 
-    function showLens(event) {
-        pointerX = event.clientX;
-        pointerY = event.clientY;
-        isVisible = true;
-        updateLens();
-    }
+//     function showLens(event) {
+//         pointerX = event.clientX;
+//         pointerY = event.clientY;
+//         isVisible = true;
+//         updateLens();
+//     }
 
-    function hideLens() {
-        isVisible = false;
-        magnifier.classList.remove("is-active");
-    }
+//     function hideLens() {
+//         isVisible = false;
+//         magnifier.classList.remove("is-active");
+//     }
 
-    buildPageCopy();
-    const pageCopyObserver = new MutationObserver(() => {
-        buildPageCopy();
-        updateLens();
-    });
+//     buildPageCopy();
+//     const pageCopyObserver = new MutationObserver(() => {
+//         buildPageCopy();
+//         updateLens();
+//     });
 
-    pageCopyObserver.observe(document.body, {
-        attributes: true,
-        attributeFilter: ["class", "hidden", "src", "style"],
-        characterData: true,
-        childList: true,
-        subtree: true
-    });
+//     pageCopyObserver.observe(document.body, {
+//         attributes: true,
+//         attributeFilter: ["class", "hidden", "src", "style"],
+//         characterData: true,
+//         childList: true,
+//         subtree: true
+//     });
 
-    document.addEventListener("pointermove", showLens);
-    document.addEventListener("pointerleave", hideLens);
-    window.addEventListener("blur", hideLens);
-    window.addEventListener("scroll", updateLens, { passive: true });
-    window.addEventListener("resize", () => {
-        buildPageCopy();
-        updateLens();
-    });
-}
+//     document.addEventListener("pointermove", showLens);
+//     document.addEventListener("pointerleave", hideLens);
+//     window.addEventListener("blur", hideLens);
+//     window.addEventListener("scroll", updateLens, { passive: true });
+//     window.addEventListener("resize", () => {
+//         buildPageCopy();
+//         updateLens();
+//     });
+// }
