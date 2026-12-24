@@ -530,6 +530,7 @@ dt {
 	font-family: "Goozette", serif;
 	font-size: 1.2rem;
 	font-weight: 400;
+	cursor: zoom-in;
 }
 
 dd {
@@ -538,7 +539,15 @@ dd {
 	font-family: "Cormorant Garamond", serif;
 	font-size: 1.1rem;
 	font-style: italic;
+	display: none;
 }
+
+
+dt:hover + dd {
+  display: block;
+  color: red;
+}
+
 
 a {
 	text-decoration: none;
@@ -732,7 +741,7 @@ em {
 }
 
 /*--- BLOCKQUOTE TERMINAL ----------------------------------------- */
-
+.popup-text,
 blockquote {
 	margin:0;
 	position: relative;
@@ -752,7 +761,7 @@ blockquote {
 	line-height: 1.6;
 	text-shadow: 0 0 5px var(--line);
 }
-
+.popup-text::before,
 blockquote::before {
 	content: "";
 	position: absolute;
@@ -767,7 +776,7 @@ blockquote::before {
 	);
 	pointer-events: none;
 }
-
+.popup-text > * ,
 blockquote > * {
 	position: relative;
 	z-index: 1;
@@ -821,7 +830,11 @@ blockquote > :last-child,
 	margin-bottom: 0;
 }
 
-.directory-tree,
+/*--- SHARED BORDER ----------------------------------------- */
+
+
+.popup-text,
+/* .directory-tree, */
 blockquote,
 .callout,
 .glowing-button,
@@ -837,7 +850,8 @@ blockquote,
 	border-radius: 2px;
 }
 
-.directory-tree::after,
+.popup-text::after,
+/* .directory-tree::after, */
 blockquote::after,
 .callout::after,
 .glowing-button::after,
@@ -868,6 +882,99 @@ blockquote::after,
 		border-radius var(--transition) var(--easing);
 	will-change: inset;
 }
+
+/*--- POPUP TERMINAL ----------------------------------------- */
+
+.popup {
+	--frame: 12%;            /* slightly LESS than the frame's border thickness */
+	position: relative;
+	width: min(500px, 100%);
+	aspect-ratio: 1;         /* assumes a square image */
+	--frame-tint: var(--accent);
+	--frame-tint-strength: 0.5;      /* 0 = none, 1 = full */
+	isolation: isolate;  
+}
+
+.popup .popup-text {
+	position: absolute;
+	inset: var(--frame);
+	min-height: 0;           /* cancels the 8rem minimum */
+	z-index: 0;              /* keeps text and scanlines below the frame */
+	padding-left: 80px;
+	padding-right: 35px;
+	padding-top: 60px;
+	padding-bottom: 50px;
+	text-align: center;
+
+}
+
+.popup > img {
+	position: relative;
+	z-index: 1;
+	display: block;
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+}
+
+.popup .popup-text {
+	--lcd-screen: var(--line);          /* grey-green screen */
+	--lcd-edge: var(--accent);     /* slightly darker rim */
+	--lcd-ink: var(--ink);          /* dark LCD "pixels" */
+	--lcd-pixel: 2px;            /* size of one LCD "pixel", including its gap */
+	--lcd-gap: 1px;              /* thickness of the grid lines */
+	--lcd-grid: var(--accent);
+
+
+	background-color: var(--lcd-screen);
+	background-image: linear-gradient(160deg, #b7c5a8, var(--lcd-screen) 45%, var(--lcd-edge));
+	color: var(--lcd-ink);
+	text-shadow: 2px 2px 0 var(--lcd-black); 
+	box-shadow:
+		inset 0 4px 10px rgb(0 0 0 / 0.45),
+		inset 0 -1px 3px rgb(255 255 255 / 0.3); 
+
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.popup .popup-text > * {
+	color: inherit;
+	
+}
+
+.popup .popup-text::before {
+	z-index: 2;
+	background-image:
+		linear-gradient(to bottom, transparent calc(100% - var(--lcd-gap)), var(--lcd-grid) 0),
+		linear-gradient(to right, transparent calc(100% - var(--lcd-gap)), var(--lcd-grid) 0);
+	background-size: var(--lcd-pixel) var(--lcd-pixel);
+
+}
+
+.popup::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 2;
+	pointer-events: none;
+	background-color: var(--frame-tint);
+	opacity: var(--frame-tint-strength);
+	mix-blend-mode:hue;
+
+	-webkit-mask: url("../assets/img/skin-square.png") center / 100% 100% no-repeat;
+	mask: url("../assets/img/skin-square.png") center / 100% 100% no-repeat;
+}
+
+.popup .popup-text .glowing-button {
+	margin-top: auto;        /* takes up the spare space above the button */
+	margin-bottom: 10px;
+	flex-shrink: 0;
+}
+
+/*--- GRAPH PAPER CALLOUT ----------------------------------------- */
+
 
 .callout {
 	margin-block: 1.5em;

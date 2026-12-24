@@ -1,0 +1,152 @@
+body {
+	background-image: none;
+	background-color: var(--muted);
+	margin: 0;
+}
+
+* { box-sizing: border-box; }
+ 
+ 
+.lcd-page {
+	--lcd-screen: var(--line, #a9b89a);
+	--lcd-edge: var(--accent, #8e9d80);
+	--lcd-ink: var(--ink, #1c2418);
+	--lcd-pixel: 2px;            /* pixel size, including gap */
+	--lcd-gap: 1px;              /* grid line thickness */
+	--lcd-grid: var(--accent, #8e9d80);
+	--lcd-shadow: rgb(28 36 24 / 0.18);
+ 
+	position: relative;
+	isolation: isolate;
+	min-height: 80vh;
+	width: auto;
+	padding: 20px;
+	display: flex;
+	flex-direction: column;
+	align-items: left;
+	text-align: center;
+	pointer-events: none;
+ 
+	background-color: var(--lcd-screen);
+	background-image: linear-gradient(160deg, #b7c5a8, var(--lcd-screen) 45%, var(--lcd-edge));
+	color: var(--lcd-ink);
+	font: 1.3rem/1.6 "OCR A Extended", monospace;
+	text-shadow: 2px 2px 0 var(--lcd-shadow);
+	box-shadow:
+		inset 0 4px 10px rgb(0 0 0 / 0.45),
+		inset 0 -1px 3px rgb(255 255 255 / 0.3);
+}
+ 
+.lcd-page::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 2;
+	pointer-events: none;
+	background-image:
+		linear-gradient(to bottom, transparent calc(100% - var(--lcd-gap)), var(--lcd-grid) 0),
+		linear-gradient(to right, transparent calc(100% - var(--lcd-gap)), var(--lcd-grid) 0);
+	background-size: var(--lcd-pixel) var(--lcd-pixel);
+}
+
+@property --angle {
+	syntax: "<angle>";
+	inherits: false;
+	initial-value: 90deg;
+}
+
+.lcd-page::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 2;
+	pointer-events: none;
+	background: 
+		linear-gradient(var(--angle), #000000, #ff0000, #000000),
+		linear-gradient(calc(var(--angle)*-1), #000000, #26ff00, #000000),
+		linear-gradient(0deg, #000000, #0000ff, #000000);
+	background-blend-mode:screen;
+	background-size: 0.5% 0.1%;
+	mix-blend-mode:multiply;
+	opacity: 70%;
+
+	animation:
+		InfiniteScroll 100s linear infinite,
+		ColourShift 100s linear infinite,
+		AngleWobble 5s ease-in-out infinite alternate;
+}
+
+@keyframes InfiniteScroll {
+	from { background-position: 0% 0%; }
+	to   { background-position: 100% 100%; }
+}
+
+@keyframes ColourShift {
+	from { filter: hue-rotate(0deg); }
+	to   { filter: hue-rotate(360deg); }
+}
+
+@keyframes AngleWobble {
+	from { --angle: -5deg; }
+	to   { --angle: 5deg; }
+}
+
+
+.lcd-page > * {
+	color: inherit;
+}
+ 
+.lcd-page .glowing-button {
+	margin-top: auto;            /* pushes the button to the bottom */
+	margin-bottom: 10px;
+	flex-shrink: 0;
+}
+
+.axes {
+	width: fit-content;
+	background-color: transparent;
+	border: none;
+}
+
+.slideshow {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	width: 100%;
+	/* max-width: 800px; */
+	text-align: center;
+	animation: fadeIn 10s ease-in both;
+}
+
+.slideshow .slide {
+	grid-area: 1 / 1;        /* stacks the slides for the crossfade */
+	justify-self: left;
+	max-width: 100%;
+	min-height: 12em;
+	margin: 0 auto 1rem;
+	/* overflow-x: none; */
+	text-align: left;
+	font-family: monospace;
+	line-height: 1.2;
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity 5s, visibility 10s;
+}
+
+.slideshow .slide.active {
+	opacity: 1;
+	visibility: visible;
+}
+
+@keyframes fadeIn {
+	from { opacity: 0; }
+	to   { opacity: 1; }
+}
+
+.slideshow .slide {
+	overflow: hidden;
+	font-size: min(28px, calc((100vw - 90px) / 28));
+}
+
+pre {
+	padding: 0;
+}

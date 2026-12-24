@@ -302,3 +302,10 @@ if (arrivalSound) {
 //         updateLens();
 //     });
 // }
+
+// POP-UP
+
+function openPopup() {
+  var popup = document.getElementById("myPopup");
+  popup.classList.toggle("show");
+}
