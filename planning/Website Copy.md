@@ -188,7 +188,7 @@ The Institute for Iridescence is the biotechnology provider responsible for Habi
 To keep the Habitats alive — and to prove that the beauty of the natural world is not decoration, but mechanism.
 
 ### Our Story
-The Institute was founded as an emergency response to the 10-year mass extinction event that depleted the oxygen in the Earth's atmosphere at the start of the Solar Maximum. Our mission was simple: To design a living solar technology system capable of delivering enough oxygen and energy to support human-life within an enclosed sheltering environment. 
+The Institute was founded as an emergency response to the 10-year mass extinction event that slowly depleted the oxygen in the Earth's atmosphere at the start of the Solar Maximum. Our mission was simple: To design a living solar technology system capable of delivering enough oxygen and energy to support human-life within an enclosed sheltering environment. 
 
 Our research led to creation of the first Habitats (**H**uman **A**tmospheric **B**io-**I**ntegrated **T**errestrial **A**rchitecture **T**echnology) which were built surrounding cities across the globe to protect our citizens from the increasingly toxic atmospheric conditions of the earth. In the 28 cycles since the extinction, we have continued to design, grow, and distribute our technologies; aiding in the expansion of the Habitat network across the globe.
 
