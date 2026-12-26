@@ -370,7 +370,7 @@
       "providerId": "5cde50fc-8270-4d8b-80b4-c544fc07aa40",
       "info": {
         "id": "opencode/hy4-flash-free",
-        "displayName": "opencode/Hy4 flash Free"
+        "displayName": "opencode/Hy4.1 flash Free"
       },
       "configuredModelId": "d97ac6c6-412f-4af1-9c2c-8fbc84e2ad4d",
       "configuredAt": 1797522964756
@@ -419,15 +419,6 @@
       },
       "configuredModelId": "b41c3b04-bbda-4142-9480-fd018419396a",
       "configuredAt": 1797522964761
-    },
-    {
-      "providerId": "5cde50fc-8270-4d8b-80b4-c544fc07aa40",
-      "info": {
-        "id": "opencode/subq-savant-1.4-free",
-        "displayName": "opencode/SubQ Savant 1.4 Free"
-      },
-      "configuredModelId": "73f46189-a575-46cc-b826-5cdd5cf91962",
-      "configuredAt": 1797522964762
     }
   ],
   "backends": {

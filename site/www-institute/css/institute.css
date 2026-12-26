@@ -137,15 +137,18 @@ nav ul {
     display: flex;
     flex-wrap: wrap;
     justify-content: flex-end;
-    align-items: center;
+    align-items: baseline;
     gap: 10px;
+
 }
 
 nav a {
-	display: block;
+	/* display: block; */
 	border-bottom: 1px solid transparent;
-	line-height: 1.5;
-	transition: color 180ms ease, border-color 180ms ease;
+	/* line-height: 1.5; */
+	transition: 
+		color 180ms ease, 
+		border-color 180ms ease;
 }
 
 nav a:hover {
