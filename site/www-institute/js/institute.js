@@ -136,10 +136,10 @@ if (sidebarLinks) {
         const item = document.createElement("li");
         const link = document.createElement("a");
         link.href = `#${heading.id}`;
-        const number = document.createElement("small");
-        const text = document.createElement("span");
-        text.textContent = label;
-        link.append(number, text);
+        // const number = document.createElement("small");
+        // const text = document.createElement("span");
+        link.textContent = label;
+        // link.append(number, text);
         item.appendChild(link);
         links.appendChild(item);
     });
