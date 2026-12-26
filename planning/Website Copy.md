@@ -188,13 +188,25 @@ The Institute for Iridescence is the biotechnology provider responsible for Habi
 To keep the Habitats alive — and to prove that the beauty of the natural world is not decoration, but mechanism.
 
 ### Our Story
-In Periodic Cycle 28, the Institute was founded at the start of the Solar Maximum, the mass extinction that shifted our planetary conditions so severely that the Earth's surface could no longer support human life. Known as the
+The Institute was founded at the start of the Solar Maximum, as an emergency response to the mass extinction that destabilized the Earth's atmosphere. We supply Habitats across the globe to  
 
-Working in response to Oxygen levels in the atmosphere plummeted below the minimum required concentration to sustain humans. Communities now live exclusively in city-sized biodomes called Habitats that protect them from toxic atmospheric conditions, including high levels of UV radiation.
+
+
+, to bio-engineer oxygen and energy-dense organic sustenance to the Habitats in an emergency response to the mass extinction event that destabilized the oxygen in our atmosphere
+
+the Habitats with in the rush to stabilize 
+
+Today the Institute operates the life support of the Habitat network, working to restore oxygen to the Earth's surface.
+
+when a mass extinction event shifted our planetary conditions so severely that the Earth's surface could no longer support human life. Known as the
+
+Oxygen levels in the atmosphere plummeted below the minimum required concentration to sustain humans. Communities now live exclusively in city-sized biodomes called Habitats that protect them from toxic atmospheric conditions, including high levels of UV radiation.
 
 Bioengineered plants inside the biodomes — modified to improve light harvesting via photosynthesis — supply the Habitats with oxygen and energy-dense organic sustenance. In recent cycles, improvement of this technology has come to a standstill, stunting population growth.
 
-The Institute was founded at the start of the Solar Maximum, when the mass extinction event shifted the climactic conditions of the planet and the case for re-oxygenizing the Earth became impossible to ignore. What began as a study of iridescence in plants — a survival mechanism written in cellular nanoscale geometry — became a methodology. We call it the iridescent operation: a way of reading light and matter as a single, interferent system. Today the Institute operates the life support of the Habitat network, a private laboratory, a research portal, and a growing archive of findings that shift over time.
+The Institute was founded at the start of the Solar Maximum, when the mass extinction event shifted the climactic conditions of the planet and the case for re-oxygenizing the Earth became impossible to ignore. 
+
+Today the Institute operates the life support of the Habitat network, a private laboratory, a research portal, and a growing archive of findings that shift over time.
 
 ### Ethics + Sustainability
 We believe that the future of energy is already visible in the natural world. Our materials are grown, not extracted. We advocate for a better tomorrow by adopting the iridescent framework for technological optimism — and by questioning the absolutism that shapes extractive plant-human relations.
