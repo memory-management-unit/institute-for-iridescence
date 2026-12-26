@@ -2,8 +2,8 @@
   "version": 1,
   "skin": "wire",
   "view": {
-    "x": 0,
-    "y": 65,
+    "x": -205,
+    "y": 18,
     "zoom": 0.652
   },
   "elements": [
