@@ -673,29 +673,22 @@ aside li {
 	counter-increment: sidebar-listing;
 	padding-inline-start: 0;
 	transition: padding-left 180ms ease;
+	border-bottom: 1px solid var(--line);
 }
 
 aside li::marker {
 	content: counter(sidebar-listing, decimal-leading-zero);
-	transition: padding-left 180ms ease;
+	
 }
 
-/* aside li::before {
-	content: 
-} */
-
-
-
-/* aside h5, */
 aside a {
 	font-size: 0.65rem;
 	color: var(--accent);
 	display: inline;
-	/* padding-block: 0.65rem; */
-	/* border-bottom: 1px solid var(--line); */
 	text-transform: uppercase;
-	transition: color 180ms ease, border-color 180ms ease;
-	
+	align-items: baseline;
+	padding: 1rem;
+	transition: color 180ms ease, padding-left 180ms ease;
 }
 
 aside a:hover {
@@ -703,38 +696,12 @@ aside a:hover {
 	border-color: var(--hot); 
 }
 
-/* aside > small {
-	display: block;
-	padding-bottom: 0.75rem;
-	border-bottom: 1px solid var(--line);
-} */
-
-.page-sidebar-links {
-	margin: 0;
-    list-style: none;
-	padding: 0;
-}
-
-.page-sidebar-links li {
-	border-bottom: 1px solid var(--line);
-}
-
-.page-sidebar-links a {
-	align-items: baseline;
-	gap: 0.75rem;
-	padding: 0.7rem 0;
-	transition: color 180ms ease, padding-left 180ms ease;
-}
-
-.page-sidebar-links a:hover {
-	padding-left: 0.35rem;
-}
-
-.page-sidebar-links a:focus-visible {
+aside a:focus-visible {
 	outline: 2px solid var(--hot);
 	outline-offset: 2px;
-} */
+}
 
+/*--- FOOTER ---------------------------------------------------------- */
 
 
 footer small {
