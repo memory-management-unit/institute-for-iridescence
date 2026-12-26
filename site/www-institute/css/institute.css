@@ -295,7 +295,7 @@ main .page-info > h2 + p {
     margin-left: 10%;
 }
 
-aside > small {
+/* aside > small {
 	display: block;
 	padding-bottom: 0.75rem;
 	border-bottom: 1px solid var(--line);
@@ -312,7 +312,6 @@ aside > small {
 }
 
 .page-sidebar-links a {
-	display: flex;
 	align-items: baseline;
 	gap: 0.75rem;
 	padding: 0.7rem 0;
@@ -326,7 +325,7 @@ aside > small {
 .page-sidebar-links a:focus-visible {
 	outline: 2px solid var(--hot);
 	outline-offset: 2px;
-}
+} */
 
 /*--- PAGE CONTENT ------------------------------------------------------------ */
 
