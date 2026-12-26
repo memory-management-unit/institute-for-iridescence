@@ -584,6 +584,9 @@ nav ul {
 nav ul > li::marker {
 	content: none;
 }
+nav li {
+	padding-inline-start: 0;
+}
 
 marquee {
 	overflow: hidden;
@@ -653,30 +656,11 @@ main h2 + p {
 
 /*--- SIDEBAR ---------------------------------------------------------- */
 
-
-aside li {
-	counter-increment: sidebar-listing;
-}
-
-aside li::before {
-	content: counter(sidebar-listing, decimal-leading-zero);
-}
-
-
-
-
-
-.page-info > small span,
-aside > small span {
-	color: var(--accent);
-}
-
 aside {
 	padding: 1rem;
 	/* border: 1px solid var(--line); */
 	background: var(--panel);
 }
-
 
 aside ul {
 	font-size: 0.9rem;
@@ -685,28 +669,32 @@ aside ul {
 	list-style: none;
 }
 
-nav li,
 aside li {
+	counter-increment: sidebar-listing;
 	padding-inline-start: 0;
+	transition: padding-left 180ms ease;
 }
 
-aside li + li {
-	margin-block-start: 0;
+aside li::marker {
+	content: counter(sidebar-listing, decimal-leading-zero);
+	transition: padding-left 180ms ease;
 }
 
-aside ul > li::marker {
-	content: none;
-}
+/* aside li::before {
+	content: 
+} */
 
-aside h5,
+
+
+/* aside h5, */
 aside a {
-	/* font-size: 0.65rem; */
+	font-size: 0.65rem;
 	color: var(--accent);
 	display: inline;
-	padding-block: 0.65rem;
+	/* padding-block: 0.65rem; */
 	/* border-bottom: 1px solid var(--line); */
 	text-transform: uppercase;
-	transition: color 180ms ease, border-color 180ms ease, padding-left 180ms ease;
+	transition: color 180ms ease, border-color 180ms ease;
 	
 }
 
@@ -715,11 +703,11 @@ aside a:hover {
 	border-color: var(--hot); 
 }
 
-aside > small {
+/* aside > small {
 	display: block;
 	padding-bottom: 0.75rem;
 	border-bottom: 1px solid var(--line);
-}
+} */
 
 .page-sidebar-links {
 	margin: 0;
