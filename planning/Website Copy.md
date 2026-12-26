@@ -1,0 +1,246 @@
+---
+tags:
+  - planning
+  - copy
+---
+# Website Copy — The Institute for Iridescence
+
+Draft copy for **iridescence.institute** — the public-facing "corporate" skin of the project.
+Tone: institutional, clinical, quietly off. A company website that has been left running
+past its own relevance. It believes in what it sells, and it is selling something that
+does not quite exist yet.
+
+Navigable structure: **Home · Research · Technology · Publications · News · About · Contact · Research Portal**
+
+---
+
+## Global Elements
+
+### Slogan options (pick one for the masthead; rotate the rest as ticker lines)
+- Light. Materials. Life.
+- Iridescence as technology.
+- Engineering living materials that harvest, store, and transform light.
+- Structural colour for a cleaner tomorrow.
+- Photosynthetic skin for a brighter tomorrow.
+- Advancing research to re-oxygenize the Earth since the start of the Solar Maximum.
+
+### Status bar
+- `Last updated: —` *(page-level, set from `tended`)*
+- `System status: nominal`
+- `Solar maximum: ongoing`
+- `Portal access: restricted`
+
+### Footer
+- The Institute for Iridescence
+- Light. Materials. Life.
+- Site Index · Publications · Research Portal
+- © 3001 the Institute for Iridescence. All rights reserved.
+- `[ last-updated 2026-… ]`
+
+---
+
+## Home
+
+**H1 / hero**
+# The Institute for Iridescence
+
+**Subhead**
+Dedicated to diffractive potentialities since the start of the Solar Maximum.
+
+**Hero body**
+We are a private research laboratory developing iridescent solar skin — bio-inspired photonic surfaces that capture, convert, and store solar energy while producing the structural colour of the natural world. Our work sits at the intersection of light, botany, material, and energy, informing the design of photovoltaic surfaces for a brighter, oxygen-rich tomorrow.
+
+**CTA**
+- [ Explore Research ]
+- [ Enter Research Portal ]
+
+**Marquee / ticker**
+`Coming soon // SOLARSKIN // Be the first to know // īrid_07 now in field trials // Solar maximum: ongoing //`
+
+**Section — Research (field note 01)**
+We develop bio-inspired photonic materials that capture, convert, and store solar energy. Our iridescent solar skin organs form with advanced photonics to capture and create energy for a more sustainable future. [ Read more → ]
+
+**Section — Technology (field note 02)**
+Our solar skins combine iridescent photonic structures with photosynthetic biomimicry to achieve high-efficiency energy from the visible light spectrum. [ Read more → ]
+
+**Section — Featured research (field note 03)**
+*Living epidermal photonic crystals* — synthesizing triply periodic gyroid geometries to capture, refract, and transduce multi-spectral radiation into bio-electric quantum resonance. [ Read the field report → ]
+
+**Section — Research notes (field note 04)**
+The archive grows. New findings, field reports, and annotations are added continuously — check back to see what's new.
+
+**Section — Light relief (HUD)**
+The institute's light-map artwork, layered with offset highlights and shadows to suggest an embossed surface.
+
+**Pop-up**
+- Title: `SOLARSKIN™ — now in field trials`
+- Body: `A flexible, self-healing photovoltaic membrane. Be the first to know.`
+- Button: `OK`
+
+---
+
+## Research
+
+**H1**
+# Research
+
+**Intro**
+We develop bio-inspired photonic materials that capture, convert, and store solar energy. Our iridescent solar skin organs form with advanced photonics to capture and create energy for a more sustainable future.
+
+**Research areas**
+
+### Photonic Surfaces
+Bio-inspired materials that produce structural colour and harvest the light spectrum.
+
+### Solar Skin
+Flexible, self-healing photovoltaic membranes that maximize the efficiency of living systems. *Phase 3: Biomimetic photonic membrane* — investigating cellular iridescence, micro-optical diffraction lattices, and bio-mimetic solar energy harvesting membranes. Synthesizing living epidermal photonic crystals using triply periodic gyroid geometries to capture, refract, and transduce multi-spectral radiation into bio-electric quantum resonance.
+
+### Bioptic Materials
+Hybrid organic systems that grow, adapt, and respond to environmental stimuli.
+
+### Sustainable Energy
+Clean, scalable solutioning from the principles of iridescent science.
+
+**Sidebar / metadata**
+- Discipline: Iridescence · Physics · Botany / Plant Biology
+- Clearance: Public
+- Status: Ongoing
+- Related: [[#Technology]] · [[#Publications]]
+
+**Closing line**
+Advocating for a better tomorrow — adopting the iridescent framework for a technological optimism.
+
+---
+
+## Technology
+
+**H1**
+# Technology
+
+**Intro**
+Our solar skins combine iridescent photonic structures with photosynthetic biomimicry to achieve high-efficiency energy from the visible light spectrum.
+
+**Product — SOLARSKIN™**
+A flexible, self-healing photovoltaic membrane. SOLARSKIN™ is grown, not manufactured: a living epidermal film that captures, refracts, and transduces multi-spectral radiation into usable energy. [ Request field data → ]
+
+**Product — īrid_07 (Model 7, Gardener Series)**
+The seventh unit in the Gardener Series. Designed to tend, adapt, and return light to its environment. [ View specifications → ]
+
+**Specs (sample readout)**
+- Spectral range: 380–780 nm
+- Conversion: bio-electric quantum resonance
+- Geometry: triply periodic gyroid
+- Self-healing: yes
+- Status: field trials
+
+---
+
+## Publications
+
+**H1**
+# Publications
+
+**Intro**
+Recent work on iridescent photonic skins, spectral energy conversion, and bio-inspired materials.
+
+**List**
+- *Living Epidermal Photonic Crystals in Triply Periodic Gyroid Geometries* — 2026
+- *Structural Colour as a Survival Mechanism in Begonia* — 2026
+- *Spectral Energy Conversion in Bio-Inspired Photonic Skins* — 2025
+- *Toward Photosynthetic Skin: A Framework* — 2025
+
+**Note**
+Some records are held behind the Research Portal. [ Request access → ]
+
+---
+
+## News
+
+**H1**
+# News
+
+**Intro**
+Field notes, updates, and announcements from the Institute.
+
+**Items**
+- **SOLARSKIN™ enters field trials** — *Phase 3 of the biomimetic photonic membrane program begins.*
+- **īrid_07 joins the Gardener Series** — *Model 7 is now in the greenhouse.*
+- **Solar Maximum: ongoing** — *The Institute continues operations as scheduled.*
+- **Portal maintenance** — *The Research Portal is currently under restricted access.*
+
+---
+
+## About
+
+**H1**
+# About the Institute
+
+**Intro**
+The Institute for Iridescence is a private research laboratory dedicated to the development of iridescent solar skin. Our work sits at the intersection of light, botany, material, and energy, informing the design of photovoltaic surfaces.
+
+### Mission
+To engineer living materials that harvest, store, and transform light — and to prove that the beauty of the natural world is not decoration, but mechanism.
+
+### Our Story
+The Institute was founded at the start of the Solar Maximum, when the case for re-oxygenizing the Earth became impossible to ignore. What began as a study of iridescence in plants — a survival mechanism written in cellular nanoscale geometry — became a methodology. We call it the iridescent operation: a way of reading light and matter as a single, interferent system. Today the Institute operates a private laboratory, a research portal, and a growing archive of findings that shift over time.
+
+### Ethics + Sustainability
+We believe that the future of energy is already visible in the natural world. Our materials are grown, not extracted. We advocate for a better tomorrow by adopting the iridescent framework for technological optimism — and by questioning the absolutism that shapes extractive plant-human relations.
+
+**Accordion**
+- Mission — What is our goal?
+- Story
+- Ethics
+- Sustainability
+
+---
+
+## Contact
+
+**H1**
+# Contact
+
+**Intro**
+For research enquiries, partnerships, and press.
+
+- Email: `info@iridescence.institute`
+- Research Portal: [ portal.iridescence.institute ]
+- Address: *[ redacted ]*
+- Hours: *by appointment*
+
+**Note**
+The Institute does not accept unsolicited proposals. Researchers may request portal access.
+
+---
+
+## Research Portal *(gateway page on the institute site)*
+
+**H1**
+# Research Portal
+
+**Body**
+The Research Portal is the Institute's internal record of findings, field reports, and living data. Access is restricted to registered researchers.
+
+**Notice**
+⚠ This portal has been marked **defunct**. Some records may be incomplete, redacted, or no longer maintained.
+
+**CTA**
+- [ Enter Research Portal → ] → `portal.iridescence.institute`
+- [ Request access ]
+
+---
+
+## Microcopy / UI strings
+
+| Context | Copy |
+|---|---|
+| Nav | Home · Research · Technology · Publications · News · About · Contact · Research Portal |
+| Button | Explore · Read more · Request access · Enter portal · Be the first to know |
+| Loading | Establishing connection… |
+| Loading (portal) | Verifying entanglement key… |
+| Error | Key not recognized. Try again. |
+| Restricted | You only have clearance to view part of this file. |
+| Redacted | `[ REDACTED ]` |
+| Footer | Site Index · Copyright · All rights reserved |
+| Status | Last updated · System nominal · Solar maximum: ongoing |
+| Ticker | Coming soon // SOLARSKIN // Be the first to know |

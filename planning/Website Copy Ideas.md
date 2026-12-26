@@ -62,3 +62,12 @@ Our solar skins combine iridescent photonic structures with photosynthetic biomi
 **Publications**
 
 Recent work on iridescent photonic skins, spectral energy conversion, and bio-inspired materials.
+
+
+### About
+
+#### mission
+
+#### our story
+
+#### ethics + sustainability
