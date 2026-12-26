@@ -19,7 +19,8 @@ body {
 	position: relative;
 	isolation: isolate;
 	min-height: 80vh;
-	width: auto;
+	max-height:min-content ;
+	width: 100%;
 	padding: 20px;
 	display: flex;
 	flex-direction: column;
@@ -144,9 +145,112 @@ body {
 
 .slideshow .slide {
 	overflow: hidden;
-	font-size: min(28px, calc((100vw - 90px) / 28));
+	font-size: min(27px, calc((100vw - 90px) / 28));
 }
 
 pre {
 	padding: 0;
+	margin: 0;
+}
+
+/* Paste at the END of your stylesheet so these override the earlier rules */
+
+html, body {
+	height: 100%;
+	margin: 0;
+	overflow: hidden;            /* no scrollbars */
+}
+
+.lcd-page {
+	position: fixed;             /* fills the window, whatever wraps it */
+	inset: 0;
+	min-height: 0;
+	max-height: none;
+	overflow: hidden;
+	align-items: stretch;
+	padding-bottom: 60px;        /* room for .controls */
+}
+
+.slideshow {
+	flex: 1 1 0;                 /* takes the space left above the button */
+	min-height: 0;
+	min-width: 0;
+	grid-template-rows: minmax(0, 1fr);
+	container-type: size;        /* lets slides measure this box */
+}
+
+.slideshow .slide {
+	--cols: 100;                  /* characters in your longest line */
+	--rows: 25;                  /* lines in your tallest slide */
+	justify-self: center;
+	align-self: center;
+	min-height: 0;
+	max-width: none;
+	margin: 0;
+	line-height: 1.2;
+	font-size: min(
+		calc(98cqw / (var(--cols) * 0.62)),   /* fit width */
+		calc(98cqh / (var(--rows) * 1.2))     /* fit height */
+	);
+}
+
+.slideshow .slide pre {
+	font: inherit;
+}
+
+.slideshow .slide {
+  --cols: 102;
+  --rows: 28;           /* your art is 28 lines, not 25 */
+  position: relative;   /* the button is positioned against this */
+}
+
+.lcd-page {
+  /* the art's font size, shared by the slide and the button */
+  --f: min(
+    calc((100vw - 40px) * 0.98 / (102 * 0.62)),   /* fit width */
+    calc((100dvh - 80px) * 0.98 / (28 * 1.2))     /* fit height */
+  );
+}
+
+.slideshow { container-type: normal; }
+
+.slideshow .slide { font-size: var(--f); }
+
+/* invisible full-screen layer to position things on */
+.controls {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+.lcd-page .controls .glowing-button {
+  position: absolute;
+  left: 50%;                                /* the box is centred in your art */
+  top: calc(50dvh - 20px + var(--f) * 12.6); /* 10.5 lines below the art's centre */
+  translate: -50% -50%;
+  margin: 0;
+  padding: 0 1ch;
+  /* font-size: var(--f); */
+  /* line-height: 1.2; */
+  pointer-events: auto;                     /* makes it clickable */
+}
+
+.controls .counter {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 15px;
+  text-align: center;
+}
+
+.lcd-page { padding: 40px 20px; }        /* equal top and bottom */
+
+.slideshow .slide {
+  width: 101ch;          /* width of the dotted border, ignoring stray symbols */
+  overflow: visible;     /* don't clip lines that run long */
+  translate: 0 0.6em;    /* offsets the blank line before </pre> */
+}
+
+.lcd-page .controls .glowing-button {
+  top: calc(50dvh + var(--f) * 13.2);    /* moves the button with the art */
 }
