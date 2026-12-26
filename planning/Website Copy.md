@@ -192,14 +192,13 @@ The Institute was founded as an emergency response to the 10-year mass extinctio
 
 Our research led to creation of the first Habitats (**H**uman **A**tmospheric **B**io-**I**ntegrated **T**errestrial **A**rchitecture **T**echnology) which were built surrounding cities across the globe to protect our citizens from the increasingly toxic atmospheric conditions of the earth. In the 28 cycles since the extinction, we have continued to design, grow, and distribute our technologies; aiding in the expansion of the Habitat network across the globe.
 
+Oxygen levels in the atmosphere plummeted below the minimum required concentration to sustain humans. 
 
 cities have been settled into Habitats to await the restoration of an oxygenated Earth.
 
 of the Habitat network across the globe. 
 
 to shelter oxygen, and energy-dense organic sustenance to our habitants.
-
-Oxygen levels in the atmosphere plummeted below the minimum required concentration to sustain humans. 
 
 Bioengineered plants inside the biodomes — modified to improve light harvesting via photosynthesis — supply the Habitats with oxygen and energy-dense organic sustenance. In recent cycles, improvement of this technology has come to a standstill, stunting population growth.
 
@@ -208,7 +207,7 @@ The Institute was founded at the start of the Solar Maximum, when the mass extin
 Today the Institute operates the life support of the Habitat network, a private laboratory, a research portal, and a growing archive of findings that shift over time.
 
 ### Ethics + Sustainability
-We believe that the future of energy is already visible in the natural world. Our materials are grown, not extracted. We advocate for a better tomorrow by adopting the iridescent framework for technological optimism — and by questioning the absolutism that shapes extractive plant-human relations.
+
 
 **Accordion**
 - Mission — What is our goal?
