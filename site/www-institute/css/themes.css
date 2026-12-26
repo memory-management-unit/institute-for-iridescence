@@ -444,6 +444,8 @@ ol {
 li {
 	padding-inline-start: 0.25em;
 	line-height: 1.6;
+	display: list-item;
+	list-style-position: inside;
 }
 
 li + li {
@@ -451,7 +453,7 @@ li + li {
 }
 
 ul > li::marker {
-	content: "// ";
+	/* content: "// "; */
 	color: var(--accent);
 	font-family: "OCR A Extended", monospace;
 }
@@ -638,7 +640,7 @@ section p small::after {
 	counter-reset: sidebar-listing;
 } */
 
-/* Subtitle --- */
+/*--- SUBTITLE ---------------------------------------------------------- */
 main p {
 	font-family: var(--body-font);
 	font-size: 1.05rem;
@@ -674,6 +676,7 @@ aside li {
 	padding-inline-start: 0;
 	transition: padding-left 180ms ease;
 	border-bottom: 1px solid var(--line);
+	transition: padding-left 180ms ease;
 }
 
 aside li::marker {
@@ -688,12 +691,11 @@ aside a {
 	text-transform: uppercase;
 	align-items: baseline;
 	padding: 1rem;
-	transition: color 180ms ease, padding-left 180ms ease;
+	transition: color 180ms ease;
 }
 
-aside a:hover {
+aside li:hover {
 	padding-left: 0.35rem;
-	border-color: var(--hot); 
 }
 
 aside a:focus-visible {
