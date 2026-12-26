@@ -188,19 +188,19 @@ The Institute for Iridescence is the biotechnology provider responsible for Habi
 To keep the Habitats alive — and to prove that the beauty of the natural world is not decoration, but mechanism.
 
 ### Our Story
-The Institute was founded at the start of the Solar Maximum, as an emergency response to the mass extinction that destabilized the Earth's atmosphere. We supply Habitats across the globe to  
+The Institute was founded as an emergency response to the mass extinction that depleted the oxygen in the Earth's atmosphere at the start of the Solar Maximum. As communities across the globe have since adjusted to living exclusively in the Habitats, we continue to research, grow, and distribute advanced bio-engineered oxygenation and energy technologies to Habitats across the globe. 
 
+that protect them from toxic atmospheric conditions, including high levels of UV radiation.
 
+We 
 
-, to bio-engineer oxygen and energy-dense organic sustenance to the Habitats in an emergency response to the mass extinction event that destabilized the oxygen in our atmosphere
-
-the Habitats with in the rush to stabilize 
+to shelter oxygen, and energy-dense organic sustenance to our habitants.
 
 Today the Institute operates the life support of the Habitat network, working to restore oxygen to the Earth's surface.
 
 when a mass extinction event shifted our planetary conditions so severely that the Earth's surface could no longer support human life. Known as the
 
-Oxygen levels in the atmosphere plummeted below the minimum required concentration to sustain humans. Communities now live exclusively in city-sized biodomes called Habitats that protect them from toxic atmospheric conditions, including high levels of UV radiation.
+Oxygen levels in the atmosphere plummeted below the minimum required concentration to sustain humans. 
 
 Bioengineered plants inside the biodomes — modified to improve light harvesting via photosynthesis — supply the Habitats with oxygen and energy-dense organic sustenance. In recent cycles, improvement of this technology has come to a standstill, stunting population growth.
 
