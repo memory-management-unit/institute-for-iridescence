@@ -188,7 +188,9 @@ The Institute for Iridescence is the biotechnology provider responsible for Habi
 To keep the Habitats alive — and to prove that the beauty of the natural world is not decoration, but mechanism.
 
 ### Our Story
-In Periodic Cycle 28, a mass extinction event shifted the climactic conditions of the planet so severely that the Earth's surface could no longer support human life. Oxygen levels in the atmosphere plummeted below the minimum required concentration to sustain humans. Communities now live exclusively in city-sized biodomes called Habitats that protect them from toxic atmospheric conditions, including high levels of UV radiation.
+In Periodic Cycle 28, the Institute was founded at the start of the Solar Maximum, the mass extinction that shifted our planetary conditions so severely that the Earth's surface could no longer support human life. Known as the
+
+Working in response to Oxygen levels in the atmosphere plummeted below the minimum required concentration to sustain humans. Communities now live exclusively in city-sized biodomes called Habitats that protect them from toxic atmospheric conditions, including high levels of UV radiation.
 
 Bioengineered plants inside the biodomes — modified to improve light harvesting via photosynthesis — supply the Habitats with oxygen and energy-dense organic sustenance. In recent cycles, improvement of this technology has come to a standstill, stunting population growth.
 
