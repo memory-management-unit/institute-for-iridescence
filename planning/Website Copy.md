@@ -6,9 +6,13 @@ tags:
 # Website Copy — The Institute for Iridescence
 
 Draft copy for **iridescence.institute** — the public-facing "corporate" skin of the project.
-Tone: institutional, clinical, quietly off. A company website that has been left running
-past its own relevance. It believes in what it sells, and it is selling something that
-does not quite exist yet.
+Tone: institutional, clinical, quietly off. This is the company that keeps the Habitats alive,
+and it talks like a utility: calm, procedural, certain. Underneath the certainty, the numbers
+have stopped improving — and the company knows it.
+
+**Perspective:** the Institute is the biotechnology provider responsible for Habitat survival —
+the maker and maintainer of the bioengineered plants and solar skin that supply every biodome
+with oxygen and energy-dense sustenance. Its customers are Habitats; its product is survival.
 
 Navigable structure: **Home · Research · Technology · Publications · News · About · Contact · Research Portal**
 
@@ -18,21 +22,22 @@ Navigable structure: **Home · Research · Technology · Publications · News ·
 
 ### Slogan options (pick one for the masthead; rotate the rest as ticker lines)
 - Light. Materials. Life.
-- Iridescence as technology.
+- Life support, grown.
+- Keeping the Habitats alive since the start of the Solar Maximum.
 - Engineering living materials that harvest, store, and transform light.
-- Structural colour for a cleaner tomorrow.
 - Photosynthetic skin for a brighter tomorrow.
 - Advancing research to re-oxygenize the Earth since the start of the Solar Maximum.
 
 ### Status bar
 - `Last updated: —` *(page-level, set from `tended`)*
-- `System status: nominal`
+- `Habitat network status: nominal`
+- `Atmospheric O₂: within tolerance`
 - `Solar maximum: ongoing`
 - `Portal access: restricted`
 
 ### Footer
 - The Institute for Iridescence
-- Light. Materials. Life.
+- Life support, grown.
 - Site Index · Publications · Research Portal
 - © 3001 the Institute for Iridescence. All rights reserved.
 - `[ last-updated 2026-… ]`
@@ -45,23 +50,23 @@ Navigable structure: **Home · Research · Technology · Publications · News ·
 # The Institute for Iridescence
 
 **Subhead**
-Dedicated to diffractive potentialities since the start of the Solar Maximum.
+Life support, grown. Keeping the Habitats alive since the start of the Solar Maximum.
 
 **Hero body**
-We are a private research laboratory developing iridescent solar skin — bio-inspired photonic surfaces that capture, convert, and store solar energy while producing the structural colour of the natural world. Our work sits at the intersection of light, botany, material, and energy, informing the design of photovoltaic surfaces for a brighter, oxygen-rich tomorrow.
+We design, grow, and maintain the living systems that keep the Habitats habitable. Our bioengineered plants and iridescent solar skin harvest light, produce oxygen, and supply energy-dense sustenance to every biodome on the network. Since the extinction, our job has not changed: to keep the air breathable and the lights on.
 
 **CTA**
-- [ Explore Research ]
+- [ Explore Technology ]
 - [ Enter Research Portal ]
 
 **Marquee / ticker**
-`Coming soon // SOLARSKIN // Be the first to know // īrid_07 now in field trials // Solar maximum: ongoing //`
+`Coming soon // SOLARSKIN // Be the first to know // īrid_07 now in field trials // Habitat network: nominal //`
 
-**Section — Research (field note 01)**
+**Section — Technology (field note 01)**
+Our solar skins combine iridescent photonic structures with photosynthetic biomimicry to achieve high-efficiency energy from the visible light spectrum — powering Habitat life support with the light that falls on them. [ Read more → ]
+
+**Section — Research (field note 02)**
 We develop bio-inspired photonic materials that capture, convert, and store solar energy. Our iridescent solar skin organs form with advanced photonics to capture and create energy for a more sustainable future. [ Read more → ]
-
-**Section — Technology (field note 02)**
-Our solar skins combine iridescent photonic structures with photosynthetic biomimicry to achieve high-efficiency energy from the visible light spectrum. [ Read more → ]
 
 **Section — Featured research (field note 03)**
 *Living epidermal photonic crystals* — synthesizing triply periodic gyroid geometries to capture, refract, and transduce multi-spectral radiation into bio-electric quantum resonance. [ Read the field report → ]
@@ -121,7 +126,7 @@ Advocating for a better tomorrow — adopting the iridescent framework for a tec
 Our solar skins combine iridescent photonic structures with photosynthetic biomimicry to achieve high-efficiency energy from the visible light spectrum.
 
 **Product — SOLARSKIN™**
-A flexible, self-healing photovoltaic membrane. SOLARSKIN™ is grown, not manufactured: a living epidermal film that captures, refracts, and transduces multi-spectral radiation into usable energy. [ Request field data → ]
+A flexible, self-healing photovoltaic membrane. SOLARSKIN™ is grown, not manufactured: a living epidermal film that captures, refracts, and transduces multi-spectral radiation into usable energy — and keeps Habitat life support running on the light that falls on it. [ Request field data → ]
 
 **Product — īrid_07 (Model 7, Gardener Series)**
 The seventh unit in the Gardener Series. Designed to tend, adapt, and return light to its environment. [ View specifications → ]
@@ -132,6 +137,7 @@ The seventh unit in the Gardener Series. Designed to tend, adapt, and return lig
 - Geometry: triply periodic gyroid
 - Self-healing: yes
 - Status: field trials
+- Application: Habitat life support
 
 ---
 
@@ -165,7 +171,7 @@ Field notes, updates, and announcements from the Institute.
 **Items**
 - **SOLARSKIN™ enters field trials** — *Phase 3 of the biomimetic photonic membrane program begins.*
 - **īrid_07 joins the Gardener Series** — *Model 7 is now in the greenhouse.*
-- **Solar Maximum: ongoing** — *The Institute continues operations as scheduled.*
+- **Habitat network: nominal** — *Oxygen output across all Habitats remains within tolerance.*
 - **Portal maintenance** — *The Research Portal is currently under restricted access.*
 
 ---
@@ -176,13 +182,17 @@ Field notes, updates, and announcements from the Institute.
 # About the Institute
 
 **Intro**
-The Institute for Iridescence is a private research laboratory dedicated to the development of iridescent solar skin. Our work sits at the intersection of light, botany, material, and energy, informing the design of photovoltaic surfaces.
+The Institute for Iridescence is the biotechnology provider responsible for Habitat survival. We design, grow, and maintain the bioengineered plants and solar skin that supply every biodome with oxygen and energy-dense sustenance. Our work sits at the intersection of light, botany, material, and energy.
 
 ### Mission
-To engineer living materials that harvest, store, and transform light — and to prove that the beauty of the natural world is not decoration, but mechanism.
+To keep the Habitats alive — and to prove that the beauty of the natural world is not decoration, but mechanism.
 
 ### Our Story
-The Institute was founded at the start of the Solar Maximum, when the case for re-oxygenizing the Earth became impossible to ignore. What began as a study of iridescence in plants — a survival mechanism written in cellular nanoscale geometry — became a methodology. We call it the iridescent operation: a way of reading light and matter as a single, interferent system. Today the Institute operates a private laboratory, a research portal, and a growing archive of findings that shift over time.
+In Periodic Cycle 28, a mass extinction event shifted the climactic conditions of the planet so severely that the Earth's surface could no longer support human life. Oxygen levels in the atmosphere plummeted below the minimum required concentration to sustain humans. Communities now live exclusively in city-sized biodomes called Habitats that protect them from toxic atmospheric conditions, including high levels of UV radiation.
+
+Bioengineered plants inside the biodomes — modified to improve light harvesting via photosynthesis — supply the Habitats with oxygen and energy-dense organic sustenance. In recent cycles, improvement of this technology has come to a standstill, stunting population growth.
+
+The Institute was founded at the start of the Solar Maximum, when the mass extinction event shifted the climactic conditions of the planet and the case for re-oxygenizing the Earth became impossible to ignore. What began as a study of iridescence in plants — a survival mechanism written in cellular nanoscale geometry — became a methodology. We call it the iridescent operation: a way of reading light and matter as a single, interferent system. Today the Institute operates the life support of the Habitat network, a private laboratory, a research portal, and a growing archive of findings that shift over time.
 
 ### Ethics + Sustainability
 We believe that the future of energy is already visible in the natural world. Our materials are grown, not extracted. We advocate for a better tomorrow by adopting the iridescent framework for technological optimism — and by questioning the absolutism that shapes extractive plant-human relations.
@@ -201,7 +211,7 @@ We believe that the future of energy is already visible in the natural world. Ou
 # Contact
 
 **Intro**
-For research enquiries, partnerships, and press.
+For Habitat operators, research enquiries, partnerships, and press.
 
 - Email: `info@iridescence.institute`
 - Research Portal: [ portal.iridescence.institute ]
@@ -242,5 +252,5 @@ The Research Portal is the Institute's internal record of findings, field report
 | Restricted | You only have clearance to view part of this file. |
 | Redacted | `[ REDACTED ]` |
 | Footer | Site Index · Copyright · All rights reserved |
-| Status | Last updated · System nominal · Solar maximum: ongoing |
+| Status | Last updated · Habitat network: nominal · Atmospheric O₂: within tolerance · Solar maximum: ongoing |
 | Ticker | Coming soon // SOLARSKIN // Be the first to know |
