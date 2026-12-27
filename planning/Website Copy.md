@@ -188,9 +188,11 @@ The Institute for Iridescence is the biotechnology provider responsible for Habi
 To keep the Habitats alive — and to prove that the beauty of the natural world is not decoration, but mechanism.
 
 #### Time
-Before Christ (B.C.)
-After Death (A.D.)
-Before Solar Maximum (B.S.M.)
+|---Before Common Era (B.C.E.)
+|
+|---Common Era (C.E.)
+|
+|---Before Solar Maximum (B.S.M.)
 Solar Maximum (S.M.)
 
 ### Our Story
