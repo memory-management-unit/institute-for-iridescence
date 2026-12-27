@@ -184,10 +184,7 @@ Field notes, updates, and announcements from the Institute.
 **Intro**
 The Institute for Iridescence is the biotechnology provider responsible for Habitat survival. We design, grow, and maintain the bioengineered plants and solar skin that supply every biodome with oxygen and energy-dense sustenance. Our work sits at the intersection of light, botany, material, and energy.
 
-### Mission
-To keep the Habitats alive — and to prove that the beauty of the natural world is not decoration, but mechanism.
-
-#### Timeline
+### Timeline
 
 |--- 10,000-to-1 B.C.E. (Before Common Era)
 |
@@ -197,8 +194,16 @@ To keep the Habitats alive — and to prove that the beauty of the natural world
 |
 |--- 0-to-28/present S.M. (Solar Maximum)
 
+**The Common Era**
+
+
+**Before Solar Maximum**
+A period of human-induced global warming that led to the Solar Maximum. Marked by heavy industrialization, global capitalism, exponential technological advancement, and consequential natural resource extraction. Increased environmental demands saw the collapse of a stable global ecosystem, warming of the earth beyond habitable levels, and the extinction of mass plant life
+
 **Solar Maximum**
-A planetary period caused by a mass extinction event cause by human-induced global warming that depleted the earth's atmosphere of oxygen and ozone over 1000 years. The surface of the planet is uninhabitable due to the intensity of UV radiation and lack of oxygen due to
+The current planetary period caused by a mass extinction event that depleted the earth's atmosphere of oxygen and ozone over 1000 years. The surface of the planet has become uninhabitable due to the intensity of UV radiation and lack of oxygen.
+### Mission
+To keep the Habitats alive — and to prove that the beauty of the natural world is not decoration, but mechanism.
 ### Our Story
 The Institute was founded as a response to the 1000-year mass extinction event that slowly depleted the earth's atmosphere of oxygen, commencing the Solar Maximum. Our mission was simple: design a living solar technology system capable of sustaining human-life within an enclosed sheltering environment before the surface of the earth became uninhabitable.
 
