@@ -187,10 +187,16 @@ The Institute for Iridescence is the biotechnology provider responsible for Habi
 ### Mission
 To keep the Habitats alive — and to prove that the beauty of the natural world is not decoration, but mechanism.
 
-### Our Story
-The Institute was founded as a response to the 100-year mass extinction event that slowly depleted Earth's atmosphere of oxygen at the start of the Solar Maximum. Our mission was simple: To design a living solar technology system capable of sustaining human-life within an enclosed sheltering environment before the surface of the earth became uninhabitable.
+#### Time
+Before Christ (B.C.)
+After Death (A.D.)
+Before Solar Maximum (B.S.M.)
+Solar Maximum (S.M.)
 
-Our research led to the creation of the first Habitats:
+### Our Story
+The Institute was founded as a response to the 100-year mass extinction event that slowly depleted the earth's atmosphere of oxygen at the start of the Solar Maximum. Our mission was simple: design a living solar technology system capable of sustaining human-life within an enclosed sheltering environment before the surface of the earth became uninhabitable.
+
+Our research led to the creation of the first Habitats™︎ at the 50-year mark:
 
 **H**uman 
 **A**tmospheric 
@@ -200,15 +206,17 @@ Our research led to the creation of the first Habitats:
 **A**rchitecture 
 **T**echnology
 
-Which have successfully protected of our citizens from the increasingly toxic atmospheric conditions of the earth. In the 28 cycles since the extinction, earthlings have come to know the Habitats as home as we have continued to design, grow, and adapt our technologies for increasing population demand. 
+The Habitats™︎ have successfully protected of our citizens from the increasingly toxic atmospheric conditions of the earth since their invention. In the past 28 cycles, earthlings have come to know the Habitats™︎ as their only home while we  continued to design, grow, and adapt our technologies in response to an increasing population growth. 
 
-Expanding the Habitat network across the globe, 
+Today the Institute operates the life support of the Habitat network, a research and development laboratory
+
+Expanding the Habitat network across the globe, our patented bio-solar technology delivers enough oxygen and energy to support Habi
 
 Bioengineered plants inside the biodomes — modified to improve light harvesting via photosynthesis — supply the Habitats with oxygen and energy-dense organic sustenance. In recent cycles, improvement of this technology has come to a standstill, stunting population growth.
 
 The Institute was founded at the start of the Solar Maximum, when the mass extinction event shifted the climactic conditions of the planet and the case for re-oxygenizing the Earth became impossible to ignore. 
 
-Today the Institute operates the life support of the Habitat network, a private laboratory, a research portal, and a growing archive of findings that shift over time.
+
 
 ### Ethics + Sustainability
 
