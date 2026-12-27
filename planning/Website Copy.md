@@ -187,16 +187,17 @@ The Institute for Iridescence is the biotechnology provider responsible for Habi
 ### Mission
 To keep the Habitats alive — and to prove that the beauty of the natural world is not decoration, but mechanism.
 
-#### Time
-|---Before Common Era (B.C.E.)
+#### Timeline
+|--- 10,000-to-1 B.C.E. (Before Common Era)
 |
-|---Common Era (C.E.)
+|--- 1-to-2767 C.E. (Common Era)
 |
-|---Before Solar Maximum (B.S.M.)
-Solar Maximum (S.M.)
+|--- 1750-2767 C.E. = B.S.M. (Before Solar Maximum)
+|
+|--- 0-to-28/present S.M. (Solar Maximum)
 
 ### Our Story
-The Institute was founded as a response to the 100-year mass extinction event that slowly depleted the earth's atmosphere of oxygen at the start of the Solar Maximum. Our mission was simple: design a living solar technology system capable of sustaining human-life within an enclosed sheltering environment before the surface of the earth became uninhabitable.
+The Institute was founded as a response to the 1000-year mass extinction event that slowly depleted the earth's atmosphere of oxygen, commencing the Solar Maximum. Our mission was simple: design a living solar technology system capable of sustaining human-life within an enclosed sheltering environment before the surface of the earth became uninhabitable.
 
 Our research led to the creation of the first Habitats™︎ at the 50-year mark:
 
