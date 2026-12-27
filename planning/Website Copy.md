@@ -188,6 +188,7 @@ The Institute for Iridescence is the biotechnology provider responsible for Habi
 To keep the Habitats alive — and to prove that the beauty of the natural world is not decoration, but mechanism.
 
 #### Timeline
+
 |--- 10,000-to-1 B.C.E. (Before Common Era)
 |
 |--- 1-to-2767 C.E. (Common Era)
@@ -196,10 +197,12 @@ To keep the Habitats alive — and to prove that the beauty of the natural world
 |
 |--- 0-to-28/present S.M. (Solar Maximum)
 
+**Solar Maximum**
+A planetary period caused by a mass extinction event cause by human-induced global warming that depleted the earth's atmosphere of oxygen and ozone over 1000 years. The surface of the planet is uninhabitable due to the intensity of UV radiation and lack of oxygen due to
 ### Our Story
 The Institute was founded as a response to the 1000-year mass extinction event that slowly depleted the earth's atmosphere of oxygen, commencing the Solar Maximum. Our mission was simple: design a living solar technology system capable of sustaining human-life within an enclosed sheltering environment before the surface of the earth became uninhabitable.
 
-Our research led to the creation of the first Habitats™︎ at the 50-year mark:
+Our research led to the creation of the first Habitats™︎ at B.S.M. 50 (Before Solar Maximum / 2716 C.E.):
 
 **H**uman 
 **A**tmospheric 
@@ -209,7 +212,7 @@ Our research led to the creation of the first Habitats™︎ at the 50-year mark
 **A**rchitecture 
 **T**echnology
 
-The Habitats™︎ have successfully protected of our citizens from the increasingly toxic atmospheric conditions of the earth since their invention. In the past 28 cycles, earthlings have come to know the Habitats™︎ as their only home while we  continued to design, grow, and adapt our technologies in response to an increasing population growth. 
+In the past 28 cycles of the Solar Maximum, earthlings have come to know the Habitats™︎ as home The Habitats™︎ have successfully protected of our citizens from the increasingly toxic atmospheric conditions of the earth since their invention. I while we  continued to design, grow, and adapt our technologies in response to an increasing population growth. 
 
 Today the Institute operates the life support of the Habitat network, a research and development laboratory
 
