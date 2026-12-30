@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="dieresiscomb" format="2">
+	<advance width="573"/>
+	<unicode hex="0308"/>
+	<anchor x="303" y="500" name="_top"/>
+	<anchor x="303" y="753" name="top"/>
+	<outline>
+		<component base="period" xOffset="115" yOffset="682"/>
+		<component base="period" xOffset="310" yOffset="683"/>
+	</outline>
+</glyph>

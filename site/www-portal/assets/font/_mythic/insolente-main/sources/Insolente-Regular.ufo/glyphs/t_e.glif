@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="t_e" format="2">
+	<advance width="983"/>
+	<unicode hex="F4910"/>
+	<anchor x="553" y="0" name="bottom_1"/>
+	<anchor x="909" y="1" name="ogonek_1"/>
+	<anchor x="553" y="500" name="top_1"/>
+	<outline>
+		<contour>
+			<point x="529" y="-88" type="line"/>
+			<point x="566" y="-43"/>
+			<point x="650" y="-9"/>
+			<point x="727" y="0" type="curve" smooth="yes"/>
+			<point x="799" y="8"/>
+			<point x="872" y="-22"/>
+			<point x="909" y="-50" type="curve"/>
+			<point x="921" y="-41" type="line"/>
+			<point x="903" y="3"/>
+			<point x="873" y="158"/>
+			<point x="963" y="250" type="curve"/>
+			<point x="952" y="264" type="line"/>
+			<point x="915" y="222"/>
+			<point x="831" y="228"/>
+			<point x="809" y="260" type="curve"/>
+			<point x="797" y="253" type="line"/>
+			<point x="823" y="161"/>
+			<point x="793" y="91"/>
+			<point x="722" y="65" type="curve" smooth="yes"/>
+			<point x="661" y="43"/>
+			<point x="598" y="100"/>
+			<point x="566" y="194" type="curve"/>
+			<point x="936" y="413" type="line"/>
+			<point x="939" y="429" type="line"/>
+			<point x="803" y="406"/>
+			<point x="683" y="558"/>
+			<point x="693" y="611" type="curve"/>
+			<point x="680" y="611" type="line"/>
+			<point x="669" y="553"/>
+			<point x="488" y="474"/>
+			<point x="406" y="490" type="curve"/>
+			<point x="406" y="434" type="line"/>
+			<point x="489" y="437"/>
+			<point x="474" y="270"/>
+			<point x="388" y="213" type="curve"/>
+			<point x="389" y="196" type="line"/>
+			<point x="453" y="197"/>
+			<point x="474" y="142"/>
+			<point x="495" y="82" type="curve" smooth="yes"/>
+			<point x="513" y="32"/>
+			<point x="529" y="-28"/>
+			<point x="514" y="-82" type="curve"/>
+		</contour>
+		<contour>
+			<point x="91" y="-95" type="line"/>
+			<point x="158" y="7"/>
+			<point x="201" y="19"/>
+			<point x="327" y="-11" type="curve"/>
+			<point x="330" y="-1" type="line"/>
+			<point x="310" y="55"/>
+			<point x="248" y="75"/>
+			<point x="243" y="143" type="curve" smooth="yes"/>
+			<point x="242" y="160"/>
+			<point x="240" y="177"/>
+			<point x="238" y="194" type="curve"/>
+			<point x="126" y="189" type="line"/>
+			<point x="131" y="101"/>
+			<point x="81" y="11"/>
+			<point x="81" y="-87" type="curve"/>
+		</contour>
+		<contour>
+			<point x="127" y="131" type="curve"/>
+			<point x="241" y="137" type="line"/>
+			<point x="235" y="333"/>
+			<point x="238" y="449"/>
+			<point x="234" y="645" type="curve" smooth="yes"/>
+			<point x="233" y="693"/>
+			<point x="237" y="789"/>
+			<point x="238" y="837" type="curve"/>
+			<point x="219" y="840" type="line"/>
+			<point x="200" y="791"/>
+			<point x="190" y="765"/>
+			<point x="159" y="743" type="curve" smooth="yes"/>
+			<point x="126" y="719"/>
+			<point x="96" y="713"/>
+			<point x="53" y="720" type="curve"/>
+			<point x="51" y="706" type="line"/>
+			<point x="103" y="683"/>
+			<point x="114" y="648"/>
+			<point x="119" y="541" type="curve" smooth="yes"/>
+			<point x="125" y="416"/>
+			<point x="124" y="264"/>
+		</contour>
+		<contour>
+			<point x="6" y="367" type="line"/>
+			<point x="22" y="404"/>
+			<point x="83" y="432"/>
+			<point x="181" y="430" type="curve" smooth="yes"/>
+			<point x="267" y="429"/>
+			<point x="489" y="437"/>
+			<point x="512" y="437" type="curve"/>
+			<point x="542" y="473"/>
+			<point x="552" y="475"/>
+			<point x="554" y="516" type="curve"/>
+			<point x="510" y="501"/>
+			<point x="538" y="497"/>
+			<point x="284" y="498" type="curve" smooth="yes"/>
+			<point x="190" y="498"/>
+			<point x="125" y="498"/>
+			<point x="62" y="496" type="curve"/>
+			<point x="17" y="462"/>
+			<point x="-3" y="413"/>
+			<point x="-5" y="373" type="curve"/>
+		</contour>
+		<contour>
+			<point x="554" y="268" type="line"/>
+			<point x="580" y="333"/>
+			<point x="567" y="407"/>
+			<point x="540" y="445" type="curve"/>
+			<point x="628" y="489" type="line"/>
+			<point x="642" y="445"/>
+			<point x="662" y="399"/>
+			<point x="751" y="376" type="curve"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+			<string>t</string>
+			<key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+			<string>e</string>
+		</dict>
+	</lib>
+</glyph>

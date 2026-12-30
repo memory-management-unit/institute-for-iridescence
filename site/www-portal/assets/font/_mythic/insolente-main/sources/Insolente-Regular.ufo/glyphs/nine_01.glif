@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="nine_01" format="2">
+	<advance width="600"/>
+	<outline>
+		<component base="bout_8"/>
+		<component base="bout_5"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+			<array>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>0</integer>
+					<key>name</key>
+					<string>bout_8</string>
+				</dict>
+			</array>
+		</dict>
+	</lib>
+</glyph>

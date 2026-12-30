@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard ~ Research Portal </title>
+    <link href="css/portal.css" rel="stylesheet" type="text/css" media="all">
+    <link href="css/portal-themes.css" rel="stylesheet" type="text/css" media="all">
+
+    <script src="js/loader.js" defer></script>
+    <script src="js/annotations.js" defer></script>
+    <script src="js/help-button.js" defer></script>
+    <script src="js/theme.js" defer></script>
+  </head>
+
+  <body onload="loader()">
+    <!-- <body> -->
+
+    <!-- OVERLAY -->
+    <!-- <div id="gradient"></div>
+    <div id="noise"></div> -->
+    
+    <!-- LOADER -->
+    <!-- <div id="loader">
+        <img src="assets/gif/skin_transition.gif" alt="Loading...">
+        
+    </div> -->
+
+    
+    <!-- LAYERS -->
+    <div id="main" class="animate-bottom">
+        <!-- TITLE -->
+        <div id="title">
+            <h1>
+                <span 
+                    id="axes" 
+                    class="clickable" 
+                    onclick="showDefinition()"
+                    data-annotation-svg="/assets/svg/axes_circle.svg"
+                    data-annotation-type="circle"
+                    data-definition-position="below"
+                    data-annotation-container="svg-container1"
+                    data-annotation-definition="axes-definition">
+                    axes
+                </span> 
+                of 
+                <span 
+                    id="interference" 
+                    class="clickable" 
+                    onclick="showDefinition()"
+                    data-annotation-svg="/assets/svg/interference_underline.svg"
+                    data-definition-position="above"
+                    data-annotation-type="underline"
+                    data-annotation-container="svg-container2"
+                    data-annotation-definition="interference-definition">
+                    interference
+                </span>
+            </h1>
+
+            <!-- Empty svg containers for loading annotations via JS -->
+            <div id="svg-container1" class="annotation-container"></div>
+            <div id="svg-container2" class="annotation-container"></div>
+        </div>
+
+        <!-- Annotation Definitions -->
+        <p id="axes-definition" class="annotation-definition">
+            Perpendicular lines used in coordinate systems to measure and map positions relative to space and time. 3 axes describe interferent positionalities of iridescent materials.
+        </p>
+
+        <p id="interference-definition" class="annotation-definition">
+            A phenomenon where two or more light waves overlap and superimpose, resulting in an additive wave pattern that is constructive or destructive depending on their relative phases.
+        </p>
+
+        <!-- Background -->
+        <img id="background" src="assets/img/testEpidermis.0.png"></img>
+
+        <svg id="frame" height="100%" width="100%" xmlns="http://www.w3.org/2000/svg">
+            <circle r="15" cx="5%" cy="5%" fill="white"/>
+            <circle r="15" cx="50%" cy="5%" fill="white"/>
+            <circle r="15" cx="95%" cy="5%" fill="white"/>
+            <line x1="5%" y1="5%" x2="95%" y2="5%" style="stroke:rgb(255, 255, 255);stroke-width:10px" />
+            
+            <circle r="15" cx="5%" cy="95%" fill="white"/>
+            <circle r="15" cx="50%" cy="95%" fill="white"/>
+            <circle r="15" cx="95%" cy="95%" fill="white"/>
+            <line x1="5%" y1="95%" x2="95%" y2="95%" style="stroke:rgb(255, 255, 255);stroke-width:10px" />
+
+            <line x1="5%" y1="5%" x2="5%" y2="95%" style="stroke:rgb(255, 255, 255);stroke-width:2px; stroke-linecap:round; stroke-dasharray:10,10" />
+            <line x1="95%" y1="5%" x2="95%" y2="95%" style="stroke:rgb(255, 255, 255);stroke-width:2px; stroke-linecap:round; stroke-dasharray:10,10" />
+        </svg>
+
+        <div id="page-dim">
+            <img id="help-button" src="assets/img/help.svg"></img>
+            <div id="help-popup">
+                <h1>axes of interference</h1>
+                <h2>a digital garden <br> by <br> Hailey Guzik</h2>
+                <h3><a href="">about</a></h3>
+                <h3><a href="">references</a></h3>
+                <h3><a href="">how to use the garden</a></h3>  
+            </div>
+        </div>
+
+
+    </div>
+
+  </body>
+</html>
+
+

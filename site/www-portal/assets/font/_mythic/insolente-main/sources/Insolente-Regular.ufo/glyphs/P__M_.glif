@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="P_M" format="2">
+	<advance width="1455"/>
+	<unicode hex="F4010"/>
+	<outline>
+		<contour>
+			<point x="566" y="2" type="line"/>
+			<point x="566" y="178"/>
+			<point x="579" y="331"/>
+			<point x="607" y="406" type="curve" smooth="yes"/>
+			<point x="637" y="487"/>
+			<point x="719" y="569"/>
+			<point x="775" y="613" type="curve"/>
+			<point x="785" y="545"/>
+			<point x="814" y="501"/>
+			<point x="805" y="408" type="curve"/>
+			<point x="800" y="29" type="line"/>
+			<point x="940" y="2" type="line"/>
+			<point x="935" y="101"/>
+			<point x="928" y="275"/>
+			<point x="948" y="348" type="curve" smooth="yes"/>
+			<point x="970" y="427"/>
+			<point x="981" y="474"/>
+			<point x="1043" y="540" type="curve" smooth="yes"/>
+			<point x="1076" y="575"/>
+			<point x="1128" y="606"/>
+			<point x="1253" y="594" type="curve"/>
+			<point x="1190" y="540"/>
+			<point x="1178" y="426"/>
+			<point x="1174" y="334" type="curve" smooth="yes"/>
+			<point x="1170" y="247"/>
+			<point x="1173" y="142"/>
+			<point x="1159" y="79" type="curve"/>
+			<point x="1198" y="81"/>
+			<point x="1243" y="64"/>
+			<point x="1303" y="88" type="curve"/>
+			<point x="1286" y="219"/>
+			<point x="1298" y="304"/>
+			<point x="1310" y="402" type="curve" smooth="yes"/>
+			<point x="1321" y="495"/>
+			<point x="1364" y="619"/>
+			<point x="1445" y="746" type="curve"/>
+			<point x="1427" y="755" type="line"/>
+			<point x="1330" y="648"/>
+			<point x="1159" y="692"/>
+			<point x="1186" y="796" type="curve"/>
+			<point x="1161" y="797" type="line"/>
+			<point x="1133" y="696"/>
+			<point x="981" y="589"/>
+			<point x="935" y="477" type="curve"/>
+			<point x="956" y="523"/>
+			<point x="967" y="590"/>
+			<point x="956" y="641" type="curve" smooth="yes"/>
+			<point x="945" y="692"/>
+			<point x="881" y="728"/>
+			<point x="897" y="791" type="curve"/>
+			<point x="871" y="803" type="line"/>
+			<point x="846" y="743"/>
+			<point x="789" y="693"/>
+			<point x="721" y="642" type="curve" smooth="yes"/>
+			<point x="670" y="604"/>
+			<point x="626" y="549"/>
+			<point x="597" y="509" type="curve" smooth="yes"/>
+			<point x="585" y="493"/>
+			<point x="575" y="478"/>
+			<point x="569" y="469" type="curve"/>
+			<point x="569" y="477"/>
+			<point x="569" y="485"/>
+			<point x="570" y="493" type="curve"/>
+			<point x="506" y="428" type="line"/>
+			<point x="503" y="380"/>
+			<point x="455" y="329"/>
+			<point x="450" y="278" type="curve" smooth="yes"/>
+			<point x="436" y="141"/>
+			<point x="427" y="40"/>
+			<point x="423" y="17" type="curve"/>
+		</contour>
+		<component base="empattement_maj1" xOffset="-30" yOffset="-70"/>
+		<component base="empattement_maj1" xOffset="291" yOffset="-62"/>
+		<contour>
+			<point x="107" y="25" type="curve"/>
+			<point x="156" y="58"/>
+			<point x="179" y="3"/>
+			<point x="243" y="29" type="curve"/>
+			<point x="238" y="347" type="line" smooth="yes"/>
+			<point x="236" y="451"/>
+			<point x="244" y="473"/>
+			<point x="244" y="537" type="curve" smooth="yes"/>
+			<point x="244" y="560"/>
+			<point x="246" y="574"/>
+			<point x="250" y="606" type="curve" smooth="yes"/>
+			<point x="257" y="662"/>
+			<point x="264" y="722"/>
+			<point x="271" y="778" type="curve"/>
+			<point x="260" y="785" type="line"/>
+			<point x="237" y="736"/>
+			<point x="213" y="727"/>
+			<point x="170" y="705" type="curve" smooth="yes"/>
+			<point x="125" y="682"/>
+			<point x="69" y="667"/>
+			<point x="26" y="674" type="curve"/>
+			<point x="20" y="661" type="line"/>
+			<point x="92" y="635"/>
+			<point x="126" y="601"/>
+			<point x="124" y="538" type="curve" smooth="yes"/>
+			<point x="121" y="430"/>
+			<point x="123" y="148"/>
+		</contour>
+		<component base="empattement_maj1" xOffset="665" yOffset="-62"/>
+		<contour>
+			<point x="442" y="117" type="curve"/>
+			<point x="456" y="164" type="line"/>
+			<point x="456" y="213"/>
+			<point x="571" y="266"/>
+			<point x="571" y="472" type="curve" smooth="yes"/>
+			<point x="571" y="649"/>
+			<point x="460" y="724"/>
+			<point x="393" y="790" type="curve"/>
+			<point x="384" y="790" type="line"/>
+			<point x="379" y="703"/>
+			<point x="319" y="635"/>
+			<point x="236" y="565" type="curve"/>
+			<point x="240" y="472" type="line"/>
+			<point x="287" y="524"/>
+			<point x="357" y="595"/>
+			<point x="407" y="637" type="curve"/>
+			<point x="454" y="597"/>
+			<point x="492" y="372"/>
+			<point x="425" y="242" type="curve"/>
+			<point x="387" y="301"/>
+			<point x="287" y="375"/>
+			<point x="224" y="358" type="curve"/>
+			<point x="226" y="289" type="line"/>
+			<point x="275" y="300"/>
+			<point x="442" y="172"/>
+		</contour>
+		<component base="empattement_maj2" xOffset="831" yOffset="-44"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+			<array>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>1</integer>
+					<key>name</key>
+					<string>empattement_maj1</string>
+				</dict>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>2</integer>
+					<key>name</key>
+					<string>empattement_maj1</string>
+				</dict>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>4</integer>
+					<key>name</key>
+					<string>empattement_maj1</string>
+				</dict>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>6</integer>
+					<key>name</key>
+					<string>empattement_maj2</string>
+				</dict>
+			</array>
+			<key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+			<string>P</string>
+			<key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+			<string>M</string>
+		</dict>
+	</lib>
+</glyph>

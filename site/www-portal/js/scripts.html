@@ -1,0 +1,57 @@
+    <script>
+        // añade un preloader a body con un minimo de tiempo :))
+        const startTime = Date.now();
+        const minLoadTime = 2000; // tiempo minimo en milisegundos
+
+        window.addEventListener('load', () => {
+            const elapsedTime = Date.now() - startTime;
+            const remainingTime = Math.max(0, minLoadTime - elapsedTime);
+
+            setTimeout(() => {
+                const body = document.querySelector('body');
+                body.classList.add('loaded');
+            }, remainingTime);
+        });
+    </script>
+
+    <script>
+        // AUDIO
+        const audioMirlo = new Audio ("https://file.garden/aKIVCHfXzhwEFeJZ/inthemeantime/sounds%20effects/se_shiny_cowbirds_singing.wav");
+        var isPlaying = false;
+
+        function togglePlay() {
+        isPlaying ? audioMirlo.pause() : audioMirlo.play();
+        };
+
+        audioMirlo.onplaying = function() {
+        isPlaying = true;
+        };
+        audioMirlo.onpause = function() {
+        isPlaying = false;
+        };
+    
+    </script>
+
+    <script>
+         // MOUSE OVER TRANSITION W/ AUDIO the shed
+        (() => {
+        const shed = document.getElementById("circle");
+        shed.onmouseover = function() {
+        //this.src = "../edited_images/pngs/ei_opened_shed.png";
+        };
+        shed.onmouseout = function() {
+        //this.src = "../edited_images/pngs/ei_closed_shed.png";
+        };
+
+        // cambia a imagen con puerta abierta
+        (new Image).src = "../edited_images/pngs/ei_opened_shed.png";
+        })();
+
+        // pone audio de preview cuando se hovea (is that a word ???) the shed
+        const audio_shed = new Audio ("https://file.garden/aKIVCHfXzhwEFeJZ/inthemeantime/sounds%20effects/se_the_shed_preview.wav");
+
+        shed.addEventListener("mouseover", () => {
+        audio_shed.play();
+        })
+    
+    </script>

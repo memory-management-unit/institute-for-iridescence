@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="m" format="2">
+	<advance width="852"/>
+	<unicode hex="006D"/>
+	<outline>
+		<contour>
+			<point x="64" y="-65" type="line"/>
+			<point x="186" y="35" type="line"/>
+			<point x="180" y="171"/>
+			<point x="186" y="305"/>
+			<point x="186" y="435" type="curve"/>
+			<point x="208" y="395"/>
+			<point x="321" y="389"/>
+			<point x="353" y="411" type="curve"/>
+			<point x="352" y="385"/>
+			<point x="386" y="359"/>
+			<point x="385" y="333" type="curve"/>
+			<point x="459" y="483" type="line"/>
+			<point x="385" y="446"/>
+			<point x="282" y="511"/>
+			<point x="294" y="609" type="curve"/>
+			<point x="281" y="609" type="line"/>
+			<point x="250" y="515"/>
+			<point x="122" y="434"/>
+			<point x="55" y="525" type="curve"/>
+			<point x="46" y="518" type="line"/>
+			<point x="84" y="353"/>
+			<point x="75" y="91"/>
+			<point x="49" y="-57" type="curve"/>
+		</contour>
+		<component base="empattement_2" xOffset="-80" yOffset="-62"/>
+		<component base="n" xOffset="275"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+			<array>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>1</integer>
+					<key>name</key>
+					<string>empattement_2</string>
+				</dict>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>2</integer>
+					<key>name</key>
+					<string>n</string>
+				</dict>
+			</array>
+		</dict>
+	</lib>
+</glyph>

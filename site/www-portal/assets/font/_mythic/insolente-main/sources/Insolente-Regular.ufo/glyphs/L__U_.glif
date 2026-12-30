@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="L_U" format="2">
+	<advance width="1371"/>
+	<unicode hex="F3250"/>
+	<outline>
+		<contour>
+			<point x="824" y="-31" type="curve"/>
+			<point x="771" y="45" type="line"/>
+			<point x="762" y="53"/>
+			<point x="694" y="74"/>
+			<point x="632" y="88" type="curve"/>
+			<point x="650" y="-8" type="line"/>
+			<point x="688" y="25"/>
+			<point x="749" y="50"/>
+		</contour>
+		<component base="L"/>
+		<component base="U" xOffset="576"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+			<array>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>1</integer>
+					<key>name</key>
+					<string>L</string>
+				</dict>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>2</integer>
+					<key>name</key>
+					<string>U</string>
+				</dict>
+			</array>
+			<key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+			<string>L</string>
+			<key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+			<string>U</string>
+		</dict>
+	</lib>
+</glyph>

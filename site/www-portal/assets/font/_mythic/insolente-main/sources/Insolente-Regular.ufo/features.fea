@@ -1,0 +1,320 @@
+@Uppercase = [ A Aacute Acircumflex Adieresis Agrave B C D E Eacute Ecircumflex Edieresis Egrave Emacron F G H I Iacute Idieresis Igrave J K L M N O Oacute Ocircumflex Odieresis Ograve OE P Q R S T U Uacute Ucircumflex Udieresis Ugrave V W X Y Z D.01 E.01 G.01 L.02 M.01 Q.01 Q.03 F_i F_l Y_02 A_O.01 L_U.01 P_M.01 A_E OE A_O A_U_L_A C_H C_Q D_E D_U_D_E_L_A E_A Eacute_E E_S E_T E_U F_F_E F_V G_U I_E L_E L_L L_U M_P N_E N_N O_F O_T O_Idieresis P_M P_E R_E R_I R_S S_S S_C S_E S_L S_T T_E T_T U_E U_L X_L X_C X_L_L X_S 
+ ];
+
+@Lowercase = [ a aacute acircumflex adieresis agrave b c ccedilla d e eacute ecircumflex edieresis egrave emacron f g h i iacute icircumflex idieresis igrave j k l m n o oacute ocircumflex odieresis ograve p q r s t u uacute ucircumflex udieresis ugrave v w x y z g.01 g.02 g.03 g.04 h.01 k.01 e.liga r.02 v.01 x.01 y.01 m.g.liga f_f_i f_i f_l o_e u_n c_h.01 e_s.01 e_u.01 l_u.01 o_f.01 a_e.02 e_s.02 m_p.02 r_s.02 e_s.03 a_e a_o a_u_l_a c_h c_q d_e d_u_d_e_l_a eacute_e e_a e_s e_t ecircumflex_t_e e_t_t e_t_t_e e_u e_s e_s_s_e f_e f_f f_f_e f_v g_u h_o_f_e i_e i_l l_e l_l l_u l_u_i m_p n_a n_e  n_n o_f o_t o_idieresis o_t_e r_e r_egrave_r_e r_i r_s s_c s_c_e s_e s_e s_l s_l_l s_s s_t t_e t_t u_e u_l u_n_e x_c x_l x_l_l x_s
+ ];
+
+# Prefix: Languagesystems
+# automatic
+languagesystem DFLT dflt;
+
+feature liga {
+# on s'occupe d'abord des ligatures standards (non-inclusives):
+lookupflag IgnoreMarks;
+sub f f i by f_f_i;
+sub f f by f_f;
+sub f i by f_i;
+sub f l by f_l;
+sub o e by o_e;
+sub a e by a_e;
+sub F i by F_i;
+sub F l by F_l;
+
+# pour faciliter la saisie sans passer par le point médian, on remplace les .. par des points médians. On cherche donc toutes les suites de 2 points pour les remplacer par un point médian (et les suites de 3 points par une ellipse):
+
+lookup point {
+		sub period period by periodcentered;
+		sub period period period by ellipsis;
+} point;
+
+lookup macron {
+	sub e' r periodcentered by emacron;
+	sub egrave' r periodcentered by emacron;
+	sub E' R periodcentered by Emacron;
+	sub Egrave' R periodcentered by Emacron;
+	sub e' c periodcentered h by emacron;
+	sub egrave' c periodcentered h by emacron;
+	sub E' C periodcentered H by Emacron;
+	sub Egrave' C periodcentered H by Emacron;
+	sub eacute' t e periodcentered s s by emacron;
+	sub egrave' t e periodcentered s s by emacron;
+	sub Eacute' T E periodcentered S S by Emacron;
+	sub Egrave' T E periodcentered S S by Emacron;
+	} macron;
+
+
+ # AJOUTEZ VOS LIGATURES INCLUSIVES ICI ♥ ♥ : (voir en haut pour l'ordre/cascade et le lien vers la syntaxe/tableau QUNI)
+
+
+lookup ligaturesinclusives {
+		sub I periodcentered E by I_E;
+
+sub A periodcentered E by A_E;
+sub A periodcentered O by A_O;
+sub A U periodcentered Agrave space L A by A_U_L_A;
+sub Agrave space L A periodcentered A U by A_U_L_A;
+sub C periodcentered H by C_H;
+sub C periodcentered Q by C_Q;
+sub D periodcentered E by D_E;
+sub D U periodcentered D E space L A by D_U_D_E_L_A;
+sub E periodcentered A by E_A;
+sub E periodcentered S by E_S;
+sub E periodcentered T by E_T;
+sub E periodcentered U by E_U;
+sub Eacute periodcentered E by Eacute_E;
+sub F periodcentered F E by F_F_E;
+sub F periodcentered V by F_V;
+sub G periodcentered U by G_U;
+sub O periodcentered F by O_F;
+sub L periodcentered E by L_E;
+sub L periodcentered L by L_L;
+sub L periodcentered U by L_U;
+sub M periodcentered P by M_P;
+sub N periodcentered E by N_E;
+sub N periodcentered N by N_N;
+sub O N periodcentered A by O_F;
+sub O periodcentered Idieresis by O_Idieresis;
+sub O periodcentered I by O_Idieresis;
+sub O periodcentered F by O_F;
+sub O periodcentered T by O_T;
+sub P periodcentered M by P_M;
+sub P periodcentered E by P_E;
+sub R periodcentered E by R_E;
+sub R periodcentered I by R_I;
+sub R periodcentered R I by R_I;
+sub R periodcentered S by R_S;
+sub S periodcentered C by S_C;
+sub S periodcentered E by S_E;
+sub S periodcentered L by S_L;
+sub S periodcentered S by S_S;
+sub S periodcentered T by S_T;
+sub T periodcentered E by T_E;
+sub T periodcentered T by T_T;
+sub U periodcentered E by U_E;
+sub U periodcentered L by U_L;
+sub X periodcentered C by X_C;
+sub X periodcentered L by X_L;
+sub X periodcentered L L by X_L_L;
+sub X periodcentered S by X_S;
+
+
+		sub a u periodcentered agrave space l a by a_u_l_a;
+		sub agrave space l a periodcentered a u by a_u_l_a;
+		sub a periodcentered e by a_e;
+		sub a periodcentered o by a_o;
+		sub c periodcentered h by c_h;
+		sub c periodcentered q by c_q;
+		sub d periodcentered e by d_e;
+		sub d u periodcentered d e space l a by d_u_d_e_l_a;
+		sub eacute periodcentered e by eacute_e;
+		sub e periodcentered a by e_a;
+		sub e periodcentered t by e_t;
+		sub ecircumflex t periodcentered e by ecircumflex_t_e;
+		sub e periodcentered t t by e_t_t;
+		sub e periodcentered t t e by e_t_t_e;
+		sub e periodcentered s by e_s;
+		sub e periodcentered s s e by e_s_s_e;
+		sub e periodcentered u by e_u;
+		sub f periodcentered e by f_e;
+		sub f periodcentered v by f_v;
+		sub f periodcentered f e by f_f_e;
+		sub g periodcentered u by g_u;
+		sub h o periodcentered f e by h_o_f_e;
+		sub i periodcentered e by i_e;
+		sub i periodcentered l by i_l;
+		sub l periodcentered e by l_e;
+		sub l periodcentered l by l_l;
+		sub l periodcentered u by l_u;
+		sub l periodcentered u i by l_u_i;
+		sub m periodcentered p by m_p;
+		sub n periodcentered a  by n_a;
+		sub n periodcentered e by n_e;
+		sub n periodcentered n by n_n;
+		sub o periodcentered f by o_f;
+		sub o periodcentered idieresis by o_idieresis;
+		sub o periodcentered t by o_t;
+		sub o periodcentered t e by o_t_e;
+		sub p periodcentered e by p_e;
+		sub p periodcentered m by p_m;
+		sub r periodcentered e by r_e;
+		sub r periodcentered egrave r e by r_egrave_r_e;
+		sub r periodcentered i by r_i;
+		sub r periodcentered s by r_s;
+		sub s periodcentered c by s_c;
+		sub s periodcentered s by s_s;
+		sub s periodcentered c e by s_c_e;
+		sub s periodcentered e by s_e;
+		sub s periodcentered l l by s_l_l;
+		sub periodcentered s s by s_s;
+		sub s periodcentered t by s_t;
+		sub s periodcentered l by s_l;
+		sub t periodcentered e by t_e;
+		sub t periodcentered t by t_t;
+		sub u periodcentered e by u_e;
+		sub u periodcentered l by u_l;
+		sub u periodcentered n by u_n;
+		sub u n periodcentered e by u_n_e;
+		sub x periodcentered c by x_c;
+		sub x periodcentered l by x_l;
+		sub x periodcentered l l by x_l_l;
+		sub x periodcentered s by x_s;
+} ligaturesinclusives;
+} liga;
+
+feature dlig {
+
+} dlig;
+
+feature rlig {
+# on s'occupe d'abord des ligatures standards (non-inclusives):
+lookupflag IgnoreMarks;
+sub f f i by f_f_i;
+sub f f by f_f;
+sub f i by f_i;
+sub f l by f_l;
+sub o e by o_e;
+sub a e by a_e;
+sub F i by F_i;
+sub F l by F_l;
+
+# pour faciliter la saisie sans passer par le point médian, on remplace les .. par des points médians. On cherche donc toutes les suites de 2 points pour les remplacer par un point médian (et les suites de 3 points par une ellipse):
+
+lookup point2 {
+		sub period period by periodcentered;
+		sub period period period by ellipsis;
+} point2;
+
+lookup macron2 {
+	sub e' r periodcentered by emacron;
+	sub egrave' r periodcentered by emacron;
+	sub E' R periodcentered by Emacron;
+	sub Egrave' R periodcentered by Emacron;
+	sub e' c periodcentered h by emacron;
+	sub egrave' c periodcentered h by emacron;
+	sub E' C periodcentered H by Emacron;
+	sub Egrave' C periodcentered H by Emacron;
+	sub eacute' t e periodcentered s s by emacron;
+	sub egrave' t e periodcentered s s by emacron;
+	sub Eacute' T E periodcentered S S by Emacron;
+	sub Egrave' T E periodcentered S S by Emacron;
+	} macron2;
+
+
+ # AJOUTEZ VOS LIGATURES INCLUSIVES ICI ♥ ♥ : (voir en haut pour l'ordre/cascade et le lien vers la syntaxe/tableau QUNI)
+
+
+lookup ligaturesinclusives2 {
+		sub I periodcentered E by I_E;
+
+sub A periodcentered E by A_E;
+sub A periodcentered O by A_O;
+sub A U periodcentered Agrave space L A by A_U_L_A;
+sub Agrave space L A periodcentered A U by A_U_L_A;
+sub C periodcentered H by C_H;
+sub C periodcentered Q by C_Q;
+sub D periodcentered E by D_E;
+sub D U periodcentered D E space L A by D_U_D_E_L_A;
+sub E periodcentered A by E_A;
+sub E periodcentered S by E_S;
+sub E periodcentered T by E_T;
+sub E periodcentered U by E_U;
+sub Eacute periodcentered E by Eacute_E;
+sub F periodcentered F E by F_F_E;
+sub F periodcentered V by F_V;
+sub G periodcentered U by G_U;
+sub O periodcentered F by O_F;
+sub L periodcentered E by L_E;
+sub L periodcentered L by L_L;
+sub L periodcentered U by L_U;
+sub M periodcentered P by M_P;
+sub N periodcentered E by N_E;
+sub N periodcentered N by N_N;
+sub O periodcentered F by O_F;
+sub O periodcentered Idieresis by O_Idieresis;
+sub O periodcentered I by O_Idieresis;
+sub O N periodcentered A by O_F;
+sub O periodcentered T by O_T;
+sub P periodcentered M by P_M;
+sub P periodcentered E by P_E;
+sub R periodcentered E by R_E;
+sub R periodcentered I by R_I;
+sub R periodcentered R I by R_I;
+sub R periodcentered S by R_S;
+sub S periodcentered C by S_C;
+sub S periodcentered E by S_E;
+sub S periodcentered L by S_L;
+sub S periodcentered S by S_S;
+sub S periodcentered T by S_T;
+sub T periodcentered E by T_E;
+sub T periodcentered T by T_T;
+sub U periodcentered E by U_E;
+sub U periodcentered L by U_L;
+sub X periodcentered C by X_C;
+sub X periodcentered L by X_L;
+sub X periodcentered L L by X_L_L;
+sub X periodcentered S by X_S;
+
+
+		sub a u periodcentered agrave space l a by a_u_l_a;
+		sub agrave space l a periodcentered a u by a_u_l_a;
+		sub a periodcentered e by a_e;
+		sub a periodcentered o by a_o;
+		sub c periodcentered h by c_h;
+		sub c periodcentered q by c_q;
+		sub d periodcentered e by d_e;
+		sub d u periodcentered d e space l a by d_u_d_e_l_a;
+		sub eacute periodcentered e by eacute_e;
+		sub e periodcentered a by e_a;
+		sub e periodcentered t by e_t;
+		sub ecircumflex t periodcentered e by ecircumflex_t_e;
+		sub e periodcentered t t by e_t_t;
+		sub e periodcentered t t e by e_t_t_e;
+		sub e periodcentered s by e_s;
+		sub e periodcentered s s e by e_s_s_e;
+		sub e periodcentered u by e_u;
+		sub f periodcentered e by f_e;
+		sub f periodcentered v by f_v;
+		sub f periodcentered f e by f_f_e;
+		sub g periodcentered u by g_u;
+		sub h o periodcentered f e by h_o_f_e;
+		sub i periodcentered e by i_e;
+		sub i periodcentered l by i_l;
+		sub l periodcentered e by l_e;
+		sub l periodcentered l by l_l;
+		sub l periodcentered u by l_u;
+		sub l periodcentered u i by l_u_i;
+		sub m periodcentered p by m_p;
+		sub n periodcentered a  by n_a;
+		sub n periodcentered e by n_e;
+		sub n periodcentered n by n_n;
+		sub o periodcentered f by o_f;
+		sub o periodcentered idieresis by o_idieresis;
+		sub o periodcentered t by o_t;
+		sub o periodcentered t e by o_t_e;
+		sub p periodcentered e by p_e;
+		sub p periodcentered m by p_m;
+		sub r periodcentered e by r_e;
+		sub r periodcentered egrave r e by r_egrave_r_e;
+		sub r periodcentered i by r_i;
+		sub r periodcentered s by r_s;
+		sub s periodcentered c by s_c;
+		sub s periodcentered s by s_s;
+		sub s periodcentered c e by s_c_e;
+		sub s periodcentered e by s_e;
+		sub s periodcentered l l by s_l_l;
+		sub periodcentered s s by s_s;
+		sub s periodcentered t by s_t;
+		sub s periodcentered l by s_l;
+		sub t periodcentered e by t_e;
+		sub t periodcentered t by t_t;
+		sub u periodcentered e by u_e;
+		sub u periodcentered l by u_l;
+		sub u periodcentered n by u_n;
+		sub u n periodcentered e by u_n_e;
+		sub x periodcentered c by x_c;
+		sub x periodcentered l by x_l;
+		sub x periodcentered l l by x_l_l;
+		sub x periodcentered s by x_s;
+} ligaturesinclusives2;
+} rlig;
+

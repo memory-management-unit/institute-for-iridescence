@@ -1,0 +1,76 @@
+
+body {
+    background-color: var(--muted);
+}
+
+h2 {
+    color: var(--accent);
+}
+
+main {
+    min-width: 100vh;
+    margin-inline: 10vw;
+    margin-block: 5vh;
+    text-align: justify;
+    background-color: var(--panel);
+    border-radius: 30px;
+}
+
+section, .callout {
+    background-color: var(--paper);
+    padding:10vh;
+}
+.preamble {
+    margin-top: 0;
+}
+
+.disclaimer {
+    margin-bottom: 0;
+
+}
+
+.agreement {
+    font-family: "Redaction 70";
+    font-size: 1.5rem;
+    height: 50vh;
+    overflow-y: scroll;
+    background-color: var(--black);
+    border-radius: 100px;
+    border-top-left-radius: 30px;
+    border: 3vh solid var(--black) ;
+    outline: 3vh solid var(--black) ;
+    outline-offset: -3vh;
+}
+.agreement::-webkit-scrollbar {
+  width: 2vh;
+}
+.agreement::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+}
+.agreement::-webkit-scrollbar-thumb {
+  background: #888; 
+}
+.agreement::-webkit-scrollbar-thumb:hover {
+  background: #555; 
+}
+.agreement::-webkit-scrollbar-button {
+            display: none;
+}
+
+form {
+    margin-top: 2vh;
+    text-align: center;
+    font-family: var(--portal-font);
+	font-size: 0.7rem;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: var(--muted);
+    padding: 1vh;
+}
+.accept {
+    margin: 1vh;
+}
+
+button {
+    margin-top: 2vh;
+}

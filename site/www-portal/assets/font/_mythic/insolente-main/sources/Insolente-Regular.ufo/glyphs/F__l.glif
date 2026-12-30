@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="F_l" format="2">
+	<advance width="952"/>
+	<outline>
+		<contour>
+			<point x="713" y="45" type="curve"/>
+			<point x="837" y="132" type="line"/>
+			<point x="837" y="236"/>
+			<point x="836" y="276"/>
+			<point x="836" y="379" type="curve" smooth="yes"/>
+			<point x="836" y="467"/>
+			<point x="830" y="761"/>
+			<point x="824" y="842" type="curve"/>
+			<point x="805" y="845" type="line"/>
+			<point x="789" y="796"/>
+			<point x="767" y="766"/>
+			<point x="725" y="741" type="curve" smooth="yes"/>
+			<point x="682" y="715"/>
+			<point x="634" y="694"/>
+			<point x="591" y="701" type="curve"/>
+			<point x="590" y="691" type="line"/>
+			<point x="750" y="750"/>
+			<point x="721" y="596"/>
+			<point x="724" y="450" type="curve" smooth="yes"/>
+			<point x="726" y="365"/>
+			<point x="724" y="334"/>
+			<point x="724" y="256" type="curve" smooth="yes"/>
+			<point x="724" y="164"/>
+			<point x="725" y="80"/>
+		</contour>
+		<component base="F"/>
+		<component base="empattement_1" xOffset="377" yOffset="-63"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+			<array>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>1</integer>
+					<key>name</key>
+					<string>F</string>
+				</dict>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>2</integer>
+					<key>name</key>
+					<string>empattement_1</string>
+				</dict>
+			</array>
+			<key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+			<string>F</string>
+			<key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+			<string>l</string>
+		</dict>
+	</lib>
+</glyph>

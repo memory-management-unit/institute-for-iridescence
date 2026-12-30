@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="D_E" format="2">
+	<advance width="1079"/>
+	<unicode hex="F1610"/>
+	<outline>
+		<contour>
+			<point x="559" y="605" type="line"/>
+			<point x="651" y="604"/>
+			<point x="799" y="605"/>
+			<point x="865" y="607" type="curve" smooth="yes"/>
+			<point x="998" y="611"/>
+			<point x="1025" y="677"/>
+			<point x="1079" y="803" type="curve"/>
+			<point x="1053" y="804" type="line"/>
+			<point x="997" y="736"/>
+			<point x="915" y="710"/>
+			<point x="805" y="710" type="curve" smooth="yes"/>
+			<point x="607" y="710"/>
+			<point x="491" y="714"/>
+			<point x="467" y="800" type="curve"/>
+			<point x="459" y="776" type="line"/>
+			<point x="434" y="753"/>
+			<point x="419" y="724"/>
+			<point x="410" y="691" type="curve"/>
+		</contour>
+		<component base="bout_L" xOffset="289" yOffset="10"/>
+		<component base="D"/>
+		<contour>
+			<point x="578" y="300" type="line"/>
+			<point x="624" y="300"/>
+			<point x="673" y="301"/>
+			<point x="711" y="302" type="curve" smooth="yes"/>
+			<point x="867" y="306"/>
+			<point x="894" y="376"/>
+			<point x="946" y="502" type="curve"/>
+			<point x="921" y="503" type="line"/>
+			<point x="866" y="435"/>
+			<point x="788" y="409"/>
+			<point x="643" y="409" type="curve"/>
+			<point x="580" y="412" type="line"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+			<array>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>1</integer>
+					<key>name</key>
+					<string>bout_L</string>
+				</dict>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>2</integer>
+					<key>name</key>
+					<string>D</string>
+				</dict>
+			</array>
+			<key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+			<string>D</string>
+			<key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+			<string>E</string>
+		</dict>
+	</lib>
+</glyph>

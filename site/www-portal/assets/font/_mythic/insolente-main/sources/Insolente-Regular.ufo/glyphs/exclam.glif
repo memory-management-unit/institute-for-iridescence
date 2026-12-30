@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="exclam" format="2">
+	<advance width="269"/>
+	<unicode hex="0021"/>
+	<anchor x="-138" y="418" name="_top"/>
+	<anchor x="333" y="418" name="top"/>
+	<outline>
+		<component base="period" xOffset="48"/>
+		<component base="barre" xOffset="-6"/>
+	</outline>
+</glyph>

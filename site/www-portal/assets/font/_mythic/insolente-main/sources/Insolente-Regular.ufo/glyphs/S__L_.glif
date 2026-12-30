@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="S_L" format="2">
+	<advance width="1214"/>
+	<unicode hex="F4660"/>
+	<outline>
+		<contour>
+			<point x="620" y="-97" type="line"/>
+			<point x="656" y="-61"/>
+			<point x="737" y="31"/>
+			<point x="804" y="8" type="curve" smooth="yes"/>
+			<point x="829" y="-1"/>
+			<point x="841" y="38"/>
+			<point x="852" y="20" type="curve"/>
+			<point x="886" y="11" type="line"/>
+			<point x="862" y="55"/>
+			<point x="827" y="61"/>
+			<point x="773" y="54" type="curve"/>
+			<point x="850" y="181"/>
+			<point x="877" y="338"/>
+			<point x="844" y="519" type="curve" smooth="yes"/>
+			<point x="834" y="573"/>
+			<point x="810" y="614"/>
+			<point x="794" y="646" type="curve"/>
+			<point x="662" y="607" type="line"/>
+			<point x="706" y="466"/>
+			<point x="740" y="361"/>
+			<point x="735" y="265" type="curve" smooth="yes"/>
+			<point x="725" y="72"/>
+			<point x="643" y="22"/>
+			<point x="607" y="-78" type="curve"/>
+		</contour>
+		<component base="S"/>
+		<component base="bout_L" xOffset="490"/>
+		<contour>
+			<point x="697" y="493" type="curve" smooth="yes"/>
+			<point x="707" y="456"/>
+			<point x="846" y="504"/>
+			<point x="844" y="519" type="curve" smooth="yes"/>
+			<point x="829" y="631"/>
+			<point x="799" y="705"/>
+			<point x="755" y="769" type="curve"/>
+			<point x="742" y="770" type="line"/>
+			<point x="753" y="728"/>
+			<point x="716" y="700"/>
+			<point x="691" y="700" type="curve" smooth="yes"/>
+			<point x="652" y="700"/>
+			<point x="625" y="722"/>
+			<point x="635" y="769" type="curve"/>
+			<point x="625" y="769" type="line"/>
+			<point x="566" y="743"/>
+			<point x="593" y="680"/>
+			<point x="490" y="687" type="curve"/>
+			<point x="476" y="655"/>
+			<point x="483" y="562"/>
+			<point x="499" y="531" type="curve"/>
+			<point x="513" y="522" type="line"/>
+			<point x="538" y="555"/>
+			<point x="542" y="574"/>
+			<point x="568" y="597" type="curve" smooth="yes"/>
+			<point x="584" y="612"/>
+			<point x="618" y="631"/>
+			<point x="649" y="603" type="curve" smooth="yes"/>
+			<point x="671" y="583"/>
+			<point x="685" y="539"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+			<array>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>1</integer>
+					<key>name</key>
+					<string>S</string>
+				</dict>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>2</integer>
+					<key>name</key>
+					<string>bout_L</string>
+				</dict>
+			</array>
+			<key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+			<string>S</string>
+			<key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+			<string>L</string>
+		</dict>
+	</lib>
+</glyph>

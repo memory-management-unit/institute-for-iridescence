@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="e_t_t_e" format="2">
+	<advance width="1826"/>
+	<unicode hex="F1980"/>
+	<anchor x="1388" y="276" name="bottom"/>
+	<anchor x="1754" y="277" name="ogonek"/>
+	<anchor x="1388" y="776" name="top"/>
+	<outline>
+		<component base="e_t_t"/>
+		<component base="bout_e_prolonge" xOffset="1197"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+			<array>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>0</integer>
+					<key>name</key>
+					<string>e_t_t</string>
+				</dict>
+			</array>
+			<key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+			<string>e</string>
+			<key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+			<string>e</string>
+		</dict>
+	</lib>
+</glyph>

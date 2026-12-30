@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="l_l" format="2">
+	<advance width="578"/>
+	<unicode hex="F3320"/>
+	<outline>
+		<contour>
+			<point x="117" y="125" type="curve"/>
+			<point x="218" y="168" type="line"/>
+			<point x="209" y="272"/>
+			<point x="217" y="325"/>
+			<point x="216" y="379" type="curve" smooth="yes"/>
+			<point x="214" y="467"/>
+			<point x="210" y="761"/>
+			<point x="204" y="842" type="curve"/>
+			<point x="185" y="845" type="line"/>
+			<point x="169" y="796"/>
+			<point x="130" y="770"/>
+			<point x="105" y="755" type="curve" smooth="yes"/>
+			<point x="62" y="729"/>
+			<point x="14" y="717"/>
+			<point x="-29" y="724" type="curve"/>
+			<point x="-30" y="711" type="line"/>
+			<point x="91" y="667"/>
+			<point x="101" y="596"/>
+			<point x="104" y="450" type="curve" smooth="yes"/>
+			<point x="106" y="365"/>
+			<point x="104" y="334"/>
+			<point x="104" y="256" type="curve" smooth="yes"/>
+			<point x="104" y="164"/>
+			<point x="111" y="160"/>
+		</contour>
+		<component base="bout_rond" xScale="0.9676" xOffset="-20" yOffset="-20"/>
+		<contour>
+			<point x="428" y="145" type="curve"/>
+			<point x="548" y="232" type="line"/>
+			<point x="548" y="336"/>
+			<point x="548" y="276"/>
+			<point x="548" y="379" type="curve" smooth="yes"/>
+			<point x="548" y="467"/>
+			<point x="542" y="761"/>
+			<point x="536" y="842" type="curve"/>
+			<point x="517" y="845" type="line"/>
+			<point x="501" y="796"/>
+			<point x="462" y="770"/>
+			<point x="437" y="755" type="curve" smooth="yes"/>
+			<point x="394" y="729"/>
+			<point x="346" y="717"/>
+			<point x="303" y="724" type="curve"/>
+			<point x="302" y="711" type="line"/>
+			<point x="423" y="667"/>
+			<point x="433" y="596"/>
+			<point x="436" y="450" type="curve" smooth="yes"/>
+			<point x="438" y="365"/>
+			<point x="436" y="394"/>
+			<point x="436" y="316" type="curve" smooth="yes"/>
+			<point x="436" y="284"/>
+			<point x="446" y="230"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+			<string>l</string>
+			<key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+			<string>l</string>
+		</dict>
+	</lib>
+</glyph>

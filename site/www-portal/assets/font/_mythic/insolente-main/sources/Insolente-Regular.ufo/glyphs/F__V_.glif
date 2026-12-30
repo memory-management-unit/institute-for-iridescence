@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="F_V" format="2">
+	<advance width="1395"/>
+	<unicode hex="F2050"/>
+	<outline>
+		<contour>
+			<point x="1028" y="-145" type="curve"/>
+			<point x="1053" y="-145" type="line"/>
+			<point x="1080" y="-77"/>
+			<point x="1147" y="-55"/>
+			<point x="1220" y="7" type="curve" smooth="yes"/>
+			<point x="1273" y="52"/>
+			<point x="1351" y="166"/>
+			<point x="1375" y="295" type="curve" smooth="yes"/>
+			<point x="1392" y="385"/>
+			<point x="1390" y="543"/>
+			<point x="1342" y="638" type="curve" smooth="yes"/>
+			<point x="1310" y="701"/>
+			<point x="1235" y="722"/>
+			<point x="1226" y="766" type="curve"/>
+			<point x="1212" y="766" type="line"/>
+			<point x="1207" y="741"/>
+			<point x="1140" y="717"/>
+			<point x="1114" y="680" type="curve" smooth="yes"/>
+			<point x="1077" y="626"/>
+			<point x="1084" y="525"/>
+			<point x="1084" y="494" type="curve"/>
+			<point x="1109" y="494" type="line"/>
+			<point x="1119" y="581"/>
+			<point x="1147" y="609"/>
+			<point x="1189" y="622" type="curve"/>
+			<point x="1243" y="571"/>
+			<point x="1266" y="417"/>
+			<point x="1234" y="299" type="curve" smooth="yes"/>
+			<point x="1198" y="166"/>
+			<point x="1129" y="58"/>
+			<point x="1046" y="-5" type="curve"/>
+			<point x="1017" y="44"/>
+			<point x="981" y="52"/>
+			<point x="925" y="54" type="curve"/>
+			<point x="1002" y="181"/>
+			<point x="1039" y="334"/>
+			<point x="1006" y="515" type="curve" smooth="yes"/>
+			<point x="996" y="569"/>
+			<point x="972" y="610"/>
+			<point x="956" y="642" type="curve"/>
+			<point x="824" y="603" type="line"/>
+			<point x="868" y="462"/>
+			<point x="892" y="341"/>
+			<point x="887" y="265" type="curve" smooth="yes"/>
+			<point x="874" y="72"/>
+			<point x="804" y="-23"/>
+			<point x="773" y="-53" type="curve"/>
+			<point x="772" y="-97" type="line"/>
+			<point x="808" y="-61"/>
+			<point x="889" y="2"/>
+			<point x="956" y="-21" type="curve" smooth="yes"/>
+			<point x="1017" y="-42"/>
+			<point x="1028" y="-96"/>
+		</contour>
+		<component base="F"/>
+		<contour>
+			<point x="856" y="489" type="curve" smooth="yes"/>
+			<point x="866" y="452"/>
+			<point x="1008" y="500"/>
+			<point x="1006" y="515" type="curve" smooth="yes"/>
+			<point x="991" y="627"/>
+			<point x="961" y="701"/>
+			<point x="917" y="765" type="curve"/>
+			<point x="904" y="766" type="line"/>
+			<point x="915" y="724"/>
+			<point x="878" y="696"/>
+			<point x="853" y="696" type="curve" smooth="yes"/>
+			<point x="814" y="696"/>
+			<point x="787" y="718"/>
+			<point x="797" y="765" type="curve"/>
+			<point x="787" y="765" type="line"/>
+			<point x="728" y="739"/>
+			<point x="691" y="684"/>
+			<point x="678" y="654" type="curve" smooth="yes"/>
+			<point x="664" y="622"/>
+			<point x="599" y="620"/>
+			<point x="615" y="589" type="curve"/>
+			<point x="673" y="589"/>
+			<point x="707" y="594"/>
+			<point x="728" y="602" type="curve" smooth="yes"/>
+			<point x="749" y="610"/>
+			<point x="780" y="627"/>
+			<point x="811" y="599" type="curve" smooth="yes"/>
+			<point x="833" y="579"/>
+			<point x="844" y="535"/>
+		</contour>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+			<array>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>1</integer>
+					<key>name</key>
+					<string>F</string>
+				</dict>
+			</array>
+			<key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+			<string>F</string>
+			<key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+			<string>V</string>
+		</dict>
+	</lib>
+</glyph>

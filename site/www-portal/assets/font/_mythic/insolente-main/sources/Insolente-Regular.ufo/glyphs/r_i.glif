@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="r_i" format="2">
+	<advance width="605"/>
+	<unicode hex="F4570"/>
+	<anchor x="680" y="0" name="bottom"/>
+	<anchor x="680" y="529" name="top"/>
+	<outline>
+		<contour>
+			<point x="373" y="-73" type="line"/>
+			<point x="438" y="6"/>
+			<point x="486" y="17"/>
+			<point x="582" y="-12" type="curve"/>
+			<point x="585" y="-2" type="line"/>
+			<point x="568" y="35"/>
+			<point x="527" y="42"/>
+			<point x="522" y="88" type="curve" smooth="yes"/>
+			<point x="517" y="165"/>
+			<point x="517" y="229"/>
+			<point x="513" y="304" type="curve"/>
+			<point x="494" y="305" type="line"/>
+			<point x="454" y="237"/>
+			<point x="400" y="214"/>
+			<point x="320" y="211" type="curve"/>
+			<point x="321" y="198" type="line"/>
+			<point x="385" y="177"/>
+			<point x="404" y="168"/>
+			<point x="404" y="99" type="curve" smooth="yes"/>
+			<point x="404" y="11"/>
+			<point x="362" y="12"/>
+			<point x="362" y="-66" type="curve"/>
+		</contour>
+		<component base="r"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+			<array>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>1</integer>
+					<key>name</key>
+					<string>r</string>
+				</dict>
+			</array>
+			<key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+			<string>r</string>
+			<key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+			<string>i</string>
+		</dict>
+	</lib>
+</glyph>

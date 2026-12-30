@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 862.27 51.76">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        font-family: Marion, Marion;
+        font-size: 46.25px;
+        stroke: #fff;
+        stroke-miterlimit: 10;
+        stroke-width: 2px;
+      }
+    </style>
+  </defs>
+  <g id="AXES_3" data-name="AXES 3">
+    <text class="cls-1" transform="translate(1 41.65)"><tspan x="0" y="0">Axes of interference</tspan></text>
+  </g>
+</svg>

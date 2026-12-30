@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="guillemetleft" format="2">
+	<advance width="521"/>
+	<unicode hex="00AB"/>
+	<outline>
+		<component base="circumflexcomb" xScale="0" xyScale="1.4407" yScale="0" yxScale="-1.4407" xOffset="1184" yOffset="-125"/>
+		<component base="circumflexcomb" xScale="0" xyScale="1.4407" yScale="0" yxScale="-1.4407" xOffset="1429" yOffset="-130"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+			<array>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>0</integer>
+					<key>name</key>
+					<string>circumflexcomb</string>
+				</dict>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>1</integer>
+					<key>name</key>
+					<string>circumflexcomb</string>
+				</dict>
+			</array>
+		</dict>
+	</lib>
+</glyph>

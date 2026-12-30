@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="x_l_l" format="2">
+	<advance width="974"/>
+	<unicode hex="F5770"/>
+	<outline>
+		<contour>
+			<point x="460" y="-72" type="line"/>
+			<point x="538" y="27"/>
+			<point x="573" y="27"/>
+			<point x="695" y="-2" type="curve"/>
+			<point x="698" y="8" type="line"/>
+			<point x="678" y="62"/>
+			<point x="618" y="82"/>
+			<point x="613" y="148" type="curve" smooth="yes"/>
+			<point x="612" y="164"/>
+			<point x="610" y="181"/>
+			<point x="609" y="197" type="curve"/>
+			<point x="501" y="216" type="line"/>
+			<point x="506" y="101"/>
+			<point x="459" y="24"/>
+			<point x="459" y="-52" type="curve"/>
+		</contour>
+		<component base="bout_x_2"/>
+		<component base="l_l" xOffset="396"/>
+	</outline>
+	<lib>
+		<dict>
+			<key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+			<array>
+				<dict>
+					<key>alignment</key>
+					<integer>-1</integer>
+					<key>index</key>
+					<integer>2</integer>
+					<key>name</key>
+					<string>l_l</string>
+				</dict>
+			</array>
+			<key>com.schriftgestaltung.Glyphs.leftMetricsKey</key>
+			<string>x</string>
+			<key>com.schriftgestaltung.Glyphs.rightMetricsKey</key>
+			<string>l</string>
+		</dict>
+	</lib>
+</glyph>
