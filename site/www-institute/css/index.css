@@ -7,19 +7,19 @@ body {
 	background-image: none;
 	background-blend-mode: normal;
 	color: var(--lcd-ink);
-	background-color: var(--paper);
+	background-color: var(--line);
+	position: fixed;
+
 
 }
  
-
-
 .lcd {
-	--lcd-screen: var(--line, #a9b89a);
-	--lcd-edge: var(--accent, #8e9d80);
-	--lcd-ink: var(--ink, #1c2418);
+	--lcd-screen: var(--line);
+	--lcd-edge: var(--accent);
+	--lcd-ink: var(--ink);
 	--lcd-pixel: 2px;            /* pixel size, including gap */
 	--lcd-gap: 0.5px;              /* grid line thickness */
-	--lcd-grid: var(--accent, #8e9d80);
+	--lcd-grid: var(--accent);
 	--lcd-shadow: rgb(28 36 24 / 0.18);	
 	/* pointer-events: none; */
 	position: fixed;
@@ -38,67 +38,17 @@ body {
 	text-shadow: 2px 2px 0 var(--lcd-shadow);
 }
 
-
 .lcd::before {
 	content: "";
-	position: absolute;
+	position: fixed;
 	inset: 0;
-	z-index: 2;
+	z-index: 5;
 	pointer-events: none;
 	background-image:
 		linear-gradient(to bottom, transparent calc(100% - var(--lcd-gap)), var(--lcd-grid) 0),
 		linear-gradient(to right, transparent calc(100% - var(--lcd-gap)), var(--lcd-grid) 0);
 	background-size: var(--lcd-pixel) var(--lcd-pixel);
 }
-
-
-@property --angle {
-	syntax: "<angle>";
-	inherits: false;
-	initial-value: 90deg;
-}
-
-body {
-	/* content: "";
-	position: absolute;
-	inset: 0;
-	pointer-events: none; */
-
-	z-index: -2;
-	background-color: var(--lcd-screen);
-	/* background: 
-		linear-gradient(var(--angle), #000000, #ff0000, #000000),
-		linear-gradient(calc(var(--angle)*-1), #000000, #26ff00, #000000),
-		linear-gradient(0deg, #000000, #0000ff, #000000);
-	background-blend-mode:screen;
-	background-size: 30% 0.1%; */
-	/* mix-blend-mode:multiply; */
-	/* opacity: 70%; */
-
-	/* animation:
-		InfiniteScroll 100s linear infinite,
-		ColourShift 100s linear infinite;
-		AngleWobble 5s ease-in-out infinite alternate; */
-} 
-
-@keyframes InfiniteScroll {
-	from { background-position: 0% 0%; }
-	to   { background-position: 100% 100%; }
-}
-
-@keyframes ColourShift {
-	from { filter: hue-rotate(0deg); }
-	to   { filter: hue-rotate(360deg); }
-}
-
-@keyframes AngleWobble {
-	from { --angle: -5deg; }
-	to   { --angle: 5deg; }
-}
-
-
-
-
 
 .controls {
   position: fixed;
