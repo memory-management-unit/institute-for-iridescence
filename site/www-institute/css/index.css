@@ -18,7 +18,14 @@ body {
 
 .fade-in {
 	/* animation: fadeIn 10s ease-in both; */
-	padding: 50px;
+	position: fixed;
+	height: 100vh;
+/* 
+	display: flex;
+	justify-content: center; */
+	/* align-items: center; */
+	margin: 50px;
+
 }
 
 @keyframes fadeIn {
