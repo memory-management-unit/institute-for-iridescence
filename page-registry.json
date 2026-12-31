@@ -20,17 +20,6 @@
       "url": "https://portal.iridescence.institute/",
       "publish": true,
       "source": "pages/portal/Index ~ Entanglement Agreement.md"
-    },
-    {
-      "title": "Test Missing",
-      "aliases": [],
-      "sitePath": "test-missing",
-      "slug": "test-missing",
-      "zone": "portal",
-      "output": "www-portal/test-missing.html",
-      "url": "https://portal.iridescence.institute/test-missing",
-      "publish": true,
-      "source": "pages/portal/test-missing.md"
     }
   ]
 }

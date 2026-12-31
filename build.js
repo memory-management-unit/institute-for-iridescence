@@ -18,12 +18,18 @@
  * Wikilinks in copy: [[Page title]] / [[Page title|label]] / [[Page#anchor]]
  * are resolved through the page registry (title, aliases, site-path).
  *
- * Two outputs:
- *   node build.js                    deploy build -> site/      (clean URLs, absolute cross-zone links)
- *   node build.js --dev              dev build    -> site-dev/  (relative .html links for local preview)
+ * Page shells live in templates/<zone>/<file>.html and are copied into
+ * site/www-<zone>/<file>.html, with copy inserted into the data-slot elements.
+ *
+ * Build modes:
+ *   node build.js                    production build (clean URLs, absolute
+ *                                    cross-zone links) -> site/
+ *   node build.js --dev              dev build (relative .html links, for local
+ *                                    preview) -> site/
  *   node build.js --watch            rebuild when a page changes
- *   node build.js --page <name>      build just one page (title, site-path/slug, or note path)
- *   node build.js --dev --page <name>  same, into site-dev/
+ *   node build.js --page <name>      build just one page (title, site-path/slug,
+ *                                    or note path)
+ *   node build.js --dev --page <name>  same, dev links
  *
  * The page registry is written to page-registry.json at the project root.
  *
@@ -38,7 +44,7 @@ const path = require('node:path');
 const ROOT = __dirname;
 const PAGES_DIR = path.join(ROOT, 'pages');
 const SITE = path.join(ROOT, 'site');
-const SITE_DEV = path.join(ROOT, 'site-dev');
+const TEMPLATES = path.join(ROOT, 'templates');
 const REGISTRY_FILE = path.join(ROOT, 'page-registry.json');
 
 // zone -> site folder + deploy base URL
@@ -176,8 +182,8 @@ function linkHref(target, ctx, anchor) {
   let href;
   if (ctx.dev) {
     // relative path from the current output file to the target output file
-    const from = path.dirname(path.join(ctx.outRoot, current.output));
-    const to = path.join(ctx.outRoot, target.output);
+    const from = path.dirname(path.join(SITE, current.output));
+    const to = path.join(SITE, target.output);
     href = path.relative(from, to).split(path.sep).join('/');
   } else if (target.zone === current.zone) {
     href = target.slug === 'index' ? './' : target.slug;
@@ -437,49 +443,48 @@ function readNotes() {
   return notes;
 }
 
-function copySiteToDev() {
-  fs.rmSync(SITE_DEV, { recursive: true, force: true });
-  if (fs.existsSync(SITE)) fs.cpSync(SITE, SITE_DEV, { recursive: true });
-}
-
-function buildPage(note, registry, outRoot) {
+function buildPage(note, registry) {
   const { source, meta, body } = note;
   const info = pageInfo(source, meta);
-  const target = path.join(outRoot, info.output);
+  const target = path.join(SITE, info.output);
+  const shellPath = path.join(TEMPLATES, info.zone, info.file);
 
-  if (!fs.existsSync(target)) {
-    console.error(`Error: ${path.relative(ROOT, source)} has no matching HTML page at ${path.relative(ROOT, target)}`);
+  if (!fs.existsSync(shellPath)) {
+    console.error(`Error: ${path.relative(ROOT, source)} has no shell template at ${path.relative(ROOT, shellPath)}`);
     process.exitCode = 1;
     return;
   }
-  if (!isPublished(meta)) {
-    console.log(`Unpublished: ${path.relative(ROOT, target)} (publish: false)`);
-    return;
-  }
 
-  const page = fs.readFileSync(target, 'utf8');
+  const shell = fs.readFileSync(shellPath, 'utf8');
   const warnings = [];
   const ctx = {
     registry,
     dev: DEV,
-    outRoot,
+    outRoot: SITE,
     current: info,
     warn: (msg) => warnings.push(msg),
   };
 
-  const slots = parseSlots(body, ctx);
-  let next = replaceMeta(page, meta, info.slug, info.zone);
-  const { html, unused } = fillSlots(next, slots);
-  next = html;
-
-  for (const name of unused) {
-    console.warn(`${path.relative(ROOT, source)}: slot "${name}" has no matching data-slot in ${path.relative(ROOT, target)}`);
+  // Always start from the shell so the output is reproducible; copy is only
+  // inserted when the note is published.
+  let next = replaceMeta(shell, meta, info.slug, info.zone);
+  if (isPublished(meta)) {
+    const slots = parseSlots(body, ctx);
+    const { html, unused } = fillSlots(next, slots);
+    next = html;
+    for (const name of unused) {
+      console.warn(`${path.relative(ROOT, source)}: slot "${name}" has no matching data-slot in ${path.relative(ROOT, shellPath)}`);
+    }
+  } else {
+    console.log(`Unpublished: ${path.relative(ROOT, source)} (publish: false) — shell only`);
   }
   for (const msg of warnings) {
     console.warn(`${path.relative(ROOT, source)}: ${msg}`);
   }
 
-  if (next !== page) {
+  fs.mkdirSync(path.dirname(target), { recursive: true });
+  const existing = fs.existsSync(target) ? fs.readFileSync(target, 'utf8') : null;
+  if (next !== existing) {
     fs.writeFileSync(target, next, 'utf8');
     console.log(`Built ${path.relative(ROOT, target)}`);
   } else {
@@ -515,9 +520,6 @@ function build() {
   };
   fs.writeFileSync(REGISTRY_FILE, JSON.stringify(registryJson, null, 2) + '\n', 'utf8');
 
-  const outRoot = DEV ? SITE_DEV : SITE;
-  if (DEV) copySiteToDev();
-
   const selected = notes.filter((note) => matchesPageFilter(note, PAGE_FILTER));
   if (PAGE_FILTER && !selected.length) {
     console.error(`Error: no page matched "${PAGE_FILTER}".`);
@@ -526,7 +528,7 @@ function build() {
   }
 
   for (const note of selected) {
-    try { buildPage(note, registry, outRoot); }
+    try { buildPage(note, registry); }
     catch (err) { console.error(`${path.relative(ROOT, note.source)}: ${err.message}`); }
   }
 }
