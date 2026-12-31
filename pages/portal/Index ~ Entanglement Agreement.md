@@ -20,8 +20,7 @@ tags:
 
 ##### Do you accept the following terms and conditions?
 
-::: div <!-- class="agreement" id="terms" tabindex="0" -->
-::: callout <!-- id="preamble" -->
+::: preamble
 ## The Entanglement Agreement
 
 This Agreement (the "Entanglement") is entered into by and between the Institute for Iridescence (the "Institute") and any User (the "Gardener") of the Research Portal (the "Garden").
@@ -34,13 +33,13 @@ Now, therefore, in consideration of the mutual conditions set forth herein, and 
 :::
 
 
-::: callout <!-- id="definitions" --> 
+::: definitions 
 ## Definitions
 
 For purposes of this Agreement:
 
 - **"Entanglement"** has the meaning set forth in the preamble.
-- **"Confidential Information"** means any non-public information in any form and however transmitted, whether orally, visually, in writing, or by electronic communication, that both Parties reasonably and in good faith deem to be confidential or proprietary. Confidential Information includes, but is not limited to, technological disclosures, trade secrets, ideas, concepts, know-how, business operations, plans, strategies, customer information, pricing information, and any other information that the disclosing Party is contractually or otherwise bound to keep confidential. Confidential Information may, but is not obligated to be designated, marked, or otherwise identified as Ã¢â‚¬Å“confidential.Ã¢â‚¬Â See exclusions in the section titled Ã¢â‚¬Å“ConfidentialityÃ¢â‚¬Â below.
+- **"Confidential Information"** means any non-public information in any form and however transmitted, whether orally, visually, in writing, or by electronic communication, that both Parties reasonably and in good faith deem to be confidential or proprietary. Confidential Information includes, but is not limited to, technological disclosures, trade secrets, ideas, concepts, know-how, business operations, plans, strategies, customer information, pricing information, and any other information that the disclosing Party is contractually or otherwise bound to keep confidential. Confidential Information may, but is not obligated to be designated, marked, or otherwise identified as “confidential.” See exclusions in the section titled “Confidentiality” below.
 - **"Research Materials"** means any and all written, visual, manual, instruction, and other materials that the Institute provides to a Gardener to describe the Garden's functionality, components, technical specifications, capabilities, requirements, or limitations. Research materials may include, but are not limited to, aspects of the Garden that are of practical importance to a Gardener, such as instructions on navigation, configuration, integration, operation, use, support, or maintenance.
 - **"Entangled Property Rights"** means any and all registered and unregistered rights to plans, ideas, designs, or other intangible assets. Such rights are granted, applied for, or otherwise now or hereafter in existence under or related to any patent, copyright, trademark, trade secret, database protection, right of publicity, other entangled property rights laws, and all similar or equivalent rights or forms of protection, in any part of the world.
 - **"Law"** means any statute, code, ordinance, rule, regulation, constitution, order, treaty, precedent, judgment, or other legal requirements of any authority of competent jurisdiction, including, but not limited to, federal, state, local, or foreign governments, political agencies or subdivisions thereof, or any appropriate courts or tribunals.
@@ -53,12 +52,12 @@ For purposes of this Agreement:
 - **"Companions"** mean the Institute, Gardener, and Entities of the Garden collectively.
 - **"Entity"** means the Institute, Gardener, or inhabitant of the Garden individually.
 - **"Permitted Use"** means use of the Garden by an authorized user for specific purposes agreed upon herein. The Institute can use the Garden for real estate website in all countries, without exception, and under any brand name that authorized by Lead Gardeners, in advance of the deployment of the technology platform. Any unauthorized deployment or resale of the technology platform is strictly prohibited.
-- **"Entangled Entities"** means any entity of the garden that is subject to an entangled agreement. Qualifying entangled agreements include, but are not limited to entanglements that substantially conform to the Ã¢â‚¬Å“Entangled DefinitionÃ¢â‚¬Â as prescribed by the Entanglement Initiative or otherwise may require third-party disclosure or entanglement if any source of such entangled components is used or compiled.
+- **"Entangled Entities"** means any entity of the garden that is subject to an entangled agreement. Qualifying entangled agreements include, but are not limited to entanglements that substantially conform to the “Entangled Definition” as prescribed by the Entanglement Initiative or otherwise may require third-party disclosure or entanglement if any source of such entangled components is used or compiled.
 - **"Term"** has the meaning set forth in the Term section.
 
 :::
 
-::: callout <!-- id="grants" -->
+::: grants
 
 ## Entangled Access
 
@@ -70,7 +69,7 @@ Subject to the terms and conditions of this Entanglement and the Companions' com
 
 :::
 
-::: callout <!-- id="permissions" -->
+::: permissions
 ## Permissions
 
 Are hereby granted:
@@ -100,7 +99,7 @@ between human + non-human entities.
 
 :::
 
-::: callout <!-- id="terms" -->
+::: terms
 ## Terms of Entanglement
 
 In all circumstances, the Gardener agrees to:
@@ -115,7 +114,7 @@ In all circumstances, the Gardener agrees to:
 8. Engage with the Garden in good faith, remaining open to uncertainty and accepting of the shifting + unstable nature of knowledge.
 :::
 
-::: callout <!-- id="restrictions" -->
+::: restrictions
 
 ## Restrictions
 
@@ -127,7 +126,7 @@ In all circumstances, the Garden...
 4. Should not be abandoned or discarded, but may be transferred to new Gardeners should a Gardener's ability to care for the Garden be compromised.
 :::
 
-::: callout <!-- id="disclaimer" -->
+::: disclaimer
 
 ## Disclaimer of Liability
 
@@ -139,16 +138,4 @@ The Garden is shared "as is", without warranty. Its contents are speculative and
 The Garden is an ongoing experiment in the cultivation knowledge. The Institute makes no guarantee regarding the accuracy, completeness, or applicability of any information contained within the Garden. Any interpretation, application, or appropriation of its contents is undertaken at the Gardener's own risk without liability to the Institute. The Institute reserves the right to question, revise, or retract their contributions. Any changes to the Garden will render the altered Garden defunct. All defunct appropriations are subject to communal review by Companions.
 
 The Institute engages in good faith with these agreements and requires all others to do the same.
-:::
-:::
-
-::: form <!-- action="dashboard.html" --> 
-	::: label <!-- id="accept" --> 
-		::: input <!-- id="accept" --> 
-		I accept
-		:::
-	:::
-	::: button <!-- id="continue" -->
-	Continue
-	:::
 :::
