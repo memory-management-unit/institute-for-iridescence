@@ -2,9 +2,8 @@
 title: Welcome ~ axes of interference
 author: Hailey Guzik
 description: A description that search engines will display. Aim for 145-155 characters.
-site-path: new-page
-css: []
-js: []
+site-path: index
+theme: clinical
 zone: institute
 publish: true
 tracking: seedling
