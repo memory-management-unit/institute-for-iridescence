@@ -367,14 +367,65 @@ function renderRegion(region, children, existing) {
     const html = renderNode(node);
     const prev = existing.get(key);
     const merged = mergeBlockHtml(prev, html);
-    return `<!-- block:start ${key} -->\n${merged}\n<!-- block:end -->`;
+    return { key, html: `<!-- block:start ${key} -->\n${merged}\n<!-- block:end -->` };
   };
 
   for (const child of children) {
     if (child.type === 'markdown' && child.text.trim() === '') continue;
     parts.push(emit(child));
   }
-  return parts.join('\n');
+  return parts;
+}
+
+// Reconcile a region: replace only the generated block spans, keep any
+// hand-written HTML between them. Block spans may nest (e.g. callouts
+// inside an agreement wrapper), so spans are matched with a depth counter.
+function reconcileRegion(regionHtml, blocks) {
+  const byKey = new Map(blocks.map((b) => [b.key, b.html]));
+  const used = new Set();
+
+  const tokenRe = /<!-- block:(start|end)(?: ([^>\n]*))? -->/g;
+  const tokens = [];
+  let m;
+  while ((m = tokenRe.exec(regionHtml)) !== null) {
+    tokens.push({ kind: m[1], key: (m[2] || '').trim(), index: m.index, length: m[0].length });
+  }
+
+  let out = '';
+  let cursor = 0;
+  let depth = 0;
+  for (let i = 0; i < tokens.length; i++) {
+    const t = tokens[i];
+    if (t.kind === 'start') {
+      if (depth > 0) { depth++; continue; }
+      // find the matching end at this level
+      let d = 1;
+      let j = i + 1;
+      for (; j < tokens.length; j++) {
+        if (tokens[j].kind === 'start') d++;
+        else if (tokens[j].kind === 'end' && --d === 0) break;
+      }
+      const endToken = tokens[j];
+      const spanEnd = endToken ? endToken.index + endToken.length : regionHtml.length;
+      out += regionHtml.slice(cursor, t.index);
+      if (byKey.has(t.key)) {
+        out += byKey.get(t.key);
+        used.add(t.key);
+      }
+      cursor = spanEnd;
+      i = j;
+      continue;
+    }
+  }
+  out += regionHtml.slice(cursor);
+
+  // Insert blocks that don't exist yet, in markdown order, at the end of the region.
+  const missing = blocks.filter((b) => !used.has(b.key)).map((b) => b.html);
+  if (missing.length) {
+    const trimmed = out.replace(/\s+$/, '');
+    out = trimmed + (trimmed ? '\n' : '') + missing.join('\n') + '\n';
+  }
+  return out;
 }
 
 function readExistingBlocks(page) {
@@ -389,14 +440,36 @@ function readExistingBlocks(page) {
 /* Shell + page assembly                                              */
 /* ------------------------------------------------------------------ */
 
-function replaceRegion(page, name, body) {
+function replaceRegion(page, name, blocks, existing) {
   const [start, end] = REGIONS[name];
   const s = page.indexOf(start);
   const e = page.indexOf(end);
   if (s === -1 || e === -1 || e < s) {
     throw new Error(`Could not find ${start} / ${end} in page`);
   }
-  return page.slice(0, s + start.length) + '\n' + body + '\n' + page.slice(e);
+  const regionHtml = page.slice(s + start.length, e);
+  let body = reconcileRegion(regionHtml, blocks);
+  if (body.trim() && !body.startsWith('\n')) body = '\n' + body;
+  if (body.trim() && !body.endsWith('\n')) body += '\n';
+  return page.slice(0, s + start.length) + body + page.slice(e);
+}
+
+// Copy the current header/main/footer region contents from the existing
+// generated page into the fresh shell, so anything added by hand survives.
+function carryOverRegions(existingPage, shellPage) {
+  let out = shellPage;
+  for (const name of Object.keys(REGIONS)) {
+    const [start, end] = REGIONS[name];
+    const es = existingPage.indexOf(start);
+    const ee = existingPage.indexOf(end);
+    if (es === -1 || ee === -1 || ee < es) continue;
+    const existingRegion = existingPage.slice(es + start.length, ee);
+    const ss = out.indexOf(start);
+    const se = out.indexOf(end);
+    if (ss === -1 || se === -1 || se < ss) continue;
+    out = out.slice(0, ss + start.length) + existingRegion + out.slice(se);
+  }
+  return out;
 }
 
 function replaceMeta(page, meta, slug, zone) {
@@ -432,9 +505,9 @@ function renderPage(markdown, shell, existing) {
   const mainNodes = tree.children.filter((c) => !isHeader(c) && !isFooter(c));
 
   let out = shell;
-  out = replaceRegion(out, 'header', renderRegion('header', headerNodes, existing));
-  out = replaceRegion(out, 'main', renderRegion('main', mainNodes, existing));
-  out = replaceRegion(out, 'footer', renderRegion('footer', footerNodes, existing));
+  out = replaceRegion(out, 'header', renderRegion('header', headerNodes, existing), existing);
+  out = replaceRegion(out, 'main', renderRegion('main', mainNodes, existing), existing);
+  out = replaceRegion(out, 'footer', renderRegion('footer', footerNodes, existing), existing);
   return out;
 }
 
@@ -484,7 +557,10 @@ function buildPage(source, shell, blocksJson) {
   const existingPage = fs.existsSync(target) ? fs.readFileSync(target, 'utf8') : '';
   const existing = readExistingBlocks(existingPage);
 
+  // Start from the shell, but carry over the existing regions so that
+  // hand-written HTML inside them survives the rebuild.
   let page = replaceMeta(shell, meta, slug, zone);
+  if (existingPage) page = carryOverRegions(existingPage, page);
   page = renderPage(body, page, existing);
 
   fs.mkdirSync(path.dirname(target), { recursive: true });

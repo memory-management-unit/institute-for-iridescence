@@ -1,5 +1,5 @@
 ---
-title: Terms of Entanglement
+title: Entanglement Agreement
 author: Institute for Iridescence
 description: Terms and conditions for entering the Research Portal.
 site-path: index
@@ -20,7 +20,6 @@ tags:
 
 ##### Do you accept the following terms and conditions?
 
-::: agreement
 ::: callout <!-- id="preamble" -->
 ## The Entanglement Agreement
 
@@ -139,7 +138,6 @@ The Garden is shared "as is", without warranty. Its contents are speculative and
 The Garden is an ongoing experiment in the cultivation knowledge. The Institute makes no guarantee regarding the accuracy, completeness, or applicability of any information contained within the Garden. Any interpretation, application, or appropriation of its contents is undertaken at the Gardener's own risk without liability to the Institute. The Institute reserves the right to question, revise, or retract their contributions. Any changes to the Garden will render the altered Garden defunct. All defunct appropriations are subject to communal review by Companions.
 
 The Institute engages in good faith with these agreements and requires all others to do the same.
-:::
 :::
 
 ::: form <!-- action="dashboard.html" --> 
