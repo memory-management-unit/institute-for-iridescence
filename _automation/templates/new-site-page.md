@@ -18,8 +18,8 @@ tags:
 stage: seedling
 ---
 
-::: nav
-:::
+: : : nav
+: : :
 
 # title
 New Page
