@@ -12,7 +12,8 @@
     "lua",
     "php",
     "cs",
-    "html"
+    "html",
+    "json"
   ],
   "folding": true,
   "lineNumbers": true,
