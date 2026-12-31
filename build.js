@@ -290,6 +290,12 @@ function renderInline(node) {
     const lines = node.text.split('\n').map((l) => l.trim()).filter(Boolean);
     return lines.map(escapeHtml).join('<br>\n');
   }
+  if (node.type === 'input' && node.children.length) {
+    // void element: its text content belongs after the input
+    const input = renderNode({ ...node, children: [] }, true);
+    const text = node.children.map(renderInline).join(' ');
+    return `${input} ${text}`;
+  }
   return renderNode(node, true);
 }
 
@@ -307,12 +313,14 @@ function renderNode(node, inlineChildren = false) {
     .join(useInline ? ' ' : '\n');
 
   if (template) {
+    // Inline blocks (label, button) keep their text on one line, including
+    // the text that follows a void input inside a label.
+    const content = useInline ? childHtml.replace(/\n/g, ' ') : childHtml;
     return template
-      .replace(/\{\{content\}\}/g, childHtml)
+      .replace(/\{\{content\}\}/g, content)
       .replace(/\{\{id\}\}/g, node.id || '')
       .replace(/\{\{action\}\}/g, node.action || '')
       .replace(/class="\s+/g, 'class="')
-      .replace(/\s+"/g, '"')
       .replace(/\s+id=""/g, '')
       .replace(/\s+for=""/g, '');
   }
