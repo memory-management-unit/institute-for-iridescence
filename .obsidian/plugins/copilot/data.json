@@ -3,7 +3,7 @@
   "isPaidUser": true,
   "isPlusUser": true,
   "entitlementToken": "",
-  "entitlementExpiresAt": 1798821975000,
+  "entitlementExpiresAt": 1799894988000,
   "plusLicenseKey": "",
   "openAIApiKey": "",
   "openAIOrgId": "",
@@ -17,7 +17,7 @@
   "deepseekApiKey": "",
   "siliconflowApiKey": "",
   "defaultChainType": "llm_chain",
-  "defaultModelKey": "3c4525e7-ee29-463c-9993-b7701a9861c3",
+  "defaultModelKey": "4dc16ddf-bb2f-4f0d-81e8-9dc0e07b3600",
   "contextTurns": 15,
   "userSystemPrompt": "",
   "openAIProxyBaseUrl": "",
@@ -160,6 +160,18 @@
       "providerId": "5cde50fc-8270-4d8b-80b4-c544fc07aa40",
       "addedAt": 1797522963346,
       "apiKeyKeychainId": null
+    },
+    "97f7cd49-99cc-45e9-a2fb-2214f33dd3f7": {
+      "providerType": "openai-compatible",
+      "displayName": "Copilot",
+      "baseUrl": "https://models.brevilabs.com/v1",
+      "origin": {
+        "kind": "copilot-plus"
+      },
+      "requiresApiKey": false,
+      "providerId": "97f7cd49-99cc-45e9-a2fb-2214f33dd3f7",
+      "addedAt": 1798685388439,
+      "apiKeyKeychainId": "copilot-v938742d3-provider-plus-api-key"
     }
   },
   "configuredModels": [
@@ -252,17 +264,196 @@
       },
       "configuredModelId": "05cdc3f9-339f-4423-8284-a1e66cdb0434",
       "configuredAt": 1798684412740
+    },
+    {
+      "providerId": "97f7cd49-99cc-45e9-a2fb-2214f33dd3f7",
+      "info": {
+        "id": "copilot-plus-flash",
+        "displayName": "Copilot Plus Flash",
+        "description": "The default model: fastest responses and the most quota.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      "configuredModelId": "4dc16ddf-bb2f-4f0d-81e8-9dc0e07b3600",
+      "configuredAt": 1798685388450
+    },
+    {
+      "providerId": "97f7cd49-99cc-45e9-a2fb-2214f33dd3f7",
+      "info": {
+        "id": "glm-5.2",
+        "displayName": "GLM-5.2",
+        "description": "A frontier open-weight model.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      "configuredModelId": "544e42b5-aa2e-4789-82bc-f025cb796121",
+      "configuredAt": 1798685388464
+    },
+    {
+      "providerId": "97f7cd49-99cc-45e9-a2fb-2214f33dd3f7",
+      "info": {
+        "id": "glm-5.3-flash",
+        "displayName": "GLM-5.3-Flash",
+        "description": "Fast, cost-efficient coding and long-horizon agent tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      "configuredModelId": "72ed3e1f-b47b-4ae7-a47b-85ae0c0cd36f",
+      "configuredAt": 1798685388470
+    },
+    {
+      "providerId": "97f7cd49-99cc-45e9-a2fb-2214f33dd3f7",
+      "info": {
+        "id": "deepseek-v4-pro",
+        "displayName": "DeepSeek V4 Pro",
+        "description": "A top-tier model for the hardest reasoning and agentic tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      "configuredModelId": "d0845dfa-2992-4521-8d2b-a769c43add9b",
+      "configuredAt": 1798685388480
+    },
+    {
+      "providerId": "97f7cd49-99cc-45e9-a2fb-2214f33dd3f7",
+      "info": {
+        "id": "deepseek-v4.1-flash",
+        "displayName": "DeepSeek V4.1 Flash",
+        "description": "Fast multimodal reasoning for coding and agentic tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      "configuredModelId": "6eab65cf-a7ad-46cd-af60-59f81dcf1e60",
+      "configuredAt": 1798685388483
+    },
+    {
+      "providerId": "97f7cd49-99cc-45e9-a2fb-2214f33dd3f7",
+      "info": {
+        "id": "mimo-v2.6-flash",
+        "displayName": "MiMo V2.6 Flash",
+        "description": "Cost-effective model for everyday use.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      "configuredModelId": "6e56df45-43f8-414a-80fc-0b20f5011113",
+      "configuredAt": 1798685388495
+    },
+    {
+      "providerId": "97f7cd49-99cc-45e9-a2fb-2214f33dd3f7",
+      "info": {
+        "id": "minimax-m3",
+        "displayName": "MiniMax M3",
+        "description": "Long-context model for coding and agentic tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 524288
+        }
+      },
+      "configuredModelId": "654aa937-e64c-434c-bb4a-1a62d9a74aad",
+      "configuredAt": 1798685388499
     }
   ],
   "backends": {
     "chat": {
-      "enabledModels": []
+      "enabledModels": [
+        "4dc16ddf-bb2f-4f0d-81e8-9dc0e07b3600",
+        "72ed3e1f-b47b-4ae7-a47b-85ae0c0cd36f",
+        "6eab65cf-a7ad-46cd-af60-59f81dcf1e60"
+      ]
     },
     "opencode": {
       "enabledModels": [
         "b2887ee5-a48d-45b6-9314-c5c808531d5d",
         "e8e28c0c-5f42-4734-a5ed-aac0f60154ce",
-        "bbf551f5-777b-4fcf-9e92-e3960decdaab"
+        "bbf551f5-777b-4fcf-9e92-e3960decdaab",
+        "4dc16ddf-bb2f-4f0d-81e8-9dc0e07b3600",
+        "72ed3e1f-b47b-4ae7-a47b-85ae0c0cd36f",
+        "6eab65cf-a7ad-46cd-af60-59f81dcf1e60"
       ]
     }
   },
