@@ -14,16 +14,10 @@
       "component": "blocks/site-header.html"
     },
     {
-      "type": "header",
-      "description": "Alias for site-header",
-      "template": "::: header\n\n:::",
-      "component": null
-    },
-    {
-      "type": "footer",
-      "description": "Alias for site-footer",
-      "template": "::: footer\n\n:::",
-      "component": null
+      "type": "site-nav",
+      "description": "Site navigation, <nav> block",
+      "template": "::: nav\n\n:::",
+      "component": "blocks/nav.html"
     },
     {
       "type": "site-footer",
@@ -44,28 +38,16 @@
       "component": "blocks/page-header.html"
     },
     {
-      "type": "definition",
-      "description": "Hover reveal word-definition pairing, <dl><dt><dd> block",
-      "template": "::: definition\n\n:::",
-      "component": "blocks/definition.html"
+      "type": "page-sidebar",
+      "description": "Page sidebar that automatically gathers all the H2 headings, <aside> block",
+      "template": "::: page-sidebar\n\n:::",
+      "component": "blocks/sidebar.html"
     },
     {
-      "type": "nav",
-      "description": "Site navigation, <nav> block",
-      "template": "::: nav\n\n:::",
-      "component": "blocks/nav.html"
-    },
-    {
-      "type": "marquee",
-      "description": "Marquee, <marquee> block",
-      "template": "::: marquee\n\n:::",
-      "component": "blocks/marquee.html"
-    },
-    {
-      "type": "image",
-      "description": "Image, <figure> block",
-      "template": "::: image\n\n:::",
-      "component": "blocks/image.html"
+      "type": "header",
+      "description": "Alias for site-header",
+      "template": "::: header\n\n:::",
+      "component": null
     },
     {
       "type": "section",
@@ -74,10 +56,10 @@
       "component": "blocks/section.html"
     },
     {
-      "type": "page-sidebar",
-      "description": "Page sidebar that automatically gathers all the H2 headings, <aside> block",
-      "template": "::: page-sidebar\n\n:::",
-      "component": "blocks/sidebar.html"
+      "type": "footer",
+      "description": "Alias for site-footer",
+      "template": "::: footer\n\n:::",
+      "component": null
     },
     {
       "type": "blockquote",
@@ -86,16 +68,40 @@
       "component": "blocks/blockquote.html"
     },
     {
+      "type": "callout",
+      "description": "Graph paper styled callout, <section> block, <callout> class",
+      "template": "::: callout\n\n:::",
+      "component": "blocks/callout.html"
+    },
+    {
+      "type": "filetree",
+      "description": "Filetree directory list, <ul> block, <directory-tree> class",
+      "template": "::: filetree\n\n:::",
+      "component": "blocks/filetree.html"
+    },
+    {
+      "type": "definition",
+      "description": "Hover reveal word-definition pairing, <dl><dt><dd> block",
+      "template": "::: definition\n\n:::",
+      "component": "blocks/definition.html"
+    },
+    {
+      "type": "image",
+      "description": "Image, <figure> block",
+      "template": "::: image\n\n:::",
+      "component": "blocks/image.html"
+    },
+    {
       "type": "popup",
       "description": "Popup, <div class=\"popup\"> block",
       "template": "::: popup\n\n:::",
       "component": "blocks/popup.html"
     },
     {
-      "type": "callout",
-      "description": "Graph paper styled callout, <section> block, <callout> class",
-      "template": "::: callout\n\n:::",
-      "component": "blocks/callout.html"
+      "type": "marquee",
+      "description": "Marquee, <marquee> block",
+      "template": "::: marquee\n\n:::",
+      "component": "blocks/marquee.html"
     },
     {
       "type": "button",
