@@ -13,5 +13,6 @@
   "quickadd",
   "attachment-management",
   "note-database",
-  "obsidian-shellcommands"
+  "obsidian-shellcommands",
+  "vscode-editor"
 ]

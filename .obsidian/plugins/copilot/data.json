@@ -137,6 +137,14 @@
           "binarySource": "managed",
           "probeSessionId": "ses_d7b48448bffe8ofy2NPI9dbRR2"
         }
+      },
+      "7cb9e221-79f1-4fe2-867b-a1e8b6a7ea21": {
+        "opencode": {
+          "binaryPath": "C:\\Users\\haile\\.obsidian-copilot\\opencode\\2.2.7\\bin\\opencode.exe",
+          "binaryVersion": "2.2.7",
+          "binarySource": "managed",
+          "probeSessionId": "ses_d360dfadfffe4OLgrnCDqwtvlB"
+        }
       }
     }
   },
@@ -186,7 +194,7 @@
       "providerId": "5cde50fc-8270-4d8b-80b4-c544fc07aa40",
       "info": {
         "id": "opencode/hy4-flash-free",
-        "displayName": "opencode/Hy4 flash Free"
+        "displayName": "opencode/Hy4.1 flash Free"
       },
       "configuredModelId": "d97ac6c6-412f-4af1-9c2c-8fbc84e2ad4d",
       "configuredAt": 1797522964756
@@ -239,11 +247,11 @@
     {
       "providerId": "5cde50fc-8270-4d8b-80b4-c544fc07aa40",
       "info": {
-        "id": "opencode/subq-savant-1.4-free",
-        "displayName": "opencode/SubQ Savant 1.4 Free"
+        "id": "opencode/crux-alpha-free",
+        "displayName": "opencode/Crux-Alpha Free"
       },
-      "configuredModelId": "73f46189-a575-46cc-b826-5cdd5cf91962",
-      "configuredAt": 1797522964762
+      "configuredModelId": "05cdc3f9-339f-4423-8284-a1e66cdb0434",
+      "configuredAt": 1798684412740
     }
   ],
   "backends": {
