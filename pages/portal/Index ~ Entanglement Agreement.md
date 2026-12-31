@@ -18,10 +18,10 @@ tags:
   - page
   - portal
 ---
-
 # Institute for Iridescence 
 
 ##### Do you accept the following terms and conditions?
+
 
 ::: preamble
 ## The Entanglement Agreement

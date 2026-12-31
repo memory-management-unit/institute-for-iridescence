@@ -26,19 +26,29 @@ class SlotSuggest extends EditorSuggest {
   constructor(plugin) {
     super(plugin.app);
     this.plugin = plugin;
+    this.storedContext = null;
+    this.suppressLine = null;
   }
 
   onTrigger(cursor, editor) {
+    // Don't reopen the popup on the line we just inserted into.
+    if (this.suppressLine !== null && cursor.line === this.suppressLine) return null;
+    this.suppressLine = null;
+
     const line = editor.getLine(cursor.line);
     const before = line.slice(0, cursor.ch);
     const match = before.match(TRIGGER);
     if (!match) return null;
-    return {
+
+    const context = {
       start: { line: cursor.line, ch: 0 },
       end: cursor,
       query: match[2],
       indent: match[1],
+      editor,
     };
+    this.storedContext = context;
+    return context;
   }
 
   getSuggestions() {
@@ -51,14 +61,18 @@ class SlotSuggest extends EditorSuggest {
   }
 
   selectSuggestion() {
-    const ctx = this.context;
+    const ctx = this.context || this.storedContext;
     if (!ctx) return;
-    const editor = this.editor;
+    const editor = ctx.editor || this.editor;
+    if (!editor) return;
     const indent = ctx.indent || '';
-    const text = `${indent}:::\n\n${indent}:::`;
+    const text = `${indent}::: \n\n${indent}:::`;
     editor.replaceRange(text, ctx.start, ctx.end);
-    // Put the cursor on the first line, after the opening :::
-    editor.setCursor({ line: ctx.start.line, ch: indent.length + 3 });
+    // Put the cursor on the first line, after the opening ::: and its space.
+    editor.setCursor({ line: ctx.start.line, ch: indent.length + 4 });
+    // Keep the popup from immediately reopening on the line we just inserted.
+    this.suppressLine = ctx.start.line;
+    this.storedContext = null;
   }
 }
 
