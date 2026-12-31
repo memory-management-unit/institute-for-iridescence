@@ -1,0 +1,25 @@
+{
+  "zones": {
+    "portal": {
+      "dir": "www-portal",
+      "base": "https://portal.iridescence.institute"
+    },
+    "institute": {
+      "dir": "www-institute",
+      "base": "https://iridescence.institute"
+    }
+  },
+  "pages": [
+    {
+      "title": "Entanglement Agreement",
+      "aliases": [],
+      "sitePath": "index",
+      "slug": "index",
+      "zone": "portal",
+      "output": "www-portal/index.html",
+      "url": "https://portal.iridescence.institute/",
+      "publish": true,
+      "source": "pages/portal/Index ~ Entanglement Agreement.md"
+    }
+  ]
+}

@@ -6,16 +6,14 @@ site-path: new-page
 css: []
 js: []
 zone: institute
-clearance: public
-tended:
+publish: false
 nav: true
-hidden: false
 nav-order: 0
-portal_link: ""
+tracking: seedling
+last-tended:
 tags:
   - page
   - institute
-stage: seedling
 ---
 
 ::: site-header

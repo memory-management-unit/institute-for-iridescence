@@ -2,7 +2,6 @@
  *
  * Page HTML is hand-written and contains slots, e.g.
  *   <section class="callout sleek-border" data-slot="preamble"></section>
- *   <div data-slot="terms"></div>
  *
  * Copy lives in markdown notes under pages/. Blocks are marked with
  *   ::: slot-name
@@ -11,14 +10,22 @@
  * and the rendered markdown is inserted into the matching slot's element
  * (the element is kept; only its inner HTML is replaced).
  *
- * Frontmatter keys (title, description, author, tags, css, js, zone,
- * site-path) are written into the page's <!-- META:START/END --> block.
+ * Frontmatter is the source of truth for a page's identity:
+ *   title, description, author, tags, css, js, zone, site-path,
+ *   aliases (extra link names), publish (true/false)
+ * A note's copy is only written into its page when publish: true.
+ *
+ * Wikilinks in copy: [[Page title]] / [[Page title|label]] / [[Page#anchor]]
+ * are resolved through the page registry (title, aliases, site-path).
+ *
+ * Two outputs:
+ *   node build.js            deploy build -> site/      (clean URLs, absolute cross-zone links)
+ *   node build.js --dev      dev build    -> site-dev/  (relative .html links for local preview)
+ *   node build.js --watch    rebuild when a page changes
+ *
+ * The page registry is written to page-registry.json at the project root.
  *
  * Plain Node.js, no dependencies.
- *
- * Usage:
- *   node build.js            build once
- *   node build.js --watch    rebuild when a page changes
  */
 
 'use strict';
@@ -29,6 +36,18 @@ const path = require('node:path');
 const ROOT = __dirname;
 const PAGES_DIR = path.join(ROOT, 'pages');
 const SITE = path.join(ROOT, 'site');
+const SITE_DEV = path.join(ROOT, 'site-dev');
+const REGISTRY_FILE = path.join(ROOT, 'page-registry.json');
+
+// zone -> site folder + deploy base URL
+const ZONES = {
+  portal: { dir: 'www-portal', base: 'https://portal.iridescence.institute' },
+  institute: { dir: 'www-institute', base: 'https://iridescence.institute' },
+};
+
+const args = process.argv.slice(2);
+const DEV = args.includes('--dev');
+const WATCH = args.includes('--watch');
 
 /* ------------------------------------------------------------------ */
 /* Frontmatter                                                        */
@@ -70,6 +89,69 @@ function parseFrontmatter(text) {
   return { meta, body };
 }
 
+function isPublished(meta) {
+  return String(meta.publish || '').toLowerCase() === 'true';
+}
+
+/* ------------------------------------------------------------------ */
+/* Page registry                                                      */
+/* ------------------------------------------------------------------ */
+
+function listPages(dir) {
+  const out = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) out.push(...listPages(full));
+    else if (entry.isFile() && entry.name.endsWith('.md')) out.push(full);
+  }
+  return out;
+}
+
+function slugify(text) {
+  return String(text || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
+
+function pageInfo(source, meta) {
+  const rel = path.relative(PAGES_DIR, source).split(path.sep);
+  const zone = meta.zone || (rel.length > 1 ? rel[0] : 'portal');
+  const zoneInfo = ZONES[zone] || { dir: `www-${zone}`, base: `https://${zone}.iridescence.institute` };
+  const sitePath = meta['site-path'] || slugify(meta.title);
+  const slug = slugify(sitePath) || 'index';
+  const file = slug === 'index' ? 'index.html' : `${slug}.html`;
+  const url = slug === 'index' ? `${zoneInfo.base}/` : `${zoneInfo.base}/${slug}`;
+  const output = path.join(zoneInfo.dir, file);
+  return { title: meta.title || '', zone, zoneDir: zoneInfo.dir, sitePath: slug, slug, file, output, url };
+}
+
+function buildRegistry(notes) {
+  const pages = notes.map(({ source, meta }) => {
+    const info = pageInfo(source, meta);
+    return {
+      title: info.title,
+      aliases: Array.isArray(meta.aliases) ? meta.aliases : meta.aliases ? [meta.aliases] : [],
+      sitePath: info.sitePath,
+      slug: info.slug,
+      zone: info.zone,
+      output: info.output.split(path.sep).join('/'),
+      url: info.url,
+      publish: isPublished(meta),
+      source: path.relative(ROOT, source).split(path.sep).join('/'),
+    };
+  });
+  pages.sort((a, b) => a.source.localeCompare(b.source));
+
+  // Lookup map: title, aliases, site-path (case-insensitive) -> page entry
+  const lookup = new Map();
+  for (const p of pages) {
+    const keys = [p.title, p.sitePath, ...p.aliases].filter(Boolean);
+    for (const k of keys) {
+      const key = k.trim().toLowerCase();
+      if (!lookup.has(key)) lookup.set(key, p);
+    }
+  }
+  return { pages, lookup };
+}
+
 /* ------------------------------------------------------------------ */
 /* Markdown (small subset)                                            */
 /* ------------------------------------------------------------------ */
@@ -78,16 +160,63 @@ function escapeHtml(text) {
   return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
 
-function inline(text) {
+function linkHref(target, ctx, anchor) {
+  const current = ctx.current;
+  let href;
+  if (ctx.dev) {
+    // relative path from the current output file to the target output file
+    const from = path.dirname(path.join(ctx.outRoot, current.output));
+    const to = path.join(ctx.outRoot, target.output);
+    href = path.relative(from, to).split(path.sep).join('/');
+  } else if (target.zone === current.zone) {
+    href = target.slug === 'index' ? './' : target.slug;
+  } else {
+    const base = (ZONES[target.zone] && ZONES[target.zone].base) || `https://${target.zone}.iridescence.institute`;
+    href = target.slug === 'index' ? `${base}/` : `${base}/${target.slug}`;
+  }
+  if (anchor) href += `#${anchor}`;
+  return href;
+}
+
+function resolveWikilink(raw, ctx) {
+  if (!ctx) return escapeHtml(`[[${raw}]]`);
+  let ref = raw;
+  let label = null;
+  const pipe = ref.indexOf('|');
+  if (pipe !== -1) {
+    label = ref.slice(pipe + 1).trim();
+    ref = ref.slice(0, pipe).trim();
+  }
+  let anchor = '';
+  const hash = ref.indexOf('#');
+  if (hash !== -1) {
+    anchor = ref.slice(hash + 1).trim();
+    ref = ref.slice(0, hash).trim();
+  }
+  const target = ctx.registry.lookup.get(ref.toLowerCase());
+  if (!target) {
+    ctx.warn(`unresolved wikilink [[${raw}]]`);
+    return escapeHtml(`[[${raw}]]`);
+  }
+  if (!target.publish && !ctx.dev) {
+    ctx.warn(`wikilink [[${raw}]] points to an unpublished page`);
+  }
+  const text = label || ref;
+  return `<a href="${escapeHtml(linkHref(target, ctx, anchor))}">${escapeHtml(text)}</a>`;
+}
+
+function inline(text, ctx) {
   let out = escapeHtml(text);
   out = out.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
   out = out.replace(/(?:^|\s)\*([^*]+)\*(?=\s|$|[.,;:!?])/g, (m, inner) => m.replace('*' + inner + '*', '<em>' + inner + '</em>'));
   out = out.replace(/`([^`]+)`/g, '<code>$1</code>');
   out = out.replace(/\\\n/g, '<br>\n');
+  // wikilinks: [[Target]], [[Target|label]], [[Target#anchor]]
+  out = out.replace(/\[\[([^\]]+)\]\]/g, (m, raw) => resolveWikilink(raw, ctx));
   return out;
 }
 
-function renderMarkdown(markdown) {
+function renderMarkdown(markdown, ctx) {
   const lines = markdown.replace(/\r\n?/g, '\n').split('\n');
   const html = [];
   let i = 0;
@@ -110,7 +239,7 @@ function renderMarkdown(markdown) {
     const heading = line.match(/^(#{1,6})\s+(.*)$/);
     if (heading) {
       const level = heading[1].length;
-      html.push(`<h${level}>${inline(heading[2].trim())}</h${level}>`);
+      html.push(`<h${level}>${inline(heading[2].trim(), ctx)}</h${level}>`);
       i++;
       continue;
     }
@@ -121,7 +250,7 @@ function renderMarkdown(markdown) {
         items.push(lines[i].replace(/^\s*[-*]\s+/, ''));
         i++;
       }
-      html.push('<ul>\n' + items.map((t) => `\t<li>${inline(t.trim())}</li>`).join('\n') + '\n</ul>');
+      html.push('<ul>\n' + items.map((t) => `\t<li>${inline(t.trim(), ctx)}</li>`).join('\n') + '\n</ul>');
       continue;
     }
 
@@ -131,7 +260,7 @@ function renderMarkdown(markdown) {
         items.push(lines[i].replace(/^\s*\d+\.\s+/, ''));
         i++;
       }
-      html.push('<ol>\n' + items.map((t) => `\t<li>${inline(t.trim())}</li>`).join('\n') + '\n</ol>');
+      html.push('<ol>\n' + items.map((t) => `\t<li>${inline(t.trim(), ctx)}</li>`).join('\n') + '\n</ol>');
       continue;
     }
 
@@ -147,7 +276,7 @@ function renderMarkdown(markdown) {
       para.push(lines[i]);
       i++;
     }
-    html.push(`<p>${inline(para.join('\n').trim())}</p>`);
+    html.push(`<p>${inline(para.join('\n').trim(), ctx)}</p>`);
   }
 
   return html.join('\n');
@@ -159,7 +288,7 @@ function renderMarkdown(markdown) {
 
 const MARKER = /^\s*:::(.*)$/;
 
-function parseSlots(markdown) {
+function parseSlots(markdown, ctx) {
   const lines = markdown.replace(/\r\n?/g, '\n').split('\n');
   const slots = new Map();
   let current = null;
@@ -169,7 +298,7 @@ function parseSlots(markdown) {
   const flush = () => {
     if (current === null) return;
     const name = current || `slot-${unnamed++}`;
-    slots.set(name, renderMarkdown(buffer.join('\n')));
+    slots.set(name, renderMarkdown(buffer.join('\n'), ctx));
     buffer = [];
     current = null;
   };
@@ -285,42 +414,57 @@ function replaceMeta(page, meta, slug, zone) {
 /* Build                                                              */
 /* ------------------------------------------------------------------ */
 
-function listPages(dir) {
-  const out = [];
-  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    const full = path.join(dir, entry.name);
-    if (entry.isDirectory()) out.push(...listPages(full));
-    else if (entry.isFile() && entry.name.endsWith('.md')) out.push(full);
+function readNotes() {
+  const notes = [];
+  for (const source of listPages(PAGES_DIR)) {
+    const raw = fs.readFileSync(source, 'utf8');
+    if (!raw.trim()) continue;
+    const { meta, body } = parseFrontmatter(raw);
+    if (!meta.title && !meta['site-path']) continue; // not a page note
+    notes.push({ source, meta, body });
   }
-  return out;
+  return notes;
 }
 
-function outputPath(meta, source) {
-  const rel = path.relative(PAGES_DIR, source).split(path.sep);
-  const zone = meta.zone || (rel.length > 1 ? rel[0] : 'portal');
-  const slug = meta['site-path'] || path.basename(source, '.md').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  const name = slug === 'index' ? 'index.html' : `${slug}.html`;
-  return { file: path.join(SITE, `www-${zone}`, name), zone, slug };
+function copySiteToDev() {
+  fs.rmSync(SITE_DEV, { recursive: true, force: true });
+  if (fs.existsSync(SITE)) fs.cpSync(SITE, SITE_DEV, { recursive: true });
 }
 
-function buildPage(source) {
-  const raw = fs.readFileSync(source, 'utf8');
-  if (!raw.trim()) return;
-  const { meta, body } = parseFrontmatter(raw);
-  const { file: target, zone, slug } = outputPath(meta, source);
+function buildPage(note, registry, outRoot) {
+  const { source, meta, body } = note;
+  const info = pageInfo(source, meta);
+  const target = path.join(outRoot, info.output);
+
   if (!fs.existsSync(target)) {
     console.warn(`Skipping ${path.relative(ROOT, source)}: no page at ${path.relative(ROOT, target)}`);
     return;
   }
-  const page = fs.readFileSync(target, 'utf8');
-  const slots = parseSlots(body);
+  if (!isPublished(meta)) {
+    console.log(`Unpublished: ${path.relative(ROOT, target)} (publish: false)`);
+    return;
+  }
 
-  let next = replaceMeta(page, meta, slug, zone);
+  const page = fs.readFileSync(target, 'utf8');
+  const warnings = [];
+  const ctx = {
+    registry,
+    dev: DEV,
+    outRoot,
+    current: info,
+    warn: (msg) => warnings.push(msg),
+  };
+
+  const slots = parseSlots(body, ctx);
+  let next = replaceMeta(page, meta, info.slug, info.zone);
   const { html, unused } = fillSlots(next, slots);
   next = html;
 
   for (const name of unused) {
     console.warn(`${path.relative(ROOT, source)}: slot "${name}" has no matching data-slot in ${path.relative(ROOT, target)}`);
+  }
+  for (const msg of warnings) {
+    console.warn(`${path.relative(ROOT, source)}: ${msg}`);
   }
 
   if (next !== page) {
@@ -332,15 +476,28 @@ function buildPage(source) {
 }
 
 function build() {
-  for (const source of listPages(PAGES_DIR)) {
-    try { buildPage(source); }
-    catch (err) { console.error(`${path.relative(ROOT, source)}: ${err.message}`); }
+  const notes = readNotes();
+  const registry = buildRegistry(notes);
+
+  // Save the registry (deploy URLs + dev paths) for reference.
+  const registryJson = {
+    zones: Object.fromEntries(Object.entries(ZONES).map(([k, v]) => [k, { dir: v.dir, base: v.base }])),
+    pages: registry.pages,
+  };
+  fs.writeFileSync(REGISTRY_FILE, JSON.stringify(registryJson, null, 2) + '\n', 'utf8');
+
+  const outRoot = DEV ? SITE_DEV : SITE;
+  if (DEV) copySiteToDev();
+
+  for (const note of notes) {
+    try { buildPage(note, registry, outRoot); }
+    catch (err) { console.error(`${path.relative(ROOT, note.source)}: ${err.message}`); }
   }
 }
 
 build();
 
-if (process.argv.includes('--watch')) {
+if (WATCH) {
   console.log(`Watching ${path.relative(ROOT, PAGES_DIR)} ...`);
   fs.watch(PAGES_DIR, { recursive: true, persistent: true }, () => {
     try { build(); } catch (err) { console.error(err.message); }
