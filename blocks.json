@@ -2,32 +2,62 @@
   "blocks": [
     {
       "type": "site-header",
-      "description": "Site header, <header> block ",
+      "description": "Site header, <header> block, no custom class unless specified",
       "template": "::: site-header \n \n:::"
     },
     {
       "type": "site-footer",
-      "description": "Site footer, <footer> block",
+      "description": "Site footer, <footer> block, no custom class unless specified",
       "template": "::: site-footer \n \n:::"
     },
     {
       "type": "page-header",
-      "description": "Page header, <header> block",
+      "description": "Page header, <header> block, no custom class unless specified",
       "template": "::: page-header \n \n:::"
     },
     {
       "type": "page-main",
-      "description": "Main page section, <main> block",
+      "description": "Main page section, <main> block, no custom class unless specified",
       "template": "::: page-main \n \n:::"
     },
     {
-      "type": "directory-tree",
-      "description": "<ul> block styled as File tree directory",
+      "type": "defintion",
+      "description": "Hover reveal word-definition pairing, <dl><dt><dd> block",
+      "template": "::: definition \n \n:::"
+    },
+    {
+      "type": "site-nav",
+      "description": "Site navigation, <nav> block, no custom class unless specified",
+      "template": "::: page-main \n \n:::"
+    },
+    {
+      "type": "marquee",
+      "description": "Marquee popup, <marquee> block, no custom class unless specified",
+      "template": "::: page-main \n \n:::"
+    },
+    {
+      "type": "image",
+      "description": "Image, <image> block, no custom class unless specified",
+      "template": "::: page-main \n \n:::"
+    },
+    {
+      "type": "section",
+      "description": "Page section, <section> block, no custom class unless specified",
+      "template": "::: page-main \n \n:::"
+    },
+    {
+      "type": "page-sidebar",
+      "description": "Page sidebar that automatically gathers all the H2 headings, <aside> block",
+      "template": "::: page-main \n \n:::"
+    },
+    {
+      "type": "blockquote",
+      "description": "Marquee popup, <marquee> block",
       "template": "::: page-main \n \n:::"
     },
     {
       "type": "callout",
-      "description": "Graph paper styled callout",
+      "description": "Graph paper styled callout, <section> block, <callout> class",
       "template": "::: callout \n \n:::"
     },
     {
