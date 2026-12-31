@@ -12,6 +12,17 @@ body {
 
 
 }
+
+
+.fade-in {
+	animation: fadeIn 10s ease-in both;
+	padding: 50px;
+}
+
+@keyframes fadeIn {
+	from { opacity: 0; }
+	to   { opacity: 1; }
+}
  
 .lcd {
 	--lcd-screen: var(--line);
@@ -23,7 +34,7 @@ body {
 	--lcd-shadow: rgb(28 36 24 / 0.18);	
 	/* pointer-events: none; */
 	position: fixed;
-	padding: 20px;
+	padding: 40px;
 	margin: 0;
 
 	background-color: var(--lcd-screen);
@@ -36,6 +47,7 @@ body {
 	font: 1.3rem/1.6 "OCR A Extended", monospace;
 	text-align: center;
 	text-shadow: 2px 2px 0 var(--lcd-shadow);
+	line-height: normal;
 }
 
 .lcd::before {
@@ -49,6 +61,8 @@ body {
 		linear-gradient(to right, transparent calc(100% - var(--lcd-gap)), var(--lcd-grid) 0);
 	background-size: var(--lcd-pixel) var(--lcd-pixel);
 }
+
+
 
 .controls {
   position: fixed;
@@ -75,12 +89,3 @@ body {
 }
 
 
-
-/* .fade-in {
-	animation: fadeIn 10s ease-in both;
-}
-
-@keyframes fadeIn {
-	from { opacity: 0; }
-	to   { opacity: 1; }
-} */
