@@ -13,13 +13,13 @@ js:
   - agreement.js
 publish: true
 tracking: seedling
-last-tended:
+last-tended: 2026-12-31
 tags:
   - page
   - portal
 ---
 
-# Institute for Iridescence
+# Institute for Iridescence 
 
 ##### Do you accept the following terms and conditions?
 

@@ -1,0 +1,9 @@
+{
+  "id": "last-tended",
+  "name": "Last Tended",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Automatically updates a last-tended frontmatter property on notes in the folders you choose.",
+  "author": "Institute for Iridescence",
+  "isDesktopOnly": false
+}

@@ -16,5 +16,6 @@
   "vscode-editor",
   "obsidian-shellcommands",
   "terminal",
-  "entanglement-blocks"
+  "entanglement-blocks",
+  "last-tended"
 ]
