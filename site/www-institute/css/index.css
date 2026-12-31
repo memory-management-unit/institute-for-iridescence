@@ -255,3 +255,10 @@ html, body {
 .lcd-page .controls .glowing-button {
   top: calc(50dvh + var(--f) * 13.2);    /* moves the button with the art */
 }
+
+image {
+	position: relative;
+	display:block;
+	z-index: 5;
+	max-width: 20vh;
+}
