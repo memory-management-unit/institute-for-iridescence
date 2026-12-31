@@ -1,0 +1,134 @@
+
+/* templates/institute/styling.html page specific -- not needed for site */
+
+.showcase-header {
+	border-bottom: 1px solid var(--line);
+}
+
+.showcase-header-inner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+} 
+		
+.showcase-header h1,
+.showcase-footer h2 {
+	margin: 0;
+}
+
+.theme-options,
+.token-list,
+.font-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.showcase-main > section,
+.showcase-main > aside {
+    margin-block: 2rem;
+	padding: clamp(1rem, 3vw, 2rem);
+	border: 1px solid var(--line);
+	background: var(--panel);
+}
+
+.theme-options button,
+.theme-action {
+	padding: 0.65rem 0.9rem;
+	border: 1px solid var(--button-border);
+	background: var(--button-panel);
+	color: var(--button-ink);
+	cursor: pointer;
+}
+
+.theme-options button.is-active {
+	outline: 2px solid var(--hot);
+	outline-offset: 3px;
+}
+
+.theme-palette {
+	margin-top: 2rem;
+	padding-top: 1.5rem;
+	border-top: 1px solid var(--line);
+}
+
+/* COLOR PALETTE */
+.token-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+}
+
+.token-list li {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+    gap: 1rem;
+	padding: 0.65rem;
+	border: 1px solid var(--line);
+    font-size: 0.8rem;
+}
+
+.color-value {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+}
+
+.color-chip {
+	width: 2.25rem;
+	height: 2.25rem;
+	flex: 0 0 auto;
+	border: 1px solid var(--line);
+}
+
+.font-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+}
+
+.font-list li {
+	min-width: 0;
+	padding: 1rem;
+	border: 1px solid var(--line);
+	overflow-wrap: anywhere;
+    list-style: none;
+}
+
+.font-list code {
+	display: block;
+	margin-bottom: 0.75rem;
+}
+
+.sample-columns {
+    display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+	gap: 1.5rem;
+}
+
+/* style sheet specific figure swatch */
+.specimen-figure-swatch {
+	display: grid;
+	min-height: 6rem;
+	place-items: center;
+	border: 1px solid var(--line);
+	background: color-mix(in srgb, var(--accent) 12%, var(--panel));
+	color: var(--accent);
+	font-family: var(--wordmark-font);
+}
+
+.specimen-marquee {
+	border-block: 1px solid var(--line);
+}
+
+@media (max-width: 600px) {
+	.showcase-header,
+	.showcase-main,
+	.showcase-footer {
+    	padding-inline: 1rem;
+	}
+}
