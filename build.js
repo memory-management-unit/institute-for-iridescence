@@ -339,7 +339,7 @@ function renderNode(node, inlineChildren = false) {
       .replace(/\s+for=""/g, '');
   }
 
-  if (node.type === 'page-main') return childHtml;
+  if (['page-main', 'header', 'footer', 'site-header', 'site-footer'].includes(node.type)) return childHtml;
 
   const idAttr = node.id ? ` id="${node.id}"` : '';
   return `<div class="block ${node.type}"${idAttr}>\n${childHtml}\n</div>`;
@@ -349,19 +349,21 @@ function renderNode(node, inlineChildren = false) {
 /* Per-block markers                                                  */
 /* ------------------------------------------------------------------ */
 
-function blockKey(node, counters) {
-  if (node.id) return `${node.type}:${node.id}`;
-  const n = counters.get(node.type) || 0;
-  counters.set(node.type, n + 1);
-  return `${node.type}:${n}`;
+function blockKey(region, node, counters) {
+  const base = node.id ? `${node.type}:${node.id}` : (() => {
+    const n = counters.get(node.type) || 0;
+    counters.set(node.type, n + 1);
+    return `${node.type}:${n}`;
+  })();
+  return `${region}:${base}`;
 }
 
-function renderRegion(children, existing) {
+function renderRegion(region, children, existing) {
   const counters = new Map();
   const parts = [];
 
   const emit = (node) => {
-    const key = blockKey(node, counters);
+    const key = blockKey(region, node, counters);
     const html = renderNode(node);
     const prev = existing.get(key);
     const merged = mergeBlockHtml(prev, html);
@@ -430,9 +432,9 @@ function renderPage(markdown, shell, existing) {
   const mainNodes = tree.children.filter((c) => !isHeader(c) && !isFooter(c));
 
   let out = shell;
-  out = replaceRegion(out, 'header', renderRegion(headerNodes, existing));
-  out = replaceRegion(out, 'main', renderRegion(mainNodes, existing));
-  out = replaceRegion(out, 'footer', renderRegion(footerNodes, existing));
+  out = replaceRegion(out, 'header', renderRegion('header', headerNodes, existing));
+  out = replaceRegion(out, 'main', renderRegion('main', mainNodes, existing));
+  out = replaceRegion(out, 'footer', renderRegion('footer', footerNodes, existing));
   return out;
 }
 

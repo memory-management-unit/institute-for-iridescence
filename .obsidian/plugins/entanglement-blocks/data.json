@@ -11,6 +11,16 @@
       "template": "::: site-header\n\n:::"
     },
     {
+      "type": "header",
+      "description": "Alias for site-header",
+      "template": "::: header\n\n:::"
+    },
+    {
+      "type": "footer",
+      "description": "Alias for site-footer",
+      "template": "::: footer\n\n:::"
+    },
+    {
       "type": "site-footer",
       "description": "Site footer, injected into the shell's <footer> region",
       "template": "::: site-footer\n\n:::"
