@@ -1,14 +1,15 @@
-body {
-	background-image: none;
-	background-color: var(--muted);
-	margin: 0;
-}
-
 html, body {
 	height: 100%;
 	margin: 0;
 	overflow: hidden;            /* no scrollbars */
+
 }
+
+body {
+	background-image: none;
+	background-color: var(--muted);
+}
+
 
 * { box-sizing: border-box; }
  
@@ -21,17 +22,15 @@ html, body {
 	--lcd-gap: 1px;              /* grid line thickness */
 	--lcd-grid: var(--accent, #8e9d80);
 	--lcd-shadow: rgb(28 36 24 / 0.18);
+	--f: min(calc((100vw - 40px) * 0.98 / (102 * 0.62)),calc((100dvh - 80px) * 0.98 / (28 * 1.2))  );  
  
-	position: relative;
-	isolation: isolate;
-	min-height: 80vh;
-	max-height:min-content ;
+	/* isolation: isolate; */
+	/* min-height: 80vh;
+	max-height:min-content ; */
 	width: 100%;
-	padding: 0px;
 	
 	display: flex;
 	flex-direction: column;
-	align-items: left;
 	text-align: center;
 	pointer-events: none;
  
@@ -43,7 +42,16 @@ html, body {
 	box-shadow:
 		inset 0 4px 10px rgb(0 0 0 / 0.45),
 		inset 0 -1px 3px rgb(255 255 255 / 0.3);
-}
+	position: fixed;             /* fills the window, whatever wraps it */
+	/* inset: 0; */
+	/* min-height: 0; */
+	/* max-height: none; */
+	overflow: hidden;
+	align-items: stretch;
+	/* padding-bottom: 60px;        room for .controls */
+
+  	padding: 40px 20px; 
+}      
  
 .lcd-page::before {
 	content: "";
@@ -104,11 +112,7 @@ html, body {
 	color: inherit;
 }
  
-.glowing-button {
-	margin-top: auto;            /* pushes the button to the bottom */
-	margin-bottom: 10px;
-	flex-shrink: 0;
-}
+
 
 .slideshow {
 	display: grid;
@@ -118,6 +122,16 @@ html, body {
 	text-align: center;
 	animation: fadeIn 10s ease-in both;
 }
+
+.slideshow {
+	flex: 1 1 0;                 /* takes the space left above the button */
+	min-height: 0;
+	min-width: 0;
+	grid-template-rows: minmax(0, 1fr);
+	container-type: size;        /* lets slides measure this box */
+}
+
+.slideshow { container-type: normal; }
 
 .slide {
 	width: fit-content;
@@ -141,37 +155,7 @@ html, body {
 	margin: 0;
 }
 
-.slide.active {
-	opacity: 1;
-	visibility: visible;
-}
-
-@keyframes fadeIn {
-	from { opacity: 0; }
-	to   { opacity: 1; }
-}
-
-
-
-.lcd-page {
-	position: fixed;             /* fills the window, whatever wraps it */
-	inset: 0;
-	min-height: 0;
-	max-height: none;
-	overflow: hidden;
-	align-items: stretch;
-	padding-bottom: 60px;        /* room for .controls */
-}
-
-.slideshow {
-	flex: 1 1 0;                 /* takes the space left above the button */
-	min-height: 0;
-	min-width: 0;
-	grid-template-rows: minmax(0, 1fr);
-	container-type: size;        /* lets slides measure this box */
-}
-
-.slideshow .slide {
+.slide {
 	--cols: 100;                  /* characters in your longest line */
 	--rows: 25;                  /* lines in your tallest slide */
 	justify-self: center;
@@ -185,28 +169,33 @@ html, body {
 		calc(98cqh / (var(--rows) * 1.2))     /* fit height */
 	);
 }
-
-.slideshow .slide pre {
-	font: inherit;
-}
-
-.slideshow .slide {
+.slide {
   --cols: 102;
   --rows: 28;           /* your art is 28 lines, not 25 */
   position: relative;   /* the button is positioned against this */
 }
 
-.lcd-page {
-  /* the art's font size, shared by the slide and the button */
-  --f: min(
-    calc((100vw - 40px) * 0.98 / (102 * 0.62)),   /* fit width */
-    calc((100dvh - 80px) * 0.98 / (28 * 1.2))     /* fit height */
-  );
+
+.slide { font-size: var(--f); }
+
+.slide.active {
+	opacity: 1;
+	visibility: visible;
 }
 
-.slideshow { container-type: normal; }
+@keyframes fadeIn {
+	from { opacity: 0; }
+	to   { opacity: 1; }
+}
 
-.slideshow .slide { font-size: var(--f); }
+
+
+.slideshow .slide pre {
+	font: inherit;
+}
+
+
+
 
 /* invisible full-screen layer to position things on */
 .controls {
@@ -215,7 +204,27 @@ html, body {
   pointer-events: none;
 }
 
-.lcd-page .controls .glowing-button {
+.counter {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 15px;
+  text-align: center;
+}
+
+.slide {
+  width: 101ch;          /* width of the dotted border, ignoring stray symbols */
+  overflow: visible;     /* don't clip lines that run long */
+  translate: 0 0.6em;    /* offsets the blank line before </pre> */
+}
+
+.glowing-button {
+	margin-top: auto;            /* pushes the button to the bottom */
+	margin-bottom: 10px;
+	flex-shrink: 0;
+}
+
+.glowing-button {
   position: absolute;
   left: 50%;                                /* the box is centred in your art */
   top: calc(50dvh - 20px + var(--f) * 12.6); /* 10.5 lines below the art's centre */
@@ -225,25 +234,6 @@ html, body {
   /* font-size: var(--f); */
   /* line-height: 1.2; */
   pointer-events: auto;                     /* makes it clickable */
-}
-
-.controls .counter {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 15px;
-  text-align: center;
-}
-
-.lcd-page { padding: 40px 20px; }        /* equal top and bottom */
-
-.slideshow .slide {
-  width: 101ch;          /* width of the dotted border, ignoring stray symbols */
-  overflow: visible;     /* don't clip lines that run long */
-  translate: 0 0.6em;    /* offsets the blank line before </pre> */
-}
-
-.lcd-page .controls .glowing-button {
   top: calc(50dvh + var(--f) * 13.2);    /* moves the button with the art */
 }
 
