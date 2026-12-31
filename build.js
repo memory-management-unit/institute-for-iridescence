@@ -53,8 +53,9 @@ function parseBlocks(markdown) {
 
     if (line.trim() === '') { i++; continue; }
 
-    // HTML comment (including multi-line)
-    if (line.trim().startsWith('<!--')) {
+    // HTML comment (including multi-line); a lone "<!--" with no closing
+    // marker is treated as content, not as the start of a comment
+    if (line.trim().startsWith('<!--') && (line.includes('-->') || lines.slice(i + 1).some((l) => l.includes('-->')))) {
       let comment = line;
       while (!comment.includes('-->') && i + 1 < lines.length) {
         i++;
@@ -193,7 +194,25 @@ function renderInline(node) {
 
 function renderNode(node, inlineChildren = false) {
   if (node.type === 'root') {
-    return node.children.map((c) => renderNode(c)).join('\n');
+    const parts = [];
+    let callouts = [];
+    const flushCallouts = () => {
+      if (!callouts.length) return;
+      parts.push(`<div id="terms" tabindex="0" class="agreement">\n${callouts.map((c) => renderNode(c)).join('\n')}\n</div>`);
+      callouts = [];
+    };
+    for (const child of node.children) {
+      if (child.type === 'callout') {
+        callouts.push(child);
+      } else if (child.type === 'markdown' && child.text.trim() === '') {
+        continue;
+      } else {
+        flushCallouts();
+        parts.push(renderNode(child));
+      }
+    }
+    flushCallouts();
+    return parts.join('\n');
   }
   if (node.type === 'markdown') {
     return parseBlocks(node.text);
