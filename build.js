@@ -164,7 +164,8 @@ function parseBlocks(markdown) {
 /* ------------------------------------------------------------------ */
 
 const MARKER = /^\s*:::(.*)$/;
-const ATTR = /<!--\s*([a-zA-Z][\w-]*)="([^"]*)"\s*-->/g;
+const COMMENT = /<!--([\s\S]*?)-->/g;
+const ATTR = /([a-zA-Z_:][\w:.-]*)(?:\s*=\s*"([^"]*)")?/g;
 
 function parseMarker(line) {
   const m = line.match(MARKER);
@@ -172,10 +173,13 @@ function parseMarker(line) {
   const rest = m[1].trim();
   if (rest === '') return { close: true };
   const attrs = {};
-  let a;
-  while ((a = ATTR.exec(rest)) !== null) attrs[a[1]] = a[2];
-  ATTR.lastIndex = 0;
-  const typeText = rest.replace(ATTR, '').trim().toLowerCase().replace(/\s+/g, '-');
+  let c;
+  while ((c = COMMENT.exec(rest)) !== null) {
+    let a;
+    while ((a = ATTR.exec(c[1])) !== null) attrs[a[1]] = a[2] === undefined ? '' : a[2];
+  }
+  COMMENT.lastIndex = 0;
+  const typeText = rest.replace(COMMENT, '').trim().toLowerCase().replace(/\s+/g, '-');
   const typeMatch = typeText.match(/^([a-z][\w-]*)/);
   const type = typeMatch ? typeMatch[1] : '';
   return { close: false, type, attrs, id: attrs.id || null, action: attrs.action || null };
@@ -425,8 +429,13 @@ function renderNode(node, inlineChildren = false) {
 
   if (template) {
     const content = useInline ? childHtml.replace(/\n/g, ' ') : childHtml;
+    const attrs = Object.entries(node.attrs || {})
+      .map(([k, v]) => (v === '' ? ` ${k}` : ` ${k}="${v}"`))
+      .join('');
     return template
       .replace(/\{\{content\}\}/g, content)
+      .replace(/\{\{attrs\}\}/g, attrs)
+      .replace(/\{\{class\}\}/g, (node.attrs && node.attrs.class) || '')
       .replace(/\{\{id\}\}/g, node.id || '')
       .replace(/\{\{action\}\}/g, node.action || '')
       .replace(/class="\s+/g, 'class="')

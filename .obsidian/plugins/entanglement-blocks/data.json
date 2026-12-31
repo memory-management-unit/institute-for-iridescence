@@ -1,9 +1,9 @@
 {
   "blocks": [
     {
-      "type": "agreement",
-      "description": "Scrollable agreement wrapper that holds the callouts",
-      "template": "::: agreement\n\n:::"
+      "type": "div",
+      "description": "Generic wrapper; pass class/id/attributes in the marker comment",
+      "template": "::: div\n\n:::"
     },
     {
       "type": "site-header",
