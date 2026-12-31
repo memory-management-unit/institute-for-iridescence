@@ -17,3 +17,20 @@ tags:
   - institute
 stage: seedling
 ---
+
+::: site-header
+:::
+
+::: nav
+:::
+
+# Page title
+
+Write the page copy here. Markdown, `**bold**`, `*italic*`, lists, and `::: blocks` all work.
+
+## Section heading
+
+Write more copy here.
+
+::: site-footer
+:::

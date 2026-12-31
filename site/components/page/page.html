@@ -1,27 +1,34 @@
-<!------ SITE PAGE TEMPLATE -----------
-build.js will use this template to generate a page for each markdown file in the site/pages directory.
--------------------------------------->
 <!doctype html>
-<html lang=”en”>
+<html lang="en" data-theme="clinical">
 <head>
-	<title>Insert Your Page Title Here</title>								<!-- frontmatter : title -->
-	
-	<!-- METADATA  -->
-	<meta charset=”utf-8″>
-	<meta name=”description” content=”Insert Description”>  				<!-- frontmatter : description -->
-	<meta name=”author” content=”Insert Author Name”>						<!-- frontmatter : author -->
-	<meta name=”keywords” content=”Insert Keywords”>						<!-- frontmatter : tags -->
-	<meta name="viewport" content="width=device-width, initial-scale=1">	
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 
-
-	<!-- SCRIPTS -->
-	<script src=””></script>												<!-- frontmatter : js ; insert new script for every js  -->
-	
-	<!-- STYLING -->
-	<link rel=”stylesheet” href=”css/style.css”>							<!-- frontmatter : css ; insert new stylesheet for every css  -->
+	<!-- META:START -->
+	<title>{{title}} ~ The Institute for Iridescence</title>
+	<meta name="description" content="{{description}}">
+	<meta name="author" content="{{author}}">
+	<meta name="keywords" content="{{keywords}}">
+	{{css}}
+	{{js}}
+	<!-- META:END -->
 </head>
-<body>
-	<!-- Page content goes here -->
-	
+<body class="zone-{{zone}}" data-page="{{page}}">
+
+	<header>
+<!-- HEADER:START -->
+<!-- HEADER:END -->
+	</header>
+
+	<main>
+<!-- BUILD:START -->
+<!-- BUILD:END -->
+	</main>
+
+	<footer>
+<!-- FOOTER:START -->
+<!-- FOOTER:END -->
+	</footer>
+
 </body>
 </html>

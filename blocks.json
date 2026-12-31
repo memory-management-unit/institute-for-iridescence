@@ -2,10 +2,28 @@
   "description": "Each block is a type defined by a markdown template format, corresponding to an html component in site/components/blocks/. build.js renders the markdown inside the block into the component's {{content}} slot, and the entanglement-blocks Obsidian plugin uses the templates for autocomplete. Blocks are basic without custom classes unless specified; custom classes/IDs/styling/actions can be added to the generated HTML and are preserved across rebuilds via per-block markers.",
   "blocks": [
     {
+      "type": "agreement",
+      "description": "Scrollable agreement wrapper that holds the callouts",
+      "template": "::: agreement\n\n:::",
+      "component": "blocks/agreement.html"
+    },
+    {
       "type": "site-header",
       "description": "Site header, injected into the shell's <header> region",
       "template": "::: site-header\n\n:::",
       "component": "blocks/site-header.html"
+    },
+    {
+      "type": "header",
+      "description": "Alias for site-header",
+      "template": "::: header\n\n:::",
+      "component": null
+    },
+    {
+      "type": "footer",
+      "description": "Alias for site-footer",
+      "template": "::: footer\n\n:::",
+      "component": null
     },
     {
       "type": "site-footer",

@@ -1,16 +1,20 @@
-/* Build the portal agreement page.
+/* Build every page in pages/ into the site.
  *
- * Reads  pages/portal/Index ~ Entanglement Agreement.md
- *        blocks.json  (block type -> component template)
- * Writes the generated markup into site/www-portal/index.html
- *        between the HEADER / BUILD / FOOTER markers,
- *        and syncs the block list to the entanglement-blocks plugin.
+ * For each markdown file under pages/:
+ *   - reads its YAML frontmatter (title, description, author, tags, site-path,
+ *     zone, css, js, ...)
+ *   - renders its ::: blocks through the components in site/components/blocks/
+ *   - injects header / main / footer into the shell site/components/page/page.html
+ *   - writes the result to site/www-<zone>/<site-path>.html
+ *   - preserves hand edits inside generated blocks (per-block markers + attr merge)
+ *
+ * Also syncs blocks.json to the entanglement-blocks Obsidian plugin.
  *
  * Plain Node.js, no dependencies.
  *
  * Usage:
  *   node build.js            build once
- *   node build.js --watch    rebuild when the markdown changes
+ *   node build.js --watch    rebuild when a page changes
  */
 
 'use strict';
@@ -19,10 +23,11 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const ROOT = __dirname;
-const SOURCE = path.join(ROOT, 'pages', 'portal', 'Index ~ Entanglement Agreement.md');
+const PAGES_DIR = path.join(ROOT, 'pages');
 const BLOCKS = path.join(ROOT, 'blocks.json');
 const COMPONENTS = path.join(ROOT, 'site', 'components');
-const TARGET = path.join(ROOT, 'site', 'www-portal', 'index.html');
+const SHELL = path.join(COMPONENTS, 'page', 'page.html');
+const SITE = path.join(ROOT, 'site');
 const PLUGIN_DATA = path.join(ROOT, '.obsidian', 'plugins', 'entanglement-blocks', 'data.json');
 
 const REGIONS = {
@@ -32,14 +37,51 @@ const REGIONS = {
 };
 
 /* ------------------------------------------------------------------ */
-/* Markdown (the small subset used by the agreement)                  */
+/* Frontmatter                                                        */
+/* ------------------------------------------------------------------ */
+
+function parseFrontmatter(text) {
+  const normalized = text.replace(/\r\n?/g, '\n');
+  if (!normalized.startsWith('---\n')) return { meta: {}, body: normalized };
+  const end = normalized.indexOf('\n---', 4);
+  if (end === -1) return { meta: {}, body: normalized };
+  const raw = normalized.slice(4, end);
+  const body = normalized.slice(end + 4).replace(/^\n/, '');
+  const meta = {};
+  let key = null;
+  for (const line of raw.split('\n')) {
+    if (!line.trim()) continue;
+    const list = line.match(/^\s*-\s+(.*)$/);
+    if (list && key) {
+      if (!Array.isArray(meta[key])) meta[key] = [];
+      meta[key].push(unquote(list[1]));
+      continue;
+    }
+    const kv = line.match(/^([A-Za-z0-9_-]+):\s*(.*)$/);
+    if (!kv) continue;
+    key = kv[1];
+    const value = kv[2].trim();
+    if (value === '') meta[key] = '';
+    else if (value === '[]') meta[key] = [];
+    else if (value.startsWith('[') && value.endsWith(']')) {
+      meta[key] = value.slice(1, -1).split(',').map((s) => unquote(s.trim())).filter(Boolean);
+    } else meta[key] = unquote(value);
+  }
+  return { meta, body };
+}
+
+function unquote(value) {
+  const v = value.trim();
+  if ((v.startsWith('"') && v.endsWith('"')) || (v.startsWith("'") && v.endsWith("'"))) return v.slice(1, -1);
+  return v;
+}
+
+/* ------------------------------------------------------------------ */
+/* Markdown (the small subset used by the pages)                      */
 /* ------------------------------------------------------------------ */
 
 function escapeHtml(text) {
-  return text
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;');
+  return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
 
 function inline(text) {
@@ -47,7 +89,6 @@ function inline(text) {
   out = out.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
   out = out.replace(/(?:^|\s)\*([^*]+)\*(?=\s|$|[.,;:!?])/g, (m, inner) => m.replace('*' + inner + '*', '<em>' + inner + '</em>'));
   out = out.replace(/`([^`]+)`/g, '<code>$1</code>');
-  // hard line breaks: a line ending in a backslash
   out = out.replace(/\\\n/g, '<br>\n');
   return out;
 }
@@ -59,11 +100,8 @@ function parseBlocks(markdown) {
 
   while (i < lines.length) {
     const line = lines[i];
-
     if (line.trim() === '') { i++; continue; }
 
-    // HTML comment (including multi-line); a lone "<!--" with no closing
-    // marker is treated as content, not as the start of a comment
     if (line.trim().startsWith('<!--') && (line.includes('-->') || lines.slice(i + 1).some((l) => l.includes('-->')))) {
       let comment = line;
       while (!comment.includes('-->') && i + 1 < lines.length) {
@@ -75,7 +113,6 @@ function parseBlocks(markdown) {
       continue;
     }
 
-    // ATX heading
     const heading = line.match(/^(#{1,6})\s+(.*)$/);
     if (heading) {
       const level = heading[1].length;
@@ -84,7 +121,6 @@ function parseBlocks(markdown) {
       continue;
     }
 
-    // unordered list
     if (/^\s*[-*]\s+/.test(line)) {
       const items = [];
       while (i < lines.length && /^\s*[-*]\s+/.test(lines[i])) {
@@ -95,7 +131,6 @@ function parseBlocks(markdown) {
       continue;
     }
 
-    // ordered list
     if (/^\s*\d+\.\s+/.test(line)) {
       const items = [];
       while (i < lines.length && /^\s*\d+\.\s+/.test(lines[i])) {
@@ -106,7 +141,6 @@ function parseBlocks(markdown) {
       continue;
     }
 
-    // paragraph: runs until a blank line or another block
     const para = [];
     while (
       i < lines.length &&
@@ -144,13 +178,7 @@ function parseMarker(line) {
   const typeText = rest.replace(ATTR, '').trim().toLowerCase().replace(/\s+/g, '-');
   const typeMatch = typeText.match(/^([a-z][\w-]*)/);
   const type = typeMatch ? typeMatch[1] : '';
-  return {
-    close: false,
-    type,
-    attrs,
-    id: attrs.id || null,
-    action: attrs.action || null,
-  };
+  return { close: false, type, attrs, id: attrs.id || null, action: attrs.action || null };
 }
 
 function parseTree(markdown) {
@@ -185,9 +213,7 @@ function parseTree(markdown) {
   }
 
   flushText();
-  if (stack.length > 1) {
-    throw new Error(`Unclosed block: ${stack[stack.length - 1].type}`);
-  }
+  if (stack.length > 1) throw new Error(`Unclosed block: ${stack[stack.length - 1].type}`);
   return root;
 }
 
@@ -220,7 +246,6 @@ function mergeTagAttrs(newAttrs, oldAttrs) {
     } else if (!merged.has(k)) {
       merged.set(k, v);
     } else if (merged.get(k) !== v && k !== 'id') {
-      // user edited an existing attribute value: keep theirs
       merged.set(k, v);
     }
   }
@@ -231,13 +256,7 @@ function openingTags(html) {
   const tags = [];
   const re = /<([a-zA-Z][\w-]*)((?:\s+[^<>]*?)?)\s*(\/?)>/g;
   let m;
-  while ((m = re.exec(html)) !== null) {
-    if (m[1].toLowerCase() === 'input' || m[3] === '/') {
-      tags.push({ tag: m[1], attrs: m[2], index: m.index, length: m[0].length });
-    } else {
-      tags.push({ tag: m[1], attrs: m[2], index: m.index, length: m[0].length });
-    }
-  }
+  while ((m = re.exec(html)) !== null) tags.push({ tag: m[1], attrs: m[2], index: m.index, length: m[0].length });
   return tags;
 }
 
@@ -279,8 +298,7 @@ function componentHtml(def) {
   if (!def || !def.component) return null;
   if (!componentCache.has(def.component)) {
     const file = path.join(COMPONENTS, def.component);
-    const raw = fs.readFileSync(file, 'utf8').replace(/<!--[\s\S]*?-->/g, '').trim();
-    componentCache.set(def.component, raw);
+    componentCache.set(def.component, fs.readFileSync(file, 'utf8').replace(/<!--[\s\S]*?-->/g, '').trim());
   }
   return componentCache.get(def.component);
 }
@@ -300,9 +318,7 @@ function renderInline(node) {
 }
 
 function renderNode(node, inlineChildren = false) {
-  if (node.type === 'markdown') {
-    return parseBlocks(node.text);
-  }
+  if (node.type === 'markdown') return parseBlocks(node.text);
 
   const def = blockDefs.get(node.type);
   const template = componentHtml(def);
@@ -313,8 +329,6 @@ function renderNode(node, inlineChildren = false) {
     .join(useInline ? ' ' : '\n');
 
   if (template) {
-    // Inline blocks (label, button) keep their text on one line, including
-    // the text that follows a void input inside a label.
     const content = useInline ? childHtml.replace(/\n/g, ' ') : childHtml;
     return template
       .replace(/\{\{content\}\}/g, content)
@@ -325,7 +339,6 @@ function renderNode(node, inlineChildren = false) {
       .replace(/\s+for=""/g, '');
   }
 
-  // No component: transparent wrapper (page-main) or generic fallback.
   if (node.type === 'page-main') return childHtml;
 
   const idAttr = node.id ? ` id="${node.id}"` : '';
@@ -347,17 +360,6 @@ function renderRegion(children, existing) {
   const counters = new Map();
   const parts = [];
 
-  let callouts = [];
-  const flushCallouts = () => {
-    if (!callouts.length) return;
-    const inner = callouts.map((c) => c.html).join('\n');
-    const key = 'terms';
-    const prev = existing.get(key);
-    const html = mergeBlockHtml(prev, `<div id="terms" tabindex="0" class="agreement">\n${inner}\n</div>`);
-    parts.push(`<!-- block:start ${key} -->\n${html}\n<!-- block:end -->`);
-    callouts = [];
-  };
-
   const emit = (node) => {
     const key = blockKey(node, counters);
     const html = renderNode(node);
@@ -368,14 +370,8 @@ function renderRegion(children, existing) {
 
   for (const child of children) {
     if (child.type === 'markdown' && child.text.trim() === '') continue;
-    if (child.type === 'callout') {
-      callouts.push({ ...child, html: emit(child) });
-    } else {
-      flushCallouts();
-      parts.push(emit(child));
-    }
+    parts.push(emit(child));
   }
-  flushCallouts();
   return parts.join('\n');
 }
 
@@ -388,7 +384,7 @@ function readExistingBlocks(page) {
 }
 
 /* ------------------------------------------------------------------ */
-/* Assemble                                                           */
+/* Shell + page assembly                                              */
 /* ------------------------------------------------------------------ */
 
 function replaceRegion(page, name, body) {
@@ -396,9 +392,72 @@ function replaceRegion(page, name, body) {
   const s = page.indexOf(start);
   const e = page.indexOf(end);
   if (s === -1 || e === -1 || e < s) {
-    throw new Error(`Could not find ${start} / ${end} in ${TARGET}`);
+    throw new Error(`Could not find ${start} / ${end} in page`);
   }
   return page.slice(0, s + start.length) + '\n' + body + '\n' + page.slice(e);
+}
+
+function replaceMeta(page, meta, slug, zone) {
+  const start = '<!-- META:START -->';
+  const end = '<!-- META:END -->';
+  const s = page.indexOf(start);
+  const e = page.indexOf(end);
+  if (s === -1 || e === -1 || e < s) {
+    throw new Error(`Could not find ${start} / ${end} in shell`);
+  }
+  const css = (Array.isArray(meta.css) ? meta.css : []).map((c) => `<link rel="stylesheet" href="css/${c}">`).join('\n');
+  const js = (Array.isArray(meta.js) ? meta.js : []).map((j) => `<script src="js/${j}" defer></script>`).join('\n');
+  const block = [
+    `<title>${escapeHtml(meta.title || 'Untitled')} ~ The Institute for Iridescence</title>`,
+    `<meta name="description" content="${escapeHtml(meta.description || '')}">`,
+    `<meta name="author" content="${escapeHtml(meta.author || '')}">`,
+    `<meta name="keywords" content="${escapeHtml(Array.isArray(meta.tags) ? meta.tags.join(', ') : (meta.tags || ''))}">`,
+    css,
+    js,
+  ].filter(Boolean).join('\n');
+  let out = page.slice(0, s + start.length) + '\n' + block + '\n' + page.slice(e);
+  out = out.replace(/\{\{zone\}\}/g, escapeHtml(zone || 'portal'));
+  out = out.replace(/\{\{page\}\}/g, escapeHtml(slug || ''));
+  return out;
+}
+
+function renderPage(markdown, shell, existing) {
+  const tree = parseTree(markdown);
+  const isHeader = (c) => c.type === 'site-header' || c.type === 'header';
+  const isFooter = (c) => c.type === 'site-footer' || c.type === 'footer';
+  const headerNodes = tree.children.filter(isHeader);
+  const footerNodes = tree.children.filter(isFooter);
+  const mainNodes = tree.children.filter((c) => !isHeader(c) && !isFooter(c));
+
+  let out = shell;
+  out = replaceRegion(out, 'header', renderRegion(headerNodes, existing));
+  out = replaceRegion(out, 'main', renderRegion(mainNodes, existing));
+  out = replaceRegion(out, 'footer', renderRegion(footerNodes, existing));
+  return out;
+}
+
+/* ------------------------------------------------------------------ */
+/* Build                                                              */
+/* ------------------------------------------------------------------ */
+
+function listPages(dir) {
+  const out = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) out.push(...listPages(full));
+    else if (entry.isFile() && entry.name.endsWith('.md')) out.push(full);
+  }
+  return out;
+}
+
+function outputPath(meta, source) {
+  // Fall back to the folder under pages/ (e.g. pages/portal -> portal).
+  const rel = path.relative(PAGES_DIR, source).split(path.sep);
+  const zone = meta.zone || (rel.length > 1 ? rel[0] : 'portal');
+  const slug = meta['site-path'] || path.basename(source, '.md').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  // An index page writes to the zone's index.html; other pages use their slug.
+  const name = slug === 'index' ? 'index.html' : `${slug}.html`;
+  return { file: path.join(SITE, `www-${zone}`, name), zone, slug };
 }
 
 function syncPlugin(blocksJson) {
@@ -415,42 +474,42 @@ function syncPlugin(blocksJson) {
   }
 }
 
+function buildPage(source, shell, blocksJson) {
+  const raw = fs.readFileSync(source, 'utf8');
+  if (!raw.trim()) return; // empty placeholder page
+  const { meta, body } = parseFrontmatter(raw);
+  const { file: target, zone, slug } = outputPath(meta, source);
+  const existingPage = fs.existsSync(target) ? fs.readFileSync(target, 'utf8') : '';
+  const existing = readExistingBlocks(existingPage);
+
+  let page = replaceMeta(shell, meta, slug, zone);
+  page = renderPage(body, page, existing);
+
+  fs.mkdirSync(path.dirname(target), { recursive: true });
+  if (page !== existingPage) {
+    fs.writeFileSync(target, page, 'utf8');
+    console.log(`Built ${path.relative(ROOT, target)}`);
+  } else {
+    console.log(`No changes: ${path.relative(ROOT, target)}`);
+  }
+}
+
 function build() {
   const blocksJson = loadBlocks();
-  const markdown = fs.readFileSync(SOURCE, 'utf8');
-  const tree = parseTree(markdown);
-
-  const page = fs.readFileSync(TARGET, 'utf8');
-  const existing = readExistingBlocks(page);
-
-  const headerNodes = tree.children.filter((c) => c.type === 'site-header');
-  const footerNodes = tree.children.filter((c) => c.type === 'site-footer');
-  const mainNodes = tree.children.filter((c) => c.type !== 'site-header' && c.type !== 'site-footer');
-
-  const header = renderRegion(headerNodes, existing);
-  const main = renderRegion(mainNodes, existing);
-  const footer = renderRegion(footerNodes, existing);
-
-  let next = page;
-  next = replaceRegion(next, 'header', header);
-  next = replaceRegion(next, 'main', main);
-  next = replaceRegion(next, 'footer', footer);
-
-  if (next !== page) {
-    fs.writeFileSync(TARGET, next, 'utf8');
-    console.log(`Built ${path.relative(ROOT, TARGET)}`);
-  } else {
-    console.log('No changes.');
+  const shell = fs.readFileSync(SHELL, 'utf8');
+  const pages = listPages(PAGES_DIR);
+  for (const source of pages) {
+    try { buildPage(source, shell, blocksJson); }
+    catch (err) { console.error(`${path.relative(ROOT, source)}: ${err.message}`); }
   }
-
   syncPlugin(blocksJson);
 }
 
 build();
 
 if (process.argv.includes('--watch')) {
-  console.log(`Watching ${path.relative(ROOT, SOURCE)} ...`);
-  fs.watch(SOURCE, { persistent: true }, () => {
+  console.log(`Watching ${path.relative(ROOT, PAGES_DIR)} ...`);
+  fs.watch(PAGES_DIR, { recursive: true, persistent: true }, () => {
     try { build(); } catch (err) { console.error(err.message); }
   });
 }
