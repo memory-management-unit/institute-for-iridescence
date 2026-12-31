@@ -253,6 +253,22 @@ function renderMarkdown(markdown, ctx) {
       continue;
     }
 
+    // fenced code block: ``` ... ``` -> <pre><code>...</code></pre>
+    const fence = line.match(/^\s*```(\S*)\s*$/);
+    if (fence) {
+      const lang = fence[1];
+      const code = [];
+      i++;
+      while (i < lines.length && !/^\s*```\s*$/.test(lines[i])) {
+        code.push(lines[i]);
+        i++;
+      }
+      if (i < lines.length) i++; // skip closing fence
+      const cls = lang ? ` class="language-${escapeHtml(lang)}"` : '';
+      html.push(`<pre><code${cls}>${escapeHtml(code.join('\n'))}</code></pre>`);
+      continue;
+    }
+
     const heading = line.match(/^(#{1,6})\s+(.*)$/);
     if (heading) {
       const level = heading[1].length;
@@ -288,6 +304,7 @@ function renderMarkdown(markdown, ctx) {
       !/^(#{1,6})\s+/.test(lines[i]) &&
       !/^\s*[-*]\s+/.test(lines[i]) &&
       !/^\s*\d+\.\s+/.test(lines[i]) &&
+      !/^\s*```/.test(lines[i]) &&
       !lines[i].trim().startsWith('<!--')
     ) {
       para.push(lines[i]);
@@ -381,8 +398,15 @@ function fillSlots(page, slots) {
       const lineStart = page.lastIndexOf('\n', m.index) + 1;
       const baseIndent = page.slice(lineStart, m.index).match(/^[ \t]*/)[0];
       const innerIndent = baseIndent + '\t';
-      const body = slots.get(name);
-      if (body.trim()) {
+      let body = slots.get(name);
+      if (tag.toLowerCase() === 'pre') {
+        // A <pre> slot is already the preformatted element: unwrap any
+        // <pre><code> wrapper and insert the raw text without re-indenting
+        // (whitespace is significant inside <pre>).
+        body = body.replace(/^<pre><code[^>]*>([\s\S]*)<\/code><\/pre>$/, '$1');
+        body = body.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+        out += body;
+      } else if (body.trim()) {
         out += '\n' + indentFragment(body, innerIndent) + '\n' + baseIndent;
       }
     } else {
