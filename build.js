@@ -448,7 +448,8 @@ function buildPage(note, registry, outRoot) {
   const target = path.join(outRoot, info.output);
 
   if (!fs.existsSync(target)) {
-    console.warn(`Skipping ${path.relative(ROOT, source)}: no page at ${path.relative(ROOT, target)}`);
+    console.error(`Error: ${path.relative(ROOT, source)} has no matching HTML page at ${path.relative(ROOT, target)}`);
+    process.exitCode = 1;
     return;
   }
   if (!isPublished(meta)) {
@@ -519,7 +520,8 @@ function build() {
 
   const selected = notes.filter((note) => matchesPageFilter(note, PAGE_FILTER));
   if (PAGE_FILTER && !selected.length) {
-    console.error(`No page matched "${PAGE_FILTER}".`);
+    console.error(`Error: no page matched "${PAGE_FILTER}".`);
+    process.exitCode = 1;
     return;
   }
 
