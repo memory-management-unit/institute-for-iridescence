@@ -424,6 +424,7 @@ function replaceMeta(page, meta, slug, zone) {
   let out = page.slice(0, s + start.length) + '\n' + block + '\n' + page.slice(e);
   out = out.replace(/\{\{zone\}\}/g, escapeHtml(zone || 'portal'));
   out = out.replace(/\{\{page\}\}/g, escapeHtml(slug || ''));
+  out = out.replace(/\{\{theme\}\}/g, escapeHtml(meta.theme || 'clinical'));
   return out;
 }
 

@@ -1,18 +1,21 @@
+<!-- For a new page: copy this file into templates/<zone>/<name>.html, add your real markup, put data-slot="…" on the elements whose copy you want managed, and write matching ::: name blocks in the corresponding markdown copy note. -->
 <!doctype html>
-<html lang="en" data-theme="clinical">
+<html lang="en" data-theme="{{theme}}">
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 
 	<!-- META:START -->
 	<!-- META:END -->
+
+	<!-- CSS -->
+
+	<!-- JS -->
+
 </head>
-<body class="{{zone}}" data-page="{{page}}">
-	<!-- For a new page: copy this file, add your real markup, put data-slot="…" on the elements whose copy you want managed, and write matching ::: name blocks in the corresponding markdown copy note. -->
+<body class="zone-{{zone}}" data-page="{{page}}">
 
 	<header>
-		<!-- HEADER:START -->
-		<!-- HEADER:END -->
 	</header>
 
 	<main>
@@ -25,8 +28,6 @@
 	</main>
 
 	<footer>
-		<!-- FOOTER:START -->
-		<!-- FOOTER:END -->
 	</footer>
 
 </body>
