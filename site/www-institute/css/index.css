@@ -4,6 +4,12 @@ body {
 	margin: 0;
 }
 
+html, body {
+	height: 100%;
+	margin: 0;
+	overflow: hidden;            /* no scrollbars */
+}
+
 * { box-sizing: border-box; }
  
  
@@ -78,7 +84,7 @@ body {
 		AngleWobble 5s ease-in-out infinite alternate;
 } */
 
-@keyframes InfiniteScroll {
+/* @keyframes InfiniteScroll {
 	from { background-position: 0% 0%; }
 	to   { background-position: 100% 100%; }
 }
@@ -91,23 +97,17 @@ body {
 @keyframes AngleWobble {
 	from { --angle: -5deg; }
 	to   { --angle: 5deg; }
-}
+} */
 
 
 .lcd-page > * {
 	color: inherit;
 }
  
-.lcd-page .glowing-button {
+.glowing-button {
 	margin-top: auto;            /* pushes the button to the bottom */
 	margin-bottom: 10px;
 	flex-shrink: 0;
-}
-
-.axes {
-	width: fit-content;
-	background-color: transparent;
-	border: none;
 }
 
 .slideshow {
@@ -119,7 +119,10 @@ body {
 	animation: fadeIn 10s ease-in both;
 }
 
-.slideshow .slide {
+.slide {
+	width: fit-content;
+	background-color: transparent;
+	border: none;
 	grid-area: 1 / 1;        /* stacks the slides for the crossfade */
 	justify-self: left;
 	max-width: 100%;
@@ -132,9 +135,13 @@ body {
 	opacity: 0;
 	visibility: hidden;
 	transition: opacity 5s, visibility 10s;
+	overflow: hidden;
+	font-size: min(27px, calc((100vw - 90px) / 28));
+	padding: 0;
+	margin: 0;
 }
 
-.slideshow .slide.active {
+.slide.active {
 	opacity: 1;
 	visibility: visible;
 }
@@ -144,23 +151,7 @@ body {
 	to   { opacity: 1; }
 }
 
-.slideshow .slide {
-	overflow: hidden;
-	font-size: min(27px, calc((100vw - 90px) / 28));
-}
 
-pre {
-	padding: 0;
-	margin: 0;
-}
-
-/* Paste at the END of your stylesheet so these override the earlier rules */
-
-html, body {
-	height: 100%;
-	margin: 0;
-	overflow: hidden;            /* no scrollbars */
-}
 
 .lcd-page {
 	position: fixed;             /* fills the window, whatever wraps it */
