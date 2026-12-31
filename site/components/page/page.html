@@ -5,15 +5,10 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 
 	<!-- META:START -->
-	<title>{{title}} ~ The Institute for Iridescence</title>
-	<meta name="description" content="{{description}}">
-	<meta name="author" content="{{author}}">
-	<meta name="keywords" content="{{keywords}}">
-	{{css}}
-	{{js}}
 	<!-- META:END -->
 </head>
-<body class="zone-{{zone}}" data-page="{{page}}">
+<body class="{{zone}}" data-page="{{page}}">
+	<!-- For a new page: copy this file, add your real markup, put data-slot="…" on the elements whose copy you want managed, and write matching ::: name blocks in the corresponding markdown copy note. -->
 
 	<header>
 		<!-- HEADER:START -->
@@ -21,8 +16,12 @@
 	</header>
 
 	<main>
-		<!-- BUILD:START -->
-		<!-- BUILD:END -->
+		<h1>Page title</h1>
+		<p>Subtitle or intro copy.</p>
+
+		<section data-slot="slot-name">
+			<!-- copy for ::: slot-name goes here (filled by build.js) -->
+		</section>
 	</main>
 
 	<footer>
