@@ -19,9 +19,11 @@
  * are resolved through the page registry (title, aliases, site-path).
  *
  * Two outputs:
- *   node build.js            deploy build -> site/      (clean URLs, absolute cross-zone links)
- *   node build.js --dev      dev build    -> site-dev/  (relative .html links for local preview)
- *   node build.js --watch    rebuild when a page changes
+ *   node build.js                    deploy build -> site/      (clean URLs, absolute cross-zone links)
+ *   node build.js --dev              dev build    -> site-dev/  (relative .html links for local preview)
+ *   node build.js --watch            rebuild when a page changes
+ *   node build.js --page <name>      build just one page (title, site-path/slug, or note path)
+ *   node build.js --dev --page <name>  same, into site-dev/
  *
  * The page registry is written to page-registry.json at the project root.
  *
@@ -48,6 +50,15 @@ const ZONES = {
 const args = process.argv.slice(2);
 const DEV = args.includes('--dev');
 const WATCH = args.includes('--watch');
+
+// --page <name> builds just one page (title, site-path/slug, or note path).
+// Accepts both "--page name" and "--page=name".
+let PAGE_FILTER = null;
+for (let i = 0; i < args.length; i++) {
+  const a = args[i];
+  if (a === '--page' && args[i + 1] && !args[i + 1].startsWith('--')) { PAGE_FILTER = args[i + 1]; break; }
+  if (a.startsWith('--page=')) { PAGE_FILTER = a.slice('--page='.length); break; }
+}
 
 /* ------------------------------------------------------------------ */
 /* Frontmatter                                                        */
@@ -475,6 +486,23 @@ function buildPage(note, registry, outRoot) {
   }
 }
 
+function matchesPageFilter(note, filter) {
+  if (!filter) return true;
+  const { source, meta } = note;
+  const info = pageInfo(source, meta);
+  const needle = filter.trim().toLowerCase();
+  const rel = path.relative(ROOT, source).split(path.sep).join('/');
+  const candidates = [
+    info.title,
+    info.slug,
+    info.sitePath,
+    rel,
+    rel.replace(/\.md$/, ''),
+    path.basename(source, '.md'),
+  ].filter(Boolean).map((s) => String(s).toLowerCase());
+  return candidates.some((c) => c === needle || c.includes(needle));
+}
+
 function build() {
   const notes = readNotes();
   const registry = buildRegistry(notes);
@@ -489,7 +517,13 @@ function build() {
   const outRoot = DEV ? SITE_DEV : SITE;
   if (DEV) copySiteToDev();
 
-  for (const note of notes) {
+  const selected = notes.filter((note) => matchesPageFilter(note, PAGE_FILTER));
+  if (PAGE_FILTER && !selected.length) {
+    console.error(`No page matched "${PAGE_FILTER}".`);
+    return;
+  }
+
+  for (const note of selected) {
     try { buildPage(note, registry, outRoot); }
     catch (err) { console.error(`${path.relative(ROOT, note.source)}: ${err.message}`); }
   }
