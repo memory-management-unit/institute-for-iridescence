@@ -1,4 +1,5 @@
 {
+  "description":"Each block is a type defined by a markdown template format, corresponding to an html code component for how it gets built out. The build.js script references this to grab the correct formatting, and the entanglement blocks obsidian plugin references this for autocomplete. Blocks are basic without custom classes unless specified, otherwise custom classes or IDs can always be added to the block for additional styling. On generation, all code must be inserted inside <main>,unless type starts with <site>. I must be able to add html outside of main without it getting deleted on build. ",
   "blocks": [
     {
       "type": "site-header",
@@ -13,16 +14,16 @@
       "component": "site-footer.html"
     },
     {
-      "type": "page-header",
-      "description": "Page header, <header> block, no custom class unless specified",
-      "template": "::: page-header \n \n:::",
-      "component": "page-header.html"
-    },
-    {
       "type": "page-main",
       "description": "Main page section, <main> block, no custom class unless specified",
       "template": "--- \n \n \n---",
       "component": none
+    },
+    {
+      "type": "page-header",
+      "description": "Page header, <header> block, no custom class unless specified",
+      "template": "::: page-header \n \n:::",
+      "component": "page-header.html"
     },
     {
       "type": "defintion",
@@ -31,10 +32,10 @@
       "component": "definition.html"
     },
     {
-      "type": "site-nav",
+      "type": "nav",
       "description": "Site navigation, <nav> block, no custom class unless specified",
       "template": "::: page-main \n \n:::",
-      "component": "site-nav.html"
+      "component": "nav.html"
     },
     {
       "type": "marquee",
@@ -57,24 +58,26 @@
     {
       "type": "page-sidebar",
       "description": "Page sidebar that automatically gathers all the H2 headings, <aside> block,  no class unless specified",
-      "template": "::: page-main \n \n:::"
+      "template": "::: page-main \n \n:::",
       "component": "sidebar.html"
     },
     {
       "type": "blockquote",
       "description": "Blockquote styled as a terminal window, <blockquote> block, no class unless specified",
-      "template": "::: page-main \n \n:::"
+      "template": "::: page-main \n \n:::",
       "component": "blockquote.html"
     },
     {
-      "type": "pop-up",
+      "type": "popup",
       "description": "Popup, <marquee> block",
-      "template": "::: page-main \n \n:::"
+      "template": "::: popup \n \n:::",
+      "component": "popup.html"
     },
     {
       "type": "callout",
       "description": "Graph paper styled callout, <section> block, <callout> class",
-      "template": "::: callout \n \n:::"
+      "template": "::: callout \n \n:::",
+      "component": "callout.html"
     },
     {
       "type": "form",
