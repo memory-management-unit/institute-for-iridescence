@@ -493,21 +493,29 @@ function buildPage(note, registry) {
   }
 }
 
+// Match a note by its frontmatter identity (title, site-path/slug, aliases,
+// zone/slug) or by its exact note path (for "build current page"). The markdown
+// file name is never used as an identity, except when passed as the full path.
 function matchesPageFilter(note, filter) {
   if (!filter) return true;
   const { source, meta } = note;
   const info = pageInfo(source, meta);
-  const needle = filter.trim().toLowerCase();
-  const rel = path.relative(ROOT, source).split(path.sep).join('/');
-  const candidates = [
+  const needle = filter.trim().toLowerCase().replace(/\\/g, '/');
+  const rel = path.relative(ROOT, source).split(path.sep).join('/').toLowerCase();
+  const aliases = Array.isArray(meta.aliases) ? meta.aliases : meta.aliases ? [meta.aliases] : [];
+  const exact = [
     info.title,
     info.slug,
     info.sitePath,
+    `${info.zone}/${info.slug}`,
+    `${info.zone}/${info.sitePath}`,
+    ...aliases,
     rel,
     rel.replace(/\.md$/, ''),
-    path.basename(source, '.md'),
   ].filter(Boolean).map((s) => String(s).toLowerCase());
-  return candidates.some((c) => c === needle || c.includes(needle));
+  if (exact.includes(needle)) return true;
+  // Also allow a partial match on the page title (not on the file name).
+  return Boolean(info.title) && info.title.toLowerCase().includes(needle);
 }
 
 function build() {

@@ -13,11 +13,11 @@
     {
       "title": "Welcome ~ axes of interference",
       "aliases": [],
-      "sitePath": "new-page",
-      "slug": "new-page",
+      "sitePath": "index",
+      "slug": "index",
       "zone": "institute",
-      "output": "www-institute/new-page.html",
-      "url": "https://iridescence.institute/new-page",
+      "output": "www-institute/index.html",
+      "url": "https://iridescence.institute/",
       "publish": true,
       "source": "pages/institute/Index ~ Landing Page ~ axes of interference.md"
     },

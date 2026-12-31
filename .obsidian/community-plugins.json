@@ -14,8 +14,8 @@
   "attachment-management",
   "note-database",
   "vscode-editor",
-  "obsidian-shellcommands",
   "terminal",
   "last-tended",
-  "entanglement-blocks"
+  "entanglement-blocks",
+  "obsidian-shellcommands"
 ]
