@@ -2,7 +2,7 @@
 
 ##### Do you accept the following terms and conditions?
 
-: : : callout <!-- id="preamble" --> 
+::: callout <!-- id="preamble" --> 
 ## The Entanglement Agreement
 
 This Agreement (the "Entanglement") is entered into by and between the Institute for Iridescence (the "Institute") and any User (the "Gardener") of the Research Portal (the "Garden").
@@ -12,10 +12,10 @@ Whereas the Institute is the steward of the Garden and desires to share access o
 Whereas a Gardener's desire to steward the Garden is subject to the terms and conditions of agreed Entanglement;
 
 Now, therefore, in consideration of the mutual conditions set forth herein, and for other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the Companions agree as follows:
-: : :
+:::
 
 
-: : : callout <!-- id="definitions" --> 
+::: callout <!-- id="definitions" --> 
 ## Definitions
 
 For purposes of this Agreement:
@@ -37,9 +37,9 @@ For purposes of this Agreement:
 - **"Entangled Entities"** means any entity of the garden that is subject to an entangled agreement. Qualifying entangled agreements include, but are not limited to entanglements that substantially conform to the “Entangled Definition” as prescribed by the Entanglement Initiative or otherwise may require third-party disclosure or entanglement if any source of such entangled components is used or compiled.
 - **"Term"** has the meaning set forth in the Term section.
 
-: : :
+:::
 
-: : : callout <!-- id="grants" -->
+::: callout <!-- id="grants" -->
 
 ## Entangled Access
 
@@ -49,9 +49,9 @@ Subject to the terms and conditions of this Entanglement and the Companions' com
 2. **Replicants:** Gardeners are permitted to replicate the Garden exclusively for testing, disaster recovery, or archival purposes. Any replication of the Garden made by a Gardener, for any authorized or unauthorized purposes is subject to the terms and conditions of this agreed Entanglement, and must include all Entangled Property Rights notices contained in the original Garden and Research Materials.
 3. **The Entanglement Agreement:** A Gardener's collaboration with Entangled Entities will be governed by, and subject to, the terms and conditions of this entanglement agreement. The Institute will provide the Gardener with the permissions, terms, restrictions, and disclaimers of the nature of entanglement upon use.
 
-: : :
+:::
 
-: : : callout <!-- id="permissions" -->
+::: callout <!-- id="permissions" -->
 ## Permissions
 
 Are hereby granted:
@@ -79,9 +79,9 @@ mutual + harmonious\
 entanglement\
 between human + non-human entities.
 
-: : :
+:::
 
-: : : callout <!-- id="terms" -->
+::: callout <!-- id="terms" -->
 ## Terms of Entanglement
 
 In all circumstances, the Gardener agrees to:
@@ -94,9 +94,9 @@ In all circumstances, the Gardener agrees to:
 6. Give agency to non-human Companions to alter the Garden if its conditions pose harm to their flourishing.
 7. Listen to their Companions and adapt the Garden to their needs when necessary.
 8. Engage with the Garden in good faith, remaining open to uncertainty and accepting of the shifting + unstable nature of knowledge.
-: : :
+:::
 
-: : : callout <!-- id="restrictions" -->
+::: callout <!-- id="restrictions" -->
 
 ## Restrictions
 
@@ -106,9 +106,9 @@ In all circumstances, the Garden...
 2. Must include non-human Companions to be considered lawfully entangled. Gardens without Companions are considered null.
 3. Is a space for the circulation of knowledge. Its contents should not be misrepresented by sole ownership or proprietorship.
 4. Should not be abandoned or discarded, but may be transferred to new Gardeners should a Gardener's ability to care for the Garden be compromised.
-: : :
+:::
 
-: : : callout <!-- id="disclaimer" -->
+::: callout <!-- id="disclaimer" -->
 
 ## Disclaimer of Liability
 
@@ -120,15 +120,15 @@ The Garden is shared "as is", without warranty. Its contents are speculative and
 The Garden is an ongoing experiment in the cultivation knowledge. The Institute makes no guarantee regarding the accuracy, completeness, or applicability of any information contained within the Garden. Any interpretation, application, or appropriation of its contents is undertaken at the Gardener's own risk without liability to the Institute. The Institute reserves the right to question, revise, or retract their contributions. Any changes to the Garden will render the altered Garden defunct. All defunct appropriations are subject to communal review by Companions.
 
 The Institute engages in good faith with these agreements and requires all others to do the same.
-: : :
+:::
 
-: : : form <!-- action="dashboard.html" --> 
-	: : : label <!-- id="accept" --> 
-		: : : input <!-- id="accept" --> 
+::: form <!-- action="dashboard.html" --> 
+	::: label <!-- id="accept" --> 
+		::: input <!-- id="accept" --> 
 		I accept
-		: : :
-	: : :
-	: : : button <!-- id="continue" -->
+		:::
+	:::
+	::: button <!-- id="continue" -->
 	Continue
-	: : :
-: : :
+	:::
+:::

@@ -1,29 +1,89 @@
 {
   "blocks": [
     {
+      "type": "header",
+      "description": "Page header",
+      "template": "::: header\n{{CURSOR}}\n:::"
+    },
+    {
+      "type": "main",
+      "description": "Main content region",
+      "template": "::: main\n{{CURSOR}}\n:::"
+    },
+    {
+      "type": "footer",
+      "description": "Page footer",
+      "template": "::: footer\n{{CURSOR}}\n:::"
+    },
+    {
+      "type": "directory tree",
+      "description": "Directory tree listing",
+      "template": "::: directory tree\n{{CURSOR}}\n:::"
+    },
+    {
+      "type": "definition",
+      "description": "Definition entry",
+      "template": "::: definition\n**Term:** {{CURSOR}}\n:::"
+    },
+    {
+      "type": "nav",
+      "description": "Navigation links",
+      "template": "::: nav\n{{CURSOR}}\n:::"
+    },
+    {
+      "type": "marquee",
+      "description": "Scrolling marquee text",
+      "template": "::: marquee\n{{CURSOR}}\n:::"
+    },
+    {
+      "type": "img",
+      "description": "Image with optional caption",
+      "template": "::: img\n![alt]({{CURSOR}})\n:::"
+    },
+    {
+      "type": "section",
+      "description": "Content section",
+      "template": "::: section\n{{CURSOR}}\n:::"
+    },
+    {
+      "type": "aside",
+      "description": "Side note",
+      "template": "::: aside\n{{CURSOR}}\n:::"
+    },
+    {
+      "type": "blockquote",
+      "description": "Quoted passage",
+      "template": "::: blockquote\n{{CURSOR}}\n:::"
+    },
+    {
+      "type": "popup",
+      "description": "Popup panel",
+      "template": "::: popup\n{{CURSOR}}\n:::"
+    },
+    {
+      "type": "terminal",
+      "description": "Terminal / code output",
+      "template": "::: terminal\n{{CURSOR}}\n:::"
+    },
+    {
       "type": "callout",
       "description": "Callout section",
-      "template": ": : : callout <!-- id=\"section\" -->\n## Section\n\n{{CURSOR}}\n: : :"
-    },
-    {
-      "type": "form",
-      "description": "Form with accept checkbox and continue button",
-      "template": ": : : form <!-- action=\"dashboard.html\" -->\n\t: : : label <!-- id=\"accept\" -->\n\t\t: : : input <!-- id=\"accept\" -->\n\t\tI accept\n\t\t: : :\n\t: : :\n\t: : : button <!-- id=\"continue\" -->\n\tContinue\n\t: : :\n: : :"
-    },
-    {
-      "type": "label",
-      "description": "Label wrapping an input",
-      "template": ": : : label <!-- id=\"accept\" -->\n\t{{CURSOR}}\n: : :"
-    },
-    {
-      "type": "input",
-      "description": "Checkbox input (void element)",
-      "template": ": : : input <!-- id=\"accept\" -->\n{{CURSOR}}\n: : :"
+      "template": "::: callout <!-- id=\"section\" -->\n## Section\n\n{{CURSOR}}\n:::"
     },
     {
       "type": "button",
       "description": "Submit button",
-      "template": ": : : button <!-- id=\"continue\" -->\nContinue\n: : :"
+      "template": "::: button <!-- id=\"continue\" -->\nContinue\n:::"
+    },
+    {
+      "type": "form",
+      "description": "Form with accept checkbox and continue button",
+      "template": "::: form <!-- action=\"dashboard.html\" -->\n\t::: label <!-- id=\"accept\" -->\n\t\t::: input <!-- id=\"accept\" -->\n\t\tI accept\n\t\t:::\n\t:::\n\t::: button <!-- id=\"continue\" -->\n\tContinue\n\t:::\n:::"
+    },
+    {
+      "type": "input",
+      "description": "Checkbox input (void element)",
+      "template": "::: input <!-- id=\"accept\" -->\n{{CURSOR}}\n:::"
     }
   ]
 }

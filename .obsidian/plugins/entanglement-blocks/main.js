@@ -15,41 +15,41 @@ const DEFAULT_BLOCKS = [
   {
     type: 'callout',
     description: 'Callout section (renders as <section class="… callout sleek-border">)',
-    template: ': : : callout <!-- id="section" -->\n## Section\n\n{{CURSOR}}\n: : :',
+    template: '::: callout <!-- id="section" -->\n## Section\n\n{{CURSOR}}\n:::',
   },
   {
     type: 'form',
     description: 'Form with accept checkbox and continue button',
     template:
-      ': : : form <!-- action="dashboard.html" -->\n' +
-      '\t: : : label <!-- id="accept" -->\n' +
-      '\t\t: : : input <!-- id="accept" -->\n' +
+      '::: form <!-- action="dashboard.html" -->\n' +
+      '\t::: label <!-- id="accept" -->\n' +
+      '\t\t::: input <!-- id="accept" -->\n' +
       '\t\tI accept\n' +
-      '\t\t: : :\n' +
-      '\t: : :\n' +
-      '\t: : : button <!-- id="continue" -->\n' +
+      '\t\t:::\n' +
+      '\t:::\n' +
+      '\t::: button <!-- id="continue" -->\n' +
       '\tContinue\n' +
-      '\t: : :\n' +
-      ': : :',
+      '\t:::\n' +
+      ':::',
   },
   {
     type: 'label',
     description: 'Label wrapping an input',
-    template: ': : : label <!-- id="accept" -->\n\t{{CURSOR}}\n: : :',
+    template: '::: label <!-- id="accept" -->\n\t{{CURSOR}}\n:::',
   },
   {
     type: 'input',
     description: 'Checkbox input (void element)',
-    template: ': : : input <!-- id="accept" -->\n{{CURSOR}}\n: : :',
+    template: '::: input <!-- id="accept" -->\n{{CURSOR}}\n:::',
   },
   {
     type: 'button',
     description: 'Submit button',
-    template: ': : : button <!-- id="continue" -->\nContinue\n: : :',
+    template: '::: button <!-- id="continue" -->\nContinue\n:::',
   },
 ];
 
-const TRIGGER = /^(\s*)(?::\s*){3}\s*([a-zA-Z-]*)$/;
+const TRIGGER = /^(\s*):::\s*([a-zA-Z-]*)$/;
 
 class BlockSuggest extends EditorSuggest {
   constructor(plugin) {

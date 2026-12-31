@@ -117,27 +117,30 @@ function parseBlocks(markdown) {
 }
 
 /* ------------------------------------------------------------------ */
-/* : : : blocks                                                       */
+/* ::: blocks                                                         */
 /* ------------------------------------------------------------------ */
 
-const MARKER = /^\s*(?::\s*){3}(.*)$/;
-const ID = /<!--\s*id="([^"]+)"\s*-->/;
-const ACTION = /<!--\s*action="([^"]+)"\s*-->/;
+const MARKER = /^\s*:::(.*)$/;
+const ATTR = /<!--\s*([a-zA-Z][\w-]*)="([^"]*)"\s*-->/g;
 
 function parseMarker(line) {
   const m = line.match(MARKER);
   if (!m) return null;
   const rest = m[1].trim();
   if (rest === '') return { close: true };
-  const typeMatch = rest.match(/^([a-zA-Z][\w-]*)/);
-  const type = typeMatch ? typeMatch[1].toLowerCase() : '';
-  const idMatch = rest.match(ID);
-  const actionMatch = rest.match(ACTION);
+  const attrs = {};
+  let a;
+  while ((a = ATTR.exec(rest)) !== null) attrs[a[1]] = a[2];
+  ATTR.lastIndex = 0;
+  const typeText = rest.replace(ATTR, '').trim().toLowerCase().replace(/\s+/g, '-');
+  const typeMatch = typeText.match(/^([a-z][\w-]*)/);
+  const type = typeMatch ? typeMatch[1] : '';
   return {
     close: false,
     type,
-    id: idMatch ? idMatch[1] : null,
-    action: actionMatch ? actionMatch[1] : null,
+    attrs,
+    id: attrs.id || null,
+    action: attrs.action || null,
   };
 }
 
@@ -167,7 +170,7 @@ function parseTree(markdown) {
     }
 
     flushText();
-    const node = { type: marker.type, id: marker.id, action: marker.action, children: [] };
+    const node = { type: marker.type, attrs: marker.attrs, id: marker.id, action: marker.action, children: [] };
     stack[stack.length - 1].children.push(node);
     stack.push(node);
   }
@@ -222,11 +225,16 @@ function renderNode(node, inlineChildren = false) {
     .map((c) => (inlineChildren ? renderInline(c) : renderNode(c)))
     .join('\n');
   const idAttr = node.id ? ` id="${node.id}"` : '';
+  const extraAttrs = Object.entries(node.attrs || {})
+    .filter(([k]) => k !== 'id')
+    .map(([k, v]) => ` ${k}="${v}"`)
+    .join('');
+  const cls = node.attrs && node.attrs.class ? node.attrs.class : node.type;
 
   switch (node.type) {
     case 'callout': {
-      const cls = node.id ? `${node.id} callout sleek-border` : 'callout sleek-border';
-      return `<section class="${cls}"${idAttr}>\n${childHtml}\n</section>`;
+      const calloutCls = node.id ? `${node.id} callout sleek-border` : 'callout sleek-border';
+      return `<section class="${calloutCls}"${idAttr}>\n${childHtml}\n</section>`;
     }
     case 'form': {
       const action = node.action ? ` action="${node.action}"` : '';
@@ -246,7 +254,7 @@ function renderNode(node, inlineChildren = false) {
       return `<button class="glowing-button" type="submit"${idAttr}>${inner}</button>`;
     }
     default: {
-      return `<div class="${node.type}"${idAttr}>\n${childHtml}\n</div>`;
+      return `<div class="block ${cls}"${idAttr}${extraAttrs}>\n${childHtml}\n</div>`;
     }
   }
 }
