@@ -1,57 +1,28 @@
 /* Entanglement Blocks
  *
- * Autocomplete for the ": : :" block markers used by build.js.
- * Typing ": : : " at the start of a line opens a suggestion list of block
- * types. Choosing one inserts its template and puts the cursor where
- * {{CURSOR}} was.
+ * Slot blocks for the portal copy decks.
  *
- * Block types and templates live in data.json so they can be changed
- * without editing this file.
+ * 1. Autocomplete: typing ":::" at the start of a line offers one generic
+ *    block template (": : :\n\n:::" with the cursor on the name line).
+ *    Type the slot name yourself — the build matches it to data-slot="name"
+ *    in the page HTML.
+ *
+ * 2. Folding: every ::: name ... ::: pair can be collapsed from the editor
+ *    gutter like a heading. Nested blocks fold independently.
+ *
+ * 3. Command "Insert slot block" inserts the generic block at the cursor.
  */
 
-const { Plugin, EditorSuggest, SuggestModal, Notice } = require('obsidian');
+const { Plugin, EditorSuggest, Editor, Notice } = require('obsidian');
+const { foldService } = require('@codemirror/language');
 
-const DEFAULT_BLOCKS = [
-  {
-    type: 'callout',
-    description: 'Callout section (renders as <section class="… callout sleek-border">)',
-    template: '::: callout <!-- id="section" -->\n## Section\n\n{{CURSOR}}\n:::',
-  },
-  {
-    type: 'form',
-    description: 'Form with accept checkbox and continue button',
-    template:
-      '::: form <!-- action="dashboard.html" -->\n' +
-      '\t::: label <!-- id="accept" -->\n' +
-      '\t\t::: input <!-- id="accept" -->\n' +
-      '\t\tI accept\n' +
-      '\t\t:::\n' +
-      '\t:::\n' +
-      '\t::: button <!-- id="continue" -->\n' +
-      '\tContinue\n' +
-      '\t:::\n' +
-      ':::',
-  },
-  {
-    type: 'label',
-    description: 'Label wrapping an input',
-    template: '::: label <!-- id="accept" -->\n\t{{CURSOR}}\n:::',
-  },
-  {
-    type: 'input',
-    description: 'Checkbox input (void element)',
-    template: '::: input <!-- id="accept" -->\n{{CURSOR}}\n:::',
-  },
-  {
-    type: 'button',
-    description: 'Submit button',
-    template: '::: button <!-- id="continue" -->\nContinue\n:::',
-  },
-];
+const TRIGGER = /^(\s*):::\s*([a-zA-Z0-9_-]*)$/;
 
-const TRIGGER = /^(\s*):::\s*([a-zA-Z-]*)$/;
+/* ------------------------------------------------------------------ */
+/* Autocomplete: generic block                                         */
+/* ------------------------------------------------------------------ */
 
-class BlockSuggest extends EditorSuggest {
+class SlotSuggest extends EditorSuggest {
   constructor(plugin) {
     super(plugin.app);
     this.plugin = plugin;
@@ -65,98 +36,85 @@ class BlockSuggest extends EditorSuggest {
     return {
       start: { line: cursor.line, ch: 0 },
       end: cursor,
-      query: match[2].toLowerCase(),
+      query: match[2],
       indent: match[1],
     };
   }
 
-  getSuggestions(context) {
-    const q = context.query;
-    return this.plugin.blocks.filter((b) => !q || b.type.toLowerCase().startsWith(q));
+  getSuggestions() {
+    return [{ type: 'block', description: 'Insert a ::: slot block' }];
   }
 
-  renderSuggestion(block, el) {
-    const wrap = el.createDiv({ cls: 'entanglement-block-suggestion' });
-    wrap.createSpan({ cls: 'eb-type', text: block.type });
-    if (block.description) wrap.createSpan({ cls: 'eb-desc', text: block.description });
+  renderSuggestion(item, el) {
+    el.createDiv({ text: '::: slot block' });
+    el.createDiv({ cls: 'eb-desc', text: 'Opens and closes a ::: block; type the slot name on the first line.' });
   }
 
-  selectSuggestion(block) {
+  selectSuggestion() {
     const ctx = this.context;
     if (!ctx) return;
     const editor = this.editor;
     const indent = ctx.indent || '';
-    const text = block.template
-      .split('\n')
-      .map((line) => (line ? indent + line : line))
-      .join('\n');
-    const cursorOffset = text.indexOf('{{CURSOR}}');
-    const clean = text.replace('{{CURSOR}}', '');
-
-    editor.replaceRange(clean, ctx.start, ctx.end);
-
-    // Put the cursor where {{CURSOR}} was, or at the end of the inserted text.
-    const pos = cursorOffset === -1 ? clean.length : cursorOffset;
-    const inserted = clean.slice(0, pos).split('\n');
-    const line = ctx.start.line + inserted.length - 1;
-    const ch = inserted[inserted.length - 1].length;
-    editor.setCursor({ line, ch });
+    const text = `${indent}:::\n\n${indent}:::`;
+    editor.replaceRange(text, ctx.start, ctx.end);
+    // Put the cursor on the first line, after the opening :::
+    editor.setCursor({ line: ctx.start.line, ch: indent.length + 3 });
   }
 }
 
-class BlockPickerModal extends SuggestModal {
-  constructor(plugin) {
-    super(plugin.app);
-    this.plugin = plugin;
-    this.setPlaceholder('Pick a block type…');
-  }
+/* ------------------------------------------------------------------ */
+/* Folding: ::: name ... :::                                          */
+/* ------------------------------------------------------------------ */
 
-  getSuggestions(query) {
-    const q = query.toLowerCase();
-    return this.plugin.blocks.filter((b) => !q || b.type.toLowerCase().includes(q));
-  }
+function makeFoldExtension() {
+  return foldService.of((state, lineStart, lineEnd) => {
+    const doc = state.doc;
+    const line = doc.lineAt(lineStart);
+    const text = line.text;
+    const open = text.match(/^\s*:::\s*([A-Za-z0-9_-]+)?\s*$/);
+    if (!open) return null;
+    const openerName = open[1] || '';
 
-  renderSuggestion(block, el) {
-    el.createDiv({ text: block.type });
-    if (block.description) el.createDiv({ cls: 'eb-desc', text: block.description });
-  }
-
-  onChooseSuggestion(block) {
-    const editor = this.plugin.app.workspace.activeEditor?.editor;
-    if (!editor) {
-      new Notice('No active editor');
-      return;
+    // Walk forward, tracking nesting by marker type.
+    let depth = 1;
+    for (let n = line.number + 1; n <= doc.lines; n++) {
+      const t = doc.line(n).text;
+      const m = t.match(/^\s*:::\s*([A-Za-z0-9_-]*)\s*$/);
+      if (!m) continue;
+      if (m[1] === '') {
+        depth--;
+        if (depth === 0) {
+          // Fold from the end of the opener line to the end of the closer.
+          return { from: line.to, to: doc.line(n).to };
+        }
+      } else {
+        depth++;
+      }
     }
-    const cursor = editor.getCursor();
-    const indent = (editor.getLine(cursor.line).match(/^\s*/) || [''])[0];
-    const text = block.template
-      .split('\n')
-      .map((line) => (line ? indent + line : line))
-      .join('\n');
-    const cursorOffset = text.indexOf('{{CURSOR}}');
-    const clean = text.replace('{{CURSOR}}', '');
-    editor.replaceRange(clean, cursor);
-    const pos = cursorOffset === -1 ? clean.length : cursorOffset;
-    const inserted = clean.slice(0, pos).split('\n');
-    editor.setCursor({
-      line: cursor.line + inserted.length - 1,
-      ch: inserted[inserted.length - 1].length,
-    });
-  }
+    return null;
+  });
 }
+
+/* ------------------------------------------------------------------ */
+/* Plugin                                                              */
+/* ------------------------------------------------------------------ */
 
 class EntanglementBlocksPlugin extends Plugin {
   async onload() {
-    const saved = (await this.loadData()) || {};
-    this.blocks = Array.isArray(saved.blocks) && saved.blocks.length ? saved.blocks : DEFAULT_BLOCKS;
+    this.registerEditorSuggest(new SlotSuggest(this));
 
-    this.registerEditorSuggest(new BlockSuggest(this));
+    this.registerEditorExtension([makeFoldExtension()]);
 
     this.addCommand({
-      id: 'insert-block',
-      name: 'Insert block',
-      editorCallback: () => {
-        new BlockPickerModal(this).open();
+      id: 'insert-slot-block',
+      name: 'Insert slot block',
+      editorCallback: (editor) => {
+        const cursor = editor.getCursor();
+        const line = editor.getLine(cursor.line);
+        const indent = (line.match(/^\s*/) || [''])[0];
+        const text = `${indent}:::\n\n${indent}:::`;
+        editor.replaceRange(text, cursor);
+        editor.setCursor({ line: cursor.line, ch: indent.length + 3 });
       },
     });
   }
