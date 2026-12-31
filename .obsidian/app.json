@@ -4,5 +4,6 @@
     "src/css/",
     "src/js/"
   ],
-  "settingsPopoutWindow": false
+  "settingsPopoutWindow": false,
+  "readableLineLength": false
 }

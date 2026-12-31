@@ -9,8 +9,9 @@
     <link rel="stylesheet" href="css/index.css">
     <!-- <link rel="stylesheet" href="css/glass-button.css"> -->
 
-    <script src="js/theme.js" defer></script>
-    <script src="js/institute.js" defer></script>
+    <script src="../../site/www-institute/js/theme.js" defer></script>
+    <script src="../../site/www-institute/js/institute.js" defer></script>
+    <script src="../../site/www-institute/js/slideshow.js" defer></script>
 </head>
 
 <body class="lcd-page">
@@ -49,108 +50,18 @@
 </pre>
 
 <div class="controls">
-     <!-- <button type="button" data-step="-1">&lt;</button> -->
     <button class="glowing-button start" type="button">ENTER</button>
     <span class="counter"></span>
-        
-        <!-- <button type="button" data-step="1">&gt;</button> -->
 </div>
 
 
 
 
 
-<!--
-<ul class="directory-tree" style="text-align: left;background: none">
-    <li>Credits / </li>
-    <ul>
-        <li>Web Design + Creative Coding + Assets / Hailey Guzik</li>
-        <li>Code Snippets / </li>
-            <ul>
-                <li>ASCII / </li>
-                    <ul>
-                        <li><a href="https://asciigenerators.com/ascii-art/flowers/">ASCIIgenerators.com</li>
-                        <li><a href="https://www.asciii.com/art/flower">ASCII.com</a></li>
-                    </ul>
-                <li>HTML / CSS / JS /</li>
-                    <ul>
-                        <li>W3SCHOOLS | <a></a></li>
-                        <li>codepen.io | <a></a></li>
-                        <li>freefrontend | <a></a></li>
-                        <li>csstricks.com | <a></a></li>
-                    </ul>
-            </ul>
-        <li>Sound / </li>
-            <ul>
-                <li>Tuning Fork 432Hz Frequency | <a href="https://www.youtube.com/watch?v=LpI2Tw-W35g">youtube.com </a></li>
-                <li>Computer Sound Effects | <a href="https://www.myinstants.com/en/index/ca/">myinstants.com </a></li>
-            </ul>
-        <li>Open Typeface + Fonts / </li>
-            <ul>
-                <li><a href="https://typographysmith.com/fonts/plantasia-stingray#details">Plantasia Stingray</a></li>
-                <li><a href="https://typotheque.le75.be/">Goozette</a></li>
-                <li><a href="https://www.redaction.us/">Redaction</a></li>
-                <li><a href="https://github.com/weiweihuanghuang/Times-New-Bastard">Times New Bastard</a></li>
-            </ul>
-        <li>Tools + Software / </li>
-            <ul>
-                <li><a href="">Obsidian</a></li>
-                <li><a href="">Cloudflare</a></li>
-                <li><a href="">Github</a></li>
-                <li><a href="">VS Code</a></li>
-                <li><a href="">TouchDesigner</a></li>
-                <li><a href="">Blender</a></li>
-                <li><a href="">Adobe Illustrator</a></li>
-                <li><a href="">Zotero</a></li>
-            </ul>
-        
-    </ul>
-    <li>AI Transparency Statement / </li>
-        <ul>
-            <li><i>Github Copilot was used to implement <br>a JS build script that converts copy in Markdown from inside <br> Obsidian to custom HTML templates for web hosting.</i></li>
-            <li><i>It was also used to debug code.</i></li>
-        </ul>
-</ul> -->
 
 
 
-<script>
 
-document.querySelector('.start').addEventListener('click', () => {
-  window.location.href = 'home.html';
-});
-
-
-document.querySelectorAll('.slideshow').forEach(show => {
-    const slides = show.querySelectorAll('.slide');
-    const counter = show.querySelector('.counter');
-    let current = 0;
-    let timer;
-
-    function go(index) {
-        current = (index + slides.length) % slides.length;  // wraps around
-        slides.forEach((slide, i) => slide.classList.toggle('active', i === current));
-        counter.textContent = `${current + 1} / ${slides.length}`;
-
-        clearTimeout(timer);  // a click restarts the countdown
-        timer = setTimeout(() => go(current + 1), 8000);
-    }
-
-    show.querySelectorAll('[data-step]').forEach(button => {
-        button.addEventListener('click', () => go(current + Number(button.dataset.step)));
-    });
-
-    go(0);
-
-    const lcd = document.querySelector('.lcd-page');
-
-window.addEventListener('pointermove', (e) => {
-    const rect = lcd.getBoundingClientRect();
-    lcd.style.setProperty('--mx', `${e.clientX - rect.left}px`);
-    lcd.style.setProperty('--my', `${e.clientY - rect.top}px`);
-});
-});
-</script>
 
 </body>
 </html> 
