@@ -454,24 +454,6 @@ function replaceRegion(page, name, blocks, existing) {
   return page.slice(0, s + start.length) + body + page.slice(e);
 }
 
-// Copy the current header/main/footer region contents from the existing
-// generated page into the fresh shell, so anything added by hand survives.
-function carryOverRegions(existingPage, shellPage) {
-  let out = shellPage;
-  for (const name of Object.keys(REGIONS)) {
-    const [start, end] = REGIONS[name];
-    const es = existingPage.indexOf(start);
-    const ee = existingPage.indexOf(end);
-    if (es === -1 || ee === -1 || ee < es) continue;
-    const existingRegion = existingPage.slice(es + start.length, ee);
-    const ss = out.indexOf(start);
-    const se = out.indexOf(end);
-    if (ss === -1 || se === -1 || se < ss) continue;
-    out = out.slice(0, ss + start.length) + existingRegion + out.slice(se);
-  }
-  return out;
-}
-
 function replaceMeta(page, meta, slug, zone) {
   const start = '<!-- META:START -->';
   const end = '<!-- META:END -->';
@@ -557,10 +539,11 @@ function buildPage(source, shell, blocksJson) {
   const existingPage = fs.existsSync(target) ? fs.readFileSync(target, 'utf8') : '';
   const existing = readExistingBlocks(existingPage);
 
-  // Start from the shell, but carry over the existing regions so that
-  // hand-written HTML inside them survives the rebuild.
-  let page = replaceMeta(shell, meta, slug, zone);
-  if (existingPage) page = carryOverRegions(existingPage, page);
+  // If the page already exists, edit it in place (so hand-written HTML
+  // anywhere outside the generated regions survives). Otherwise start
+  // from the shell template.
+  let page = existingPage || shell;
+  page = replaceMeta(page, meta, slug, zone);
   page = renderPage(body, page, existing);
 
   fs.mkdirSync(path.dirname(target), { recursive: true });
