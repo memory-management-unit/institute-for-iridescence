@@ -4,7 +4,6 @@ author: Institute for Iridescence
 description: Terms and conditions for entering the Research Portal.
 site-path: index
 zone: portal
-publish: true
 css:
   - portal-themes.css
   - agreement.css
@@ -12,6 +11,9 @@ js:
   - annotations.js
   - help-button.js
   - agreement.js
+publish: true
+tracking: seedling
+last-tended:
 tags:
   - page
   - portal

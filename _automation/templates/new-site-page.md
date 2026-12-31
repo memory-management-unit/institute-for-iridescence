@@ -7,8 +7,6 @@ css: []
 js: []
 zone: institute
 publish: false
-nav: true
-nav-order: 0
 tracking: seedling
 last-tended:
 tags:
