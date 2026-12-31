@@ -1,89 +1,89 @@
 {
   "blocks": [
     {
-      "type": "header",
-      "description": "Page header",
-      "template": "::: header\n{{CURSOR}}\n:::"
+      "type": "site-header",
+      "description": "Site header, injected into the shell's <header> region",
+      "template": "::: site-header\n\n:::"
     },
     {
-      "type": "main",
-      "description": "Main content region",
-      "template": "::: main\n{{CURSOR}}\n:::"
+      "type": "site-footer",
+      "description": "Site footer, injected into the shell's <footer> region",
+      "template": "::: site-footer\n\n:::"
     },
     {
-      "type": "footer",
-      "description": "Page footer",
-      "template": "::: footer\n{{CURSOR}}\n:::"
+      "type": "page-main",
+      "description": "Main page content region (transparent wrapper)",
+      "template": "::: page-main\n\n:::"
     },
     {
-      "type": "directory tree",
-      "description": "Directory tree listing",
-      "template": "::: directory tree\n{{CURSOR}}\n:::"
+      "type": "page-header",
+      "description": "Page header, <header> block",
+      "template": "::: page-header\n\n:::"
     },
     {
       "type": "definition",
-      "description": "Definition entry",
-      "template": "::: definition\n**Term:** {{CURSOR}}\n:::"
+      "description": "Hover reveal word-definition pairing, <dl><dt><dd> block",
+      "template": "::: definition\n\n:::"
     },
     {
       "type": "nav",
-      "description": "Navigation links",
-      "template": "::: nav\n{{CURSOR}}\n:::"
+      "description": "Site navigation, <nav> block",
+      "template": "::: nav\n\n:::"
     },
     {
       "type": "marquee",
-      "description": "Scrolling marquee text",
-      "template": "::: marquee\n{{CURSOR}}\n:::"
+      "description": "Marquee, <marquee> block",
+      "template": "::: marquee\n\n:::"
     },
     {
-      "type": "img",
-      "description": "Image with optional caption",
-      "template": "::: img\n![alt]({{CURSOR}})\n:::"
+      "type": "image",
+      "description": "Image, <figure> block",
+      "template": "::: image\n\n:::"
     },
     {
       "type": "section",
-      "description": "Content section",
-      "template": "::: section\n{{CURSOR}}\n:::"
+      "description": "Page section, <section> block",
+      "template": "::: section\n\n:::"
     },
     {
-      "type": "aside",
-      "description": "Side note",
-      "template": "::: aside\n{{CURSOR}}\n:::"
+      "type": "page-sidebar",
+      "description": "Page sidebar that automatically gathers all the H2 headings, <aside> block",
+      "template": "::: page-sidebar\n\n:::"
     },
     {
       "type": "blockquote",
-      "description": "Quoted passage",
-      "template": "::: blockquote\n{{CURSOR}}\n:::"
+      "description": "Blockquote styled as a terminal window, <blockquote> block",
+      "template": "::: blockquote\n\n:::"
     },
     {
       "type": "popup",
-      "description": "Popup panel",
-      "template": "::: popup\n{{CURSOR}}\n:::"
-    },
-    {
-      "type": "terminal",
-      "description": "Terminal / code output",
-      "template": "::: terminal\n{{CURSOR}}\n:::"
+      "description": "Popup, <div class=\"popup\"> block",
+      "template": "::: popup\n\n:::"
     },
     {
       "type": "callout",
-      "description": "Callout section",
-      "template": "::: callout <!-- id=\"section\" -->\n## Section\n\n{{CURSOR}}\n:::"
+      "description": "Graph paper styled callout, <section> block, <callout> class",
+      "template": "::: callout\n\n:::"
     },
     {
       "type": "button",
-      "description": "Submit button",
+      "description": "Glowing styled hover button, <button> block, <glowing-button> class",
       "template": "::: button <!-- id=\"continue\" -->\nContinue\n:::"
     },
     {
       "type": "form",
-      "description": "Form with accept checkbox and continue button",
-      "template": "::: form <!-- action=\"dashboard.html\" -->\n\t::: label <!-- id=\"accept\" -->\n\t\t::: input <!-- id=\"accept\" -->\n\t\tI accept\n\t\t:::\n\t:::\n\t::: button <!-- id=\"continue\" -->\n\tContinue\n\t:::\n:::"
+      "description": "Form block",
+      "template": "::: form <!-- action=\"dashboard.html\" -->\n\n:::"
+    },
+    {
+      "type": "label",
+      "description": "Label wrapping an input",
+      "template": "::: label <!-- id=\"accept\" -->\n\n:::"
     },
     {
       "type": "input",
       "description": "Checkbox input (void element)",
-      "template": "::: input <!-- id=\"accept\" -->\n{{CURSOR}}\n:::"
+      "template": "::: input <!-- id=\"accept\" -->\n:::"
     }
   ]
 }

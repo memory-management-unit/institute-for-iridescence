@@ -2,7 +2,7 @@
 
 ##### Do you accept the following terms and conditions?
 
-::: callout <!-- id="preamble" --> 
+::: callout <!-- id="preamble" -->
 ## The Entanglement Agreement
 
 This Agreement (the "Entanglement") is entered into by and between the Institute for Iridescence (the "Institute") and any User (the "Gardener") of the Research Portal (the "Garden").

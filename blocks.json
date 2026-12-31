@@ -1,88 +1,109 @@
 {
-  "description":"Each block is a type defined by a markdown template format, corresponding to an html code component for how it gets built out. The build.js script references this to grab the correct formatting, and the entanglement blocks obsidian plugin references this for autocomplete. Blocks are basic without custom classes unless specified, otherwise custom classes/IDs/styling/actions can always be added to the block for additional functionality. Ideally the custom styling additions are built directly into component base html so i don't have to declare them everytime, only for special cases. On generation, all code must be inserted inside <main>,unless type starts with <site>. I must be able to add html outside of main without it getting deleted on build/re-build. If i add a custom class/styling/id/etc to an element within main after generation, it needs to not get deleted.",
+  "description": "Each block is a type defined by a markdown template format, corresponding to an html component in site/components/blocks/. build.js renders the markdown inside the block into the component's {{content}} slot, and the entanglement-blocks Obsidian plugin uses the templates for autocomplete. Blocks are basic without custom classes unless specified; custom classes/IDs/styling/actions can be added to the generated HTML and are preserved across rebuilds via per-block markers.",
   "blocks": [
     {
       "type": "site-header",
-      "description": "Site header, <header> block",
-      "template": "::: site-header \n \n:::"
-      "component": "site-header.html"
+      "description": "Site header, injected into the shell's <header> region",
+      "template": "::: site-header\n\n:::",
+      "component": "blocks/site-header.html"
     },
     {
       "type": "site-footer",
-      "description": "Site footer, <footer> block",
-      "template": "::: site-footer \n \n:::",
-      "component": "site-footer.html"
+      "description": "Site footer, injected into the shell's <footer> region",
+      "template": "::: site-footer\n\n:::",
+      "component": "blocks/site-footer.html"
     },
     {
       "type": "page-main",
-      "description": "Main page section, <main> block",
-      "template": "--- \n \n \n---",
-      "component": none
+      "description": "Main page content region (transparent wrapper)",
+      "template": "::: page-main\n\n:::",
+      "component": null
     },
     {
       "type": "page-header",
       "description": "Page header, <header> block",
-      "template": "::: page-header \n \n:::",
-      "component": "page-header.html"
+      "template": "::: page-header\n\n:::",
+      "component": "blocks/page-header.html"
     },
     {
-      "type": "defintion",
+      "type": "definition",
       "description": "Hover reveal word-definition pairing, <dl><dt><dd> block",
-      "template": "::: definition \n \n:::",
-      "component": "definition.html"
+      "template": "::: definition\n\n:::",
+      "component": "blocks/definition.html"
     },
     {
       "type": "nav",
       "description": "Site navigation, <nav> block",
-      "template": "::: page-main \n \n:::",
-      "component": "nav.html"
+      "template": "::: nav\n\n:::",
+      "component": "blocks/nav.html"
     },
     {
       "type": "marquee",
-      "description": "Marquee popup, <marquee> block",
-      "template": "::: page-main \n \n:::",
-      "component": "marquee.html"
+      "description": "Marquee, <marquee> block",
+      "template": "::: marquee\n\n:::",
+      "component": "blocks/marquee.html"
     },
     {
       "type": "image",
-      "description": "Image, <image> block",
-      "template": "::: page-main \n \n:::",
-      "component": "image.html"
+      "description": "Image, <figure> block",
+      "template": "::: image\n\n:::",
+      "component": "blocks/image.html"
     },
     {
       "type": "section",
       "description": "Page section, <section> block",
-      "template": "::: page-main \n \n:::",
-      "component": "section.html"
+      "template": "::: section\n\n:::",
+      "component": "blocks/section.html"
     },
     {
       "type": "page-sidebar",
       "description": "Page sidebar that automatically gathers all the H2 headings, <aside> block",
-      "template": "::: page-main \n \n:::",
-      "component": "sidebar.html"
+      "template": "::: page-sidebar\n\n:::",
+      "component": "blocks/sidebar.html"
     },
     {
       "type": "blockquote",
       "description": "Blockquote styled as a terminal window, <blockquote> block",
-      "template": "::: page-main \n \n:::",
-      "component": "blockquote.html"
+      "template": "::: blockquote\n\n:::",
+      "component": "blocks/blockquote.html"
     },
     {
       "type": "popup",
-      "description": "Popup, <marquee> block, <popup-text> class",
-      "template": "::: popup \n \n:::",
-      "component": "popup.html"
+      "description": "Popup, <div class=\"popup\"> block",
+      "template": "::: popup\n\n:::",
+      "component": "blocks/popup.html"
     },
     {
       "type": "callout",
       "description": "Graph paper styled callout, <section> block, <callout> class",
-      "template": "::: callout \n \n:::",
-      "component": "callout.html"
+      "template": "::: callout\n\n:::",
+      "component": "blocks/callout.html"
     },
     {
       "type": "button",
       "description": "Glowing styled hover button, <button> block, <glowing-button> class",
-      "template": "::: button <!-- id=\"continue\" -->\nContinue\n:::"
+      "template": "::: button <!-- id=\"continue\" -->\nContinue\n:::",
+      "component": "blocks/button.html",
+      "inline": true
+    },
+    {
+      "type": "form",
+      "description": "Form block",
+      "template": "::: form <!-- action=\"dashboard.html\" -->\n\n:::",
+      "component": "blocks/form.html"
+    },
+    {
+      "type": "label",
+      "description": "Label wrapping an input",
+      "template": "::: label <!-- id=\"accept\" -->\n\n:::",
+      "component": "blocks/label.html",
+      "inline": true
+    },
+    {
+      "type": "input",
+      "description": "Checkbox input (void element)",
+      "template": "::: input <!-- id=\"accept\" -->\n:::",
+      "component": "blocks/input.html"
     }
   ]
 }
