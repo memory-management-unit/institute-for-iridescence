@@ -4,11 +4,13 @@ body {
 	margin: 0;
 	padding: 0;
 	/* overflow: hidden;            no scrollbars */
-	background-image: none;
-	background-blend-mode: normal;
+	/* background-image: none;
+	background-blend-mode: normal; */
 	color: var(--lcd-ink);
 	background-color: var(--line);
 	position: fixed;
+	background-image:
+		linear-gradient(to bottom, transparent calc(100% - var(--lcd-gap)), var(--lcd-grid) 0);
 
 
 }
@@ -53,9 +55,9 @@ body {
 
 .lcd::before {
 	content: "";
-	position: absolute;
+	position: fixed;
 	inset: 0;
-	z-index: 5;
+	z-index: 2;
 	
 	background-image:
 		linear-gradient(to bottom, transparent calc(100% - var(--lcd-gap)), var(--lcd-grid) 0),
@@ -63,6 +65,20 @@ body {
 	background-size: var(--lcd-pixel) var(--lcd-pixel);
 	opacity: 75%;
 }
+
+.lcd::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	border: 170px solid var(--accent);
+	opacity: 60%;
+	mix-blend-mode: multiply;
+	box-shadow:
+		inset 0 4px 10px rgb(0 0 0 / 0.7),
+		inset 0 -4px 10px  rgb(0 0 0 / 0.7);
+}
+
 
 
 
