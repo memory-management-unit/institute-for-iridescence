@@ -1,0 +1,9 @@
+{
+  "id": "entanglement-blocks",
+  "name": "Entanglement Blocks",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Autocomplete for the : : : block markers used by the portal agreement build script.",
+  "author": "Institute for Iridescence",
+  "isDesktopOnly": false
+}
