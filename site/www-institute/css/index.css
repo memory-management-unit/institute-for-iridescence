@@ -256,9 +256,12 @@ html, body {
   top: calc(50dvh + var(--f) * 13.2);    /* moves the button with the art */
 }
 
-image {
-	position: relative;
-	display:block;
+.img {
+	position:absolute;
+	width: 200px;
+	object-fit: contain;
+	object-position: 0px 0px;
+	opacity: 40%;
 	z-index: 5;
-	max-width: 20vh;
+	mix-blend-mode:hard-light;
 }
