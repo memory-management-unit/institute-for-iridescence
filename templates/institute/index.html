@@ -1,67 +1,43 @@
 <!DOCTYPE html>
-<html data-theme="clinical">
+<html lang="en" data-theme="{{theme}}">
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title> Welcome ~ Axes of Interference</title>
+	<!-- META:START -->
+	<!-- META:END -->
 
-    <link rel="stylesheet" href="css/themes.css">
-    <link rel="stylesheet" href="css/index.css">
-    <!-- <link rel="stylesheet" href="css/glass-button.css"> -->
+	<!-- CSS -->
+    <link rel="stylesheet" href="../../site/www-institute/css/themes.css">
+    <link rel="stylesheet" href="../../site/www-institute/css/index.css">
 
+	<!-- JS -->
     <script src="../../site/www-institute/js/theme.js" defer></script>
     <script src="../../site/www-institute/js/institute.js" defer></script>
     <script src="../../site/www-institute/js/slideshow.js" defer></script>
 </head>
 
-<body class="lcd-page">
+<body class="zone-{{zone}} lcd-page" data-page="{{page}}">
 
-<audio id="arrival-sound" src="assets/sound/432Hz.mp3" preload="auto"></audio>
+    <header>
+	</header>
 
-<pre class="axes slideshow flowers" role="img">
-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-.                                  _               |                           *                ,;,   .
-.   U R invited...              _( )_              |             How can you tend the garden?   <_>   .
-.                       * .'+ *(_(%)_)             |    * .'+ *      * .'+ *          *         \|/   .
-.     to trace                  (_)\   *           |              *   *point*          _        \|/   .
-.     connections across an      | __              |            *        *click*.   _(_)_             .
-.        accumulating base of    |/_/              |              *hover*          (_)@(_)            .
-.    @@@ research that has been  |        _ _      |                         *read*  (_)\   *         .
-.   @@@@@  contaminated                  (_\_)     |              *listen*               |.           .
-.    @@@ by fiction.    ('"')            (__<_{}   |                      ,;;;,                       .
-. *   |                  \)/             (_/_)     |                       \_/  * .'+ *               .
-.   \ |       * .'+ *   __|__              ) o     |                        |//   *                   .
-.    \|                 \___/              (/      |                       \|//                       .
-|--------------------------------------- axes of interference ----------------------------------------|
-.  '''''                            __/)           |                                                  .
-. {{{ }}}                        .-(__(=:          |   __ \/ __            * .'+ *          vVvVvVv   .
-.   ~Y~     *                   |\ |  \)           |  /o \{}/ o\                 *          (_____)   .
-.    |   B4 U begin....         \ ||               |  \   ()   /     This                      Y      .
-.    |/                          \||               |   `> /\ <`      iridescent       @@@@     |  O   .
-.   * Use a desktop brower.       \|  * .'+ *      |   (o/\/\o)        archive       @@()@@    | /    .
-.     (Mobile is not supported)    |               |           *         shifts       @@@@     |/     .
-.                                          -----------------    \ | /   over time.      |             .
-.       * Turn on your browser's          |      READY?     |  - (o) -   Check back to  *             .
-.      Autoplay permissions to            |                 |   / | \      see what's                 .
-.      allow audio playback    *          |                 |    *  |         new.  *                 .
-.  *                          *  *        |                 |      \|/                     *          .
-. *                * .'+ *                 -----------------             * .'+ *                      .
-. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-</pre>
+    <div class="slideshow">
+        <pre data-slot="ascii" class="axes flowers" role="img">
+            <!-- copy for ::: ascii goes here (filled by build.js) -->
 
-<div class="controls">
-    <button class="glowing-button start" type="button">ENTER</button>
-    <span class="counter"></span>
-</div>
+        </pre>
 
+        <div class="controls">
+            <button class="glowing-button start" type="button">ENTER</button>
+            <span class="counter"></span>
+        </div>
+    </div>
+    
+    <footer>
+	</footer>
 
-
-
-
-
-
-
-
+    <audio id="arrival-sound" src="assets/sound/432Hz.mp3" preload="auto"></audio>
 
 </body>
 </html> 

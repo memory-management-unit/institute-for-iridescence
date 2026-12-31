@@ -11,6 +11,17 @@
   },
   "pages": [
     {
+      "title": "Welcome ~ axes of interference",
+      "aliases": [],
+      "sitePath": "new-page",
+      "slug": "new-page",
+      "zone": "institute",
+      "output": "www-institute/new-page.html",
+      "url": "https://iridescence.institute/new-page",
+      "publish": true,
+      "source": "pages/institute/Index ~ Landing Page ~ axes of interference.md"
+    },
+    {
       "title": "Entanglement Agreement",
       "aliases": [],
       "sitePath": "index",

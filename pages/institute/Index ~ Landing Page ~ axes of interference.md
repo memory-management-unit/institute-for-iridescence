@@ -6,17 +6,13 @@ site-path: new-page
 css: []
 js: []
 zone: institute
-publish: false
+publish: true
 tracking: seedling
 last-tended: 2026-12-31
 tags:
   - page
   - institute
 ---
-
-::: site-header
-:::
-
 ::: ascii
 
 ```
@@ -50,15 +46,4 @@ tags:
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 ```
 
-:::
-
-# Page title
-
-Write the page copy here. Markdown, `**bold**`, `*italic*`, lists, and `::: blocks` all work.
-
-## Section heading
-
-Write more copy here.
-
-::: site-footer
 :::
