@@ -4,55 +4,71 @@
       "type": "site-header",
       "description": "Site header, <header> block, no custom class unless specified",
       "template": "::: site-header \n \n:::"
+      "component": "site-header.html"
     },
     {
       "type": "site-footer",
       "description": "Site footer, <footer> block, no custom class unless specified",
-      "template": "::: site-footer \n \n:::"
+      "template": "::: site-footer \n \n:::",
+      "component": "site-footer.html"
     },
     {
       "type": "page-header",
       "description": "Page header, <header> block, no custom class unless specified",
-      "template": "::: page-header \n \n:::"
+      "template": "::: page-header \n \n:::",
+      "component": "page-header.html"
     },
     {
       "type": "page-main",
       "description": "Main page section, <main> block, no custom class unless specified",
-      "template": "::: page-main \n \n:::"
+      "template": "--- \n \n \n---",
+      "component": none
     },
     {
       "type": "defintion",
       "description": "Hover reveal word-definition pairing, <dl><dt><dd> block",
-      "template": "::: definition \n \n:::"
+      "template": "::: definition \n \n:::",
+      "component": "definition.html"
     },
     {
       "type": "site-nav",
       "description": "Site navigation, <nav> block, no custom class unless specified",
-      "template": "::: page-main \n \n:::"
+      "template": "::: page-main \n \n:::",
+      "component": "site-nav.html"
     },
     {
       "type": "marquee",
       "description": "Marquee popup, <marquee> block, no custom class unless specified",
-      "template": "::: page-main \n \n:::"
+      "template": "::: page-main \n \n:::",
+      "component": "marquee.html"
     },
     {
       "type": "image",
       "description": "Image, <image> block, no custom class unless specified",
-      "template": "::: page-main \n \n:::"
+      "template": "::: page-main \n \n:::",
+      "component": "image.html"
     },
     {
       "type": "section",
       "description": "Page section, <section> block, no custom class unless specified",
-      "template": "::: page-main \n \n:::"
+      "template": "::: page-main \n \n:::",
+      "component": "section.html"
     },
     {
       "type": "page-sidebar",
-      "description": "Page sidebar that automatically gathers all the H2 headings, <aside> block",
+      "description": "Page sidebar that automatically gathers all the H2 headings, <aside> block,  no class unless specified",
       "template": "::: page-main \n \n:::"
+      "component": "sidebar.html"
     },
     {
       "type": "blockquote",
-      "description": "Marquee popup, <marquee> block",
+      "description": "Blockquote styled as a terminal window, <blockquote> block, no class unless specified",
+      "template": "::: page-main \n \n:::"
+      "component": "blockquote.html"
+    },
+    {
+      "type": "pop-up",
+      "description": "Popup, <marquee> block",
       "template": "::: page-main \n \n:::"
     },
     {
