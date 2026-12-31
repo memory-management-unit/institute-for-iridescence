@@ -303,6 +303,101 @@ function componentHtml(def) {
   return componentCache.get(def.component);
 }
 
+/* ------------------------------------------------------------------ */
+/* HTML pretty-printer (keeps generated markup readable)              */
+/* ------------------------------------------------------------------ */
+
+const VOID_TAGS = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr']);
+const INLINE_TAGS = new Set(['a', 'abbr', 'b', 'bdi', 'bdo', 'br', 'button', 'cite', 'code', 'data', 'del', 'dfn', 'em', 'i', 'img', 'input', 'ins', 'kbd', 'mark', 'q', 's', 'samp', 'small', 'span', 'strong', 'sub', 'sup', 'time', 'u', 'var', 'wbr']);
+
+function parseHtmlTree(html) {
+  const root = { name: null, children: [] };
+  const stack = [root];
+  const re = /<!--[\s\S]*?-->|<\/?[a-zA-Z][^>]*>|[^<]+/g;
+  let m;
+  while ((m = re.exec(html)) !== null) {
+    const token = m[0];
+    if (token.startsWith('<!--')) {
+      stack[stack.length - 1].children.push({ type: 'comment', raw: token });
+    } else if (token.startsWith('</')) {
+      const name = token.slice(2, -1).trim().toLowerCase();
+      for (let i = stack.length - 1; i > 0; i--) {
+        if (stack[i].name === name) { stack.length = i; break; }
+      }
+    } else if (token.startsWith('<')) {
+      const nameMatch = token.match(/^<([a-zA-Z][\w:-]*)/);
+      const name = nameMatch ? nameMatch[1].toLowerCase() : '';
+      const selfClosing = /\/>$/.test(token) || VOID_TAGS.has(name);
+      const node = { type: 'element', name, open: token, selfClosing, children: [] };
+      stack[stack.length - 1].children.push(node);
+      if (!selfClosing) stack.push(node);
+    } else {
+      stack[stack.length - 1].children.push({ type: 'text', raw: token });
+    }
+  }
+  return root;
+}
+
+function isInlineNode(node) {
+  if (node.type === 'text' || node.type === 'comment') return true;
+  return INLINE_TAGS.has(node.name);
+}
+
+function inlineHtml(node) {
+  if (node.type === 'text') return node.raw.replace(/\s+/g, ' ');
+  if (node.type === 'comment') return node.raw;
+  if (node.selfClosing) return node.open;
+  return node.open + node.children.map(inlineHtml).join('') + `</${node.name}>`;
+}
+
+function formatHtml(html, baseIndent = '', unit = '\t') {
+  const root = parseHtmlTree(html);
+  const lines = [];
+
+  const emit = (node, depth) => {
+    const indent = baseIndent + unit.repeat(depth);
+    if (node.type === 'text') {
+      const text = node.raw.replace(/\s+/g, ' ').trim();
+      if (text) lines.push(indent + text);
+      return;
+    }
+    if (node.type === 'comment') {
+      lines.push(indent + node.raw);
+      return;
+    }
+    if (node.selfClosing) {
+      lines.push(indent + node.open);
+      return;
+    }
+    const children = node.children.filter((c) => !(c.type === 'text' && c.raw.trim() === ''));
+    if (children.every(isInlineNode)) {
+      let inner = children.map(inlineHtml).join('').replace(/\s+/g, ' ').trim();
+      if (/<br\s*\/?>/i.test(inner)) {
+        const parts = inner.split(/<br\s*\/?>/i);
+        lines.push(indent + node.open + parts[0] + '<br>');
+        for (let i = 1; i < parts.length; i++) {
+          const last = i === parts.length - 1;
+          lines.push(indent + unit + parts[i].replace(/^\s+/, '') + (last ? `</${node.name}>` : '<br>'));
+        }
+      } else {
+        lines.push(indent + node.open + inner + `</${node.name}>`);
+      }
+      return;
+    }
+    lines.push(indent + node.open);
+    for (const child of children) emit(child, depth + 1);
+    lines.push(indent + `</${node.name}>`);
+  };
+
+  for (const child of root.children) emit(child, 0);
+  return lines.join('\n');
+}
+
+function leadingIndentAt(text, index) {
+  const lineStart = text.lastIndexOf('\n', index - 1) + 1;
+  return text.slice(lineStart, index).match(/^[ \t]*/)[0];
+}
+
 function renderInline(node) {
   if (node.type === 'markdown') {
     const lines = node.text.split('\n').map((l) => l.trim()).filter(Boolean);
@@ -367,7 +462,8 @@ function renderRegion(region, children, existing) {
     const html = renderNode(node);
     const prev = existing.get(key);
     const merged = mergeBlockHtml(prev, html);
-    return { key, html: `<!-- block:start ${key} -->\n${merged}\n<!-- block:end -->` };
+    const formatted = formatHtml(merged);
+    return { key, html: `<!-- block:start ${key} -->\n${formatted}\n<!-- block:end -->` };
   };
 
   for (const child of children) {
@@ -447,10 +543,15 @@ function replaceRegion(page, name, blocks, existing) {
   if (s === -1 || e === -1 || e < s) {
     throw new Error(`Could not find ${start} / ${end} in page`);
   }
-  const regionHtml = page.slice(s + start.length, e);
+  // Strip any existing indentation so the region is always rebuilt from a
+  // clean base; this keeps rebuilds idempotent.
+  const regionHtml = page.slice(s + start.length, e).replace(/^[ \t]+/gm, '');
   let body = reconcileRegion(regionHtml, blocks);
-  if (body.trim() && !body.startsWith('\n')) body = '\n' + body;
-  if (body.trim() && !body.endsWith('\n')) body += '\n';
+  if (body.trim()) {
+    const indent = leadingIndentAt(page, s) + '\t';
+    const lines = body.replace(/^\n+/, '').replace(/\n+$/, '').split('\n');
+    body = '\n' + lines.map((l) => (l.trim() ? indent + l : l)).join('\n') + '\n';
+  }
   return page.slice(0, s + start.length) + body + page.slice(e);
 }
 
@@ -462,13 +563,14 @@ function replaceMeta(page, meta, slug, zone) {
   if (s === -1 || e === -1 || e < s) {
     throw new Error(`Could not find ${start} / ${end} in shell`);
   }
-  const css = (Array.isArray(meta.css) ? meta.css : []).map((c) => `<link rel="stylesheet" href="css/${c}">`).join('\n');
-  const js = (Array.isArray(meta.js) ? meta.js : []).map((j) => `<script src="js/${j}" defer></script>`).join('\n');
+  const indent = leadingIndentAt(page, s);
+  const css = (Array.isArray(meta.css) ? meta.css : []).map((c) => `${indent}<link rel="stylesheet" href="css/${c}">`).join('\n');
+  const js = (Array.isArray(meta.js) ? meta.js : []).map((j) => `${indent}<script src="js/${j}" defer></script>`).join('\n');
   const block = [
-    `<title>${escapeHtml(meta.title || 'Untitled')} ~ The Institute for Iridescence</title>`,
-    `<meta name="description" content="${escapeHtml(meta.description || '')}">`,
-    `<meta name="author" content="${escapeHtml(meta.author || '')}">`,
-    `<meta name="keywords" content="${escapeHtml(Array.isArray(meta.tags) ? meta.tags.join(', ') : (meta.tags || ''))}">`,
+    `${indent}<title>${escapeHtml(meta.title || 'Untitled')} ~ The Institute for Iridescence</title>`,
+    `${indent}<meta name="description" content="${escapeHtml(meta.description || '')}">`,
+    `${indent}<meta name="author" content="${escapeHtml(meta.author || '')}">`,
+    `${indent}<meta name="keywords" content="${escapeHtml(Array.isArray(meta.tags) ? meta.tags.join(', ') : (meta.tags || ''))}">`,
     css,
     js,
   ].filter(Boolean).join('\n');
