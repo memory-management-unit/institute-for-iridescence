@@ -7,11 +7,12 @@ body {
 	/* background-image: none;
 	background-blend-mode: normal; */
 	color: var(--lcd-ink);
-	background-color: var(--line);
+	background-color: transparent;
 	position: fixed;
+	background-size: 100%;
 	background-image:
-		linear-gradient(to bottom, transparent calc(100% - var(--lcd-gap)), var(--lcd-grid) 0);
-
+		url(../assets/img/skin-gif.1.png);
+		
 
 }
 
@@ -47,7 +48,7 @@ body {
 	padding: 200px;
 	margin: 0;
 
-	background-color: var(--lcd-screen);
+	/* background-color: var(--lcd-screen); */
 	background-image: linear-gradient(160deg, #b7c5a8, var(--lcd-screen) 45%, var(--lcd-edge));
 	box-shadow:
 		inset 0 4px 10px rgb(0 0 0 / 0.45),
@@ -58,11 +59,12 @@ body {
 	text-align: center;
 	text-shadow: 2px 2px 0 var(--lcd-shadow);
 	line-height: normal;
+	border: none;
 }
 
 .lcd::before {
 	content: "";
-	position: fixed;
+	position: absolute;
 	inset: 0;
 	z-index: 2;
 	
