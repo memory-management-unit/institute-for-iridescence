@@ -11,8 +11,14 @@ body {
 }
 
 body {
-  color: var(--lcd-ink);
-  background: url("../assets/img/skin-gif.1.png") center / 100% 100% no-repeat;
+  	color: var(--lcd-ink);
+	background-color: var(--theme-color);
+  	background-image:
+  	  linear-gradient(var(--accent), var(--accent)),
+  	  url("../assets/img/skin-gif.1.png");
+  	background-size: 100% 100%, 100% 100%;
+  	background-repeat: no-repeat;
+  	background-blend-mode: color, normal;
 }
 
 .fade-in {
