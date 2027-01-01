@@ -1,14 +1,15 @@
 body {
 	/* height: 100vh; */
 	/* width: 100vw; */
-	margin: 0;
+
 	padding: 0;
-	overflow: hidden;
+
 	color: var(--lcd-ink);
-	/* position: fixed; */
-	margin: 0;
-	min-height: 100vh;
-	background-color: ;
+
+	  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
 	background-image:
 	  url(../assets/img/skin-gif.1.png);
 	background-size: 100% 100%, 100% 100%;
@@ -20,10 +21,10 @@ body {
   display: flex;
   position: relative;
   box-sizing: border-box;
-  min-height: 80vh;
+  min-height: 100vh;
   padding: 50px;
   justify-content: center;
-  align-items: center;
+  /* align-items: center; */
 
 }
 
@@ -42,7 +43,7 @@ body {
 	--lcd-shadow: rgb(28 36 24 / 0.18);	
 	pointer-events: none;
 	overflow: hidden;
-	position: fixed;
+	position: relative;
 	padding: 200px;
 	margin: 0;
 
@@ -78,7 +79,7 @@ body {
 	position: absolute;
 	inset: 0;
 	z-index: 1;
-	border: 170px solid var(--accent);
+	border: 170px solid var(--line);
 	opacity: 60%;
 	mix-blend-mode: multiply;
 	box-shadow:
@@ -86,7 +87,12 @@ body {
 		inset 0 -4px 10px  rgb(0 0 0 / 0.7);
 }
 
+* {
+	box-sizing: border-box;
+  	max-height: calc(100dvh - 2rem);
+  	max-width: calc(100vw - 2rem);
 
+}
 
 
 .controls {
@@ -114,3 +120,9 @@ body {
 }
 
 
+button {
+	display:contents;
+	position: absolute;
+	left: 0;
+	top: 0;
+}
